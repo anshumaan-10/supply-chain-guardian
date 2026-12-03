@@ -1,8 +1,1324 @@
 {
-  "version": "2026.12.02",
-  "last_updated": "2026-12-02T01:15:09.356019+00:00",
+  "version": "2026.12.03",
+  "last_updated": "2026-12-03T06:16:06.944768+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-j7r2-xppq-m353",
+      "name": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-j7r2-xppq-m353",
+      "description": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+      "date": "2026-12-03",
+      "affected": [
+        "websocket-driver"
+      ],
+      "references": [
+        "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-j7r2-xppq-m353",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140000",
+        "https://github.com/faye/websocket-driver-node/commit/93c3c5fc43e40726eaa3c25d13d200f0ec12cfed",
+        "https://github.com/advisories/GHSA-j7r2-xppq-m353"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "websocket-driver"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-5gvf-7wqf-r4cv",
+      "name": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-5gvf-7wqf-r4cv",
+      "description": "lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values",
+      "date": "2026-12-03",
+      "affected": [
+        "lxml-html-clean"
+      ],
+      "references": [
+        "https://github.com/fedora-python/lxml_html_clean/security/advisories/GHSA-5gvf-7wqf-r4cv",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-141556",
+        "https://github.com/fedora-python/lxml_html_clean/commit/883db209e04222a1959f7773f5bde1da0224fbe1",
+        "https://github.com/fedora-python/lxml_html_clean/releases/tag/0.4.7",
+        "https://github.com/advisories/GHSA-5gvf-7wqf-r4cv"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-vfhw-gfwp-vxfj",
+      "name": "lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, whic",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-vfhw-gfwp-vxfj",
+      "description": "lxml_html_clean: Cleaner(comments=False) keeps a comment that closes <noscript> in the browser, which allows XSS",
+      "date": "2026-12-03",
+      "affected": [
+        "lxml-html-clean"
+      ],
+      "references": [
+        "https://github.com/fedora-python/lxml_html_clean/security/advisories/GHSA-vfhw-gfwp-vxfj",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-141555",
+        "https://github.com/fedora-python/lxml_html_clean/commit/c83f0befb32505782858f56a17ac572fbf979f62",
+        "https://github.com/fedora-python/lxml_html_clean/releases/tag/0.4.7",
+        "https://github.com/advisories/GHSA-vfhw-gfwp-vxfj"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-m6fh-58r7-x697",
+      "name": "Fickling safety checks can miss dangerous standard-library imports",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-m6fh-58r7-x697",
+      "description": "Fickling safety checks can miss dangerous standard-library imports",
+      "date": "2026-12-03",
+      "affected": [
+        "fickling"
+      ],
+      "references": [
+        "https://github.com/trailofbits/fickling/security/advisories/GHSA-m6fh-58r7-x697",
+        "https://github.com/trailofbits/fickling/pull/272",
+        "https://github.com/trailofbits/fickling/commit/e8408615b63adf034f891f653692ab9b51f0f5af",
+        "https://github.com/pypa/advisory-database/blob/main/vulns/fickling/PYSEC-2026-2149.yaml",
+        "https://github.com/trailofbits/fickling/releases/tag/v0.1.11",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-14534",
+        "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-x9x8-xcv7-5x5g",
+      "name": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-x9x8-xcv7-5x5g",
+      "description": "termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup root",
+      "date": "2026-12-03",
+      "affected": [
+        "termux-sync"
+      ],
+      "references": [
+        "https://github.com/djunekz/termux-sync/security/advisories/GHSA-x9x8-xcv7-5x5g",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-141553",
+        "https://github.com/djunekz/termux-sync/commit/3dd44a266cc9fba816c684164067616c7c0ef61d",
+        "https://github.com/djunekz/termux-sync/commit/40a016331662c2c161f6045657b374fd00c05811",
+        "https://github.com/djunekz/termux-sync/releases/tag/v1.3.8",
+        "https://github.com/advisories/GHSA-x9x8-xcv7-5x5g"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-wfmg-598x-58c5",
+      "name": "KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant a",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-wfmg-598x-58c5",
+      "description": "KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments",
+      "date": "2026-12-03",
+      "affected": [
+        "kicad-mcp-pro"
+      ],
+      "references": [
+        "https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-wfmg-598x-58c5",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-141546",
+        "https://github.com/oaslananka/kicad-mcp-pro/pull/1806",
+        "https://github.com/oaslananka/kicad-mcp-pro/commit/1ddb8ce1d3a8a67d4670f947a582d07c9ba29130",
+        "https://github.com/oaslananka/kicad-mcp-pro/releases/tag/mcp-server-v4.20.1",
+        "https://github.com/advisories/GHSA-wfmg-598x-58c5"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-cqhp-ggp7-58qj",
+      "name": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-cqhp-ggp7-58qj",
+      "description": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+      "date": "2026-12-03",
+      "affected": [
+        "github.com/pion/dtls/v4",
+        "github.com/pion/dtls/v3",
+        "github.com/pion/dtls/v2"
+      ],
+      "references": [
+        "https://github.com/pion/dtls/security/advisories/GHSA-cqhp-ggp7-58qj",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-135390",
+        "https://github.com/pion/dtls/pull/1234",
+        "https://github.com/pion/dtls/commit/2b234cd7174fc758372de0e479fc66515f54f631",
+        "https://github.com/pion/dtls/commit/b8359836b8941ff2a37ad50fb23f801edebeece8",
+        "https://github.com/pion/dtls/releases/tag/v3.1.14",
+        "https://github.com/pion/dtls/releases/tag/v4.0.0-rc.6",
+        "https://github.com/advisories/GHSA-cqhp-ggp7-58qj"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/pion/dtls/v4",
+            "github.com/pion/dtls/v3",
+            "github.com/pion/dtls/v2"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/pion/dtls/v4",
+          "github.com/pion/dtls/v3",
+          "github.com/pion/dtls/v2"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-hhpj-h56m-9f2p",
+      "name": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-hhpj-h56m-9f2p",
+      "description": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "date": "2026-12-03",
+      "affected": [
+        "github.com/pion/dtls/v4",
+        "github.com/pion/dtls/v3",
+        "github.com/pion/dtls/v2"
+      ],
+      "references": [
+        "https://github.com/pion/dtls/security/advisories/GHSA-hhpj-h56m-9f2p",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-135389",
+        "https://github.com/pion/dtls/pull/1234",
+        "https://github.com/pion/dtls/commit/410ac0ef28df49757d3a695c10dda75137e1dbf2",
+        "https://github.com/pion/dtls/commit/ce84b979bcb5449727b3ea5c57add4e1edb33284",
+        "https://github.com/pion/dtls/releases/tag/v3.1.14",
+        "https://github.com/pion/dtls/releases/tag/v4.0.0-rc.6",
+        "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/pion/dtls/v4",
+            "github.com/pion/dtls/v3",
+            "github.com/pion/dtls/v2"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/pion/dtls/v4",
+          "github.com/pion/dtls/v3",
+          "github.com/pion/dtls/v2"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-6m9p-4h64-m6vh",
+      "name": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-6m9p-4h64-m6vh",
+      "description": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+      "date": "2026-12-03",
+      "affected": [
+        "github.com/moby/moby",
+        "github.com/moby/moby",
+        "github.com/docker/docker",
+        "github.com/docker/docker",
+        "github.com/moby/moby/v2"
+      ],
+      "references": [
+        "https://github.com/moby/moby/security/advisories/GHSA-6m9p-4h64-m6vh",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-92542",
+        "https://github.com/moby/moby/commit/1150173bb7e8c76866125aafe107eb3135e8e6eb",
+        "https://github.com/moby/moby/commit/250d0dd1b69942c9aa05fddd851414d1824c0534",
+        "https://github.com/moby/moby/commit/7661845b294b7dc0dcfda5b755cd99a65ef511b8",
+        "https://github.com/moby/moby/releases/tag/docker-v29.8.2",
+        "https://github.com/advisories/GHSA-6m9p-4h64-m6vh"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/moby/moby",
+            "github.com/moby/moby",
+            "github.com/docker/docker",
+            "github.com/docker/docker",
+            "github.com/moby/moby/v2"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/moby/moby",
+          "github.com/moby/moby",
+          "github.com/docker/docker",
+          "github.com/docker/docker",
+          "github.com/moby/moby/v2"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-q5pw-pp6j-mvfc",
+      "name": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-q5pw-pp6j-mvfc",
+      "description": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+      "date": "2026-12-03",
+      "affected": [
+        "Samsung/CredSweeper"
+      ],
+      "references": [
+        "https://github.com/Samsung/CredSweeper/security/advisories/GHSA-q5pw-pp6j-mvfc",
+        "https://github.com/Samsung/CredSweeper/commit/088249b11bd7832afa0051d6bdfb1d1d16aa1b1f",
+        "https://github.com/Samsung/CredSweeper/releases/tag/v1.17.0",
+        "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "Samsung/CredSweeper"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-2m57-xxmh-v696",
+      "name": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-2m57-xxmh-v696",
+      "description": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+      "date": "2026-12-03",
+      "affected": [
+        "@theia/request",
+        "@theia/core"
+      ],
+      "references": [
+        "https://github.com/eclipse-theia/theia/security/advisories/GHSA-2m57-xxmh-v696",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-10055",
+        "https://github.com/eclipse-theia/theia/commit/1635004f996d7a50fa7fb758563c29a63b900f2d",
+        "https://github.com/eclipse-theia/theia/releases/tag/v1.73.0",
+        "https://github.com/advisories/GHSA-2m57-xxmh-v696"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@theia/request",
+            "@theia/core"
+          ]
+        },
+        "compromised_actions": [
+          "@theia/request",
+          "@theia/core"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-78g8-vm3p-97c6",
+      "name": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-78g8-vm3p-97c6",
+      "description": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+      "date": "2026-12-03",
+      "affected": [
+        "@theia/terminal",
+        "@theia/core"
+      ],
+      "references": [
+        "https://github.com/eclipse-theia/theia/security/advisories/GHSA-78g8-vm3p-97c6",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-10054",
+        "https://github.com/eclipse-theia/theia/commit/1635004f996d7a50fa7fb758563c29a63b900f2d",
+        "https://github.com/eclipse-theia/theia/releases/tag/v1.73.0",
+        "https://github.com/advisories/GHSA-78g8-vm3p-97c6"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@theia/terminal",
+            "@theia/core"
+          ]
+        },
+        "compromised_actions": [
+          "@theia/terminal",
+          "@theia/core"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-x5pg-547h-6r2p",
+      "name": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-x5pg-547h-6r2p",
+      "description": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
+      "date": "2026-12-03",
+      "affected": [
+        "typo3/cms-backend",
+        "typo3/cms-backend",
+        "typo3/cms-backend",
+        "typo3/cms-backend",
+        "typo3/cms-backend"
+      ],
+      "references": [
+        "https://github.com/TYPO3/typo3/security/advisories/GHSA-x5pg-547h-6r2p",
+        "https://github.com/TYPO3/typo3/commit/1c63ce806d1ccac839f4aa54ac7f48a22dd7ea64",
+        "https://github.com/TYPO3/typo3/commit/35e070fc654def838fbdc45562c2c095d44ca086",
+        "https://github.com/TYPO3/typo3/commit/c232421325bd18fc4d13efac0fc018a57da2dcd6",
+        "https://get.typo3.org/release-notes/13.4.35",
+        "https://get.typo3.org/release-notes/14.3.7",
+        "https://github.com/FriendsOfPHP/security-advisories/blob/master/typo3/cms-backend/CVE-2026-77132.yaml",
+        "https://github.com/TYPO3/typo3/tree/v13.4.35",
+        "https://github.com/TYPO3/typo3/tree/v14.3.7",
+        "https://news.typo3.com/security/advisory/typo3-core-sa-2026-022",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-77132",
+        "https://review.typo3.org/c/Packages/TYPO3.CMS/+/95715",
+        "https://review.typo3.org/c/Packages/TYPO3.CMS/+/95718",
+        "https://review.typo3.org/c/Packages/TYPO3.CMS/+/95719",
+        "https://github.com/advisories/GHSA-x5pg-547h-6r2p"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "typo3/cms-backend",
+          "typo3/cms-backend",
+          "typo3/cms-backend",
+          "typo3/cms-backend",
+          "typo3/cms-backend"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-v7c9-gjc9-fv7g",
+      "name": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-v7c9-gjc9-fv7g",
+      "description": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+      "date": "2026-12-03",
+      "affected": [
+        "tastyigniter/ti-ext-payregister"
+      ],
+      "references": [
+        "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-v7c9-gjc9-fv7g",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-69180",
+        "https://github.com/tastyigniter/TastyIgniter/releases/tag/v4.3.1",
+        "https://github.com/advisories/GHSA-v7c9-gjc9-fv7g"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "tastyigniter/ti-ext-payregister"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-cffv-grgg-g429",
+      "name": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-cffv-grgg-g429",
+      "description": "Fickling MLAllowlist analysis can miss non-allowlisted imports",
+      "date": "2026-12-03",
+      "affected": [
+        "fickling"
+      ],
+      "references": [
+        "https://github.com/trailofbits/fickling/security/advisories/GHSA-cffv-grgg-g429",
+        "https://github.com/trailofbits/fickling/pull/278",
+        "https://github.com/trailofbits/fickling/commit/41ce7cb01edd97072994039574a2301ebb3f463d",
+        "https://github.com/pypa/advisory-database/tree/main/vulns/fickling/PYSEC-2026-2150.yaml",
+        "https://github.com/trailofbits/fickling/releases/tag/v0.1.12",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-14535",
+        "https://github.com/advisories/GHSA-cffv-grgg-g429"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-rxm2-55pg-68q6",
+      "name": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and repl",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-rxm2-55pg-68q6",
+      "description": "Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command",
+      "date": "2026-12-03",
+      "affected": [
+        "mongoose"
+      ],
+      "references": [
+        "https://github.com/Automattic/mongoose/security/advisories/GHSA-rxm2-55pg-68q6",
+        "https://github.com/Automattic/mongoose/commit/61d7d7829716d4728d250aa0f0c712f318cf2aad",
+        "https://github.com/advisories/GHSA-rxm2-55pg-68q6"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "mongoose"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-cq3g-fj94-c8p3",
+      "name": "Laravel: Empty array key validation bypass",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-cq3g-fj94-c8p3",
+      "description": "Laravel: Empty array key validation bypass",
+      "date": "2026-12-03",
+      "affected": [
+        "laravel/framework",
+        "laravel/framework"
+      ],
+      "references": [
+        "https://github.com/laravel/framework/security/advisories/GHSA-cq3g-fj94-c8p3",
+        "https://github.com/laravel/framework/pull/62409",
+        "https://github.com/laravel/framework/commit/ab7761b092f19127ab7c7ff8f68a08fc6651730a",
+        "https://github.com/laravel/framework/releases/tag/v12.73.0",
+        "https://github.com/laravel/framework/releases/tag/v13.43.0",
+        "https://github.com/advisories/GHSA-cq3g-fj94-c8p3"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "laravel/framework",
+          "laravel/framework"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-8h64-cpq2-9h2g",
+      "name": "Laravel: Denial of service via crafted JSON request body",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-8h64-cpq2-9h2g",
+      "description": "Laravel: Denial of service via crafted JSON request body",
+      "date": "2026-12-03",
+      "affected": [
+        "laravel/framework",
+        "laravel/framework"
+      ],
+      "references": [
+        "https://github.com/laravel/framework/security/advisories/GHSA-8h64-cpq2-9h2g",
+        "https://github.com/laravel/framework/pull/62582",
+        "https://github.com/laravel/framework/commit/1b8b12d30748af0a1924d61a8061dd4336479459",
+        "https://github.com/laravel/framework/commit/b7f41a9ca787edd345f3841d56a7397702b11ef9",
+        "https://github.com/laravel/framework/releases/tag/v12.74.0",
+        "https://github.com/laravel/framework/releases/tag/v13.38.0",
+        "https://github.com/advisories/GHSA-8h64-cpq2-9h2g"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "laravel/framework",
+          "laravel/framework"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-r243-pfwh-7rpx",
+      "name": "Rack: `Rack::Multipart` extracts the boundary by substring match rather than parameter parsing, allo",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-r243-pfwh-7rpx",
+      "description": "Rack: `Rack::Multipart` extracts the boundary by substring match rather than parameter parsing, allowing parser differentials and WAF bypass",
+      "date": "2026-12-03",
+      "affected": [
+        "rack",
+        "rack",
+        "rack"
+      ],
+      "references": [
+        "https://github.com/rack/rack/security/advisories/GHSA-r243-pfwh-7rpx",
+        "https://github.com/rack/rack/commit/6cce362d027f437362eb1d2ae330e7e880e6a01d",
+        "https://github.com/rack/rack/commit/c74dbad94cbe91c7fa6e68f89fad22578a6135e0",
+        "https://github.com/rack/rack/commit/e5045fef634b491f0ea25b0e8bbfb946f7cbadd4",
+        "https://github.com/rack/rack/releases/tag/v2.2.26",
+        "https://github.com/rack/rack/releases/tag/v3.1.24",
+        "https://github.com/rack/rack/releases/tag/v3.2.9",
+        "https://github.com/advisories/GHSA-r243-pfwh-7rpx"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "rubygems": [
+            "rack",
+            "rack",
+            "rack"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xhqj-2fcc-8vf7",
+      "name": "AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-xhqj-2fcc-8vf7",
+      "description": "AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+      "date": "2026-12-02",
+      "affected": [
+        "autogen",
+        "ag2"
+      ],
+      "references": [
+        "https://github.com/ag2ai/ag2/security/advisories/GHSA-xhqj-2fcc-8vf7",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-141554",
+        "https://github.com/ag2ai/ag2/commit/92e842709be3010853e9964905cd23487385e570",
+        "https://github.com/ag2ai/ag2/commit/c1d943df06f0506269f9a6c7312afaf47c3c4871",
+        "https://github.com/ag2ai/ag2/releases/tag/v1.3.4",
+        "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-frgv-948x-h96g",
+      "name": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-frgv-948x-h96g",
+      "description": "Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-26962)",
+      "date": "2026-12-02",
+      "affected": [
+        "rack",
+        "rack",
+        "rack"
+      ],
+      "references": [
+        "https://github.com/rack/rack/security/advisories/GHSA-frgv-948x-h96g",
+        "https://github.com/rack/rack/commit/770241c043cb9f2d4bb9ef5f55091c0e019264d1",
+        "https://github.com/rack/rack/commit/95cf65878060577f49574190db92a807053fc08b",
+        "https://github.com/rack/rack/commit/a08cec232d5ba547ad4d646bba139c96a57706b8",
+        "https://github.com/rack/rack/releases/tag/v2.2.26",
+        "https://github.com/rack/rack/releases/tag/v3.1.24",
+        "https://github.com/rack/rack/releases/tag/v3.2.9",
+        "https://github.com/advisories/GHSA-frgv-948x-h96g"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "rubygems": [
+            "rack",
+            "rack",
+            "rack"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qpgj-64qg-5m4r",
+      "name": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS han",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-qpgj-64qg-5m4r",
+      "description": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/pion/dtls/v4",
+        "github.com/pion/dtls/v3",
+        "github.com/pion/dtls/v2",
+        "github.com/pion/dtls"
+      ],
+      "references": [
+        "https://github.com/pion/dtls/security/advisories/GHSA-qpgj-64qg-5m4r",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-135393",
+        "https://github.com/pion/dtls/pull/1229",
+        "https://github.com/pion/dtls/commit/979ad79d96dacc69c6c2821808f9b079301067d4",
+        "https://github.com/pion/dtls/commit/a0f0f8a7222e03d934e17abf1772764df825237a",
+        "https://github.com/pion/dtls/releases/tag/v3.1.13",
+        "https://github.com/pion/dtls/releases/tag/v4.0.0-rc.6",
+        "https://github.com/advisories/GHSA-qpgj-64qg-5m4r"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/pion/dtls/v4",
+            "github.com/pion/dtls/v3",
+            "github.com/pion/dtls/v2",
+            "github.com/pion/dtls"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/pion/dtls/v4",
+          "github.com/pion/dtls/v3",
+          "github.com/pion/dtls/v2",
+          "github.com/pion/dtls"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-jp25-wc3w-p9xp",
+      "name": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-jp25-wc3w-p9xp",
+      "description": "Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/pion/dtls/v4",
+        "github.com/pion/dtls/v2",
+        "github.com/pion/dtls/v3"
+      ],
+      "references": [
+        "https://github.com/pion/dtls/security/advisories/GHSA-jp25-wc3w-p9xp",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-135391",
+        "https://github.com/pion/dtls/pull/1229",
+        "https://github.com/pion/dtls/commit/0b615da56cf134adba79d75a817e21008cc7c9a5",
+        "https://github.com/pion/dtls/commit/fa6e8d38a3a61044117628bde1ac8c1318f34379",
+        "https://github.com/pion/dtls/releases/tag/v3.1.13",
+        "https://github.com/pion/dtls/releases/tag/v4.0.0-rc.6",
+        "https://github.com/advisories/GHSA-jp25-wc3w-p9xp"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/pion/dtls/v4",
+            "github.com/pion/dtls/v2",
+            "github.com/pion/dtls/v3"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/pion/dtls/v4",
+          "github.com/pion/dtls/v2",
+          "github.com/pion/dtls/v3"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7w94-hxwm-gg99",
+      "name": "Waline: UserList stored XSS via unescaped commenter fields",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-7w94-hxwm-gg99",
+      "description": "Waline: UserList stored XSS via unescaped commenter fields",
+      "date": "2026-12-02",
+      "affected": [
+        "@waline/client"
+      ],
+      "references": [
+        "https://github.com/walinejs/waline/security/advisories/GHSA-7w94-hxwm-gg99",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-64671",
+        "https://github.com/walinejs/waline/blob/de428ed040b8dd6bfc8c40d38c5fbe8bd708ce86/packages/client/src/widgets/userList.ts#L106-L133",
+        "https://github.com/walinejs/waline/blob/main/packages/client/src/widgets/userList.ts",
+        "https://github.com/advisories/GHSA-7w94-hxwm-gg99"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@waline/client"
+          ]
+        },
+        "compromised_actions": [
+          "@waline/client"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-vf52-ppm4-c35w",
+      "name": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-vf52-ppm4-c35w",
+      "description": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+      "date": "2026-12-02",
+      "affected": [
+        "go.opentelemetry.io/collector/config/configgrpc",
+        "go.opentelemetry.io/collector/config/confighttp"
+      ],
+      "references": [
+        "https://github.com/open-telemetry/opentelemetry-collector/security/advisories/GHSA-vf52-ppm4-c35w",
+        "https://github.com/open-telemetry/opentelemetry-collector/issues/16280",
+        "https://github.com/open-telemetry/opentelemetry-collector/pull/16281",
+        "https://github.com/open-telemetry/opentelemetry-collector/commit/2583302d78e19c4cf7fda45b664ea55cdf39a735",
+        "https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.165.0",
+        "https://github.com/advisories/GHSA-vf52-ppm4-c35w"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "go.opentelemetry.io/collector/config/configgrpc",
+            "go.opentelemetry.io/collector/config/confighttp"
+          ]
+        },
+        "compromised_actions": [
+          "go.opentelemetry.io/collector/config/configgrpc",
+          "go.opentelemetry.io/collector/config/confighttp"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-hfm2-66rr-3mcf",
+      "name": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-hfm2-66rr-3mcf",
+      "description": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/vapor/jwt-kit"
+      ],
+      "references": [
+        "https://github.com/vapor/jwt-kit/security/advisories/GHSA-hfm2-66rr-3mcf",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-142550",
+        "https://github.com/vapor/jwt-kit/commit/a87b6f52efa0bf47f4925d52380e4f2d8346c003",
+        "https://github.com/vapor/jwt-kit/releases/tag/5.8.0",
+        "https://github.com/advisories/GHSA-hfm2-66rr-3mcf"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "github.com/vapor/jwt-kit"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-pfgx-7g34-46fm",
+      "name": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypa",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-pfgx-7g34-46fm",
+      "description": "JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/vapor/jwt-kit"
+      ],
+      "references": [
+        "https://github.com/vapor/jwt-kit/security/advisories/GHSA-pfgx-7g34-46fm",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-142549",
+        "https://github.com/vapor/jwt-kit/commit/8229a0aff8e60ab89f40839db4ea3e847a79bfa5",
+        "https://github.com/vapor/jwt-kit/releases/tag/5.8.0",
+        "https://github.com/advisories/GHSA-pfgx-7g34-46fm"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "github.com/vapor/jwt-kit"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-gxx9-vxm7-hgrq",
+      "name": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client aut",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-gxx9-vxm7-hgrq",
+      "description": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/vapor/jwt-kit"
+      ],
+      "references": [
+        "https://github.com/vapor/jwt-kit/security/advisories/GHSA-gxx9-vxm7-hgrq",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-142551",
+        "https://github.com/vapor/jwt-kit/commit/a1551090db2a3bd86f0482622e2d201c199e75ad",
+        "https://github.com/vapor/jwt-kit/releases/tag/5.8.0",
+        "https://github.com/advisories/GHSA-gxx9-vxm7-hgrq"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "github.com/vapor/jwt-kit"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-jm57-r6vj-mwg9",
+      "name": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-jm57-r6vj-mwg9",
+      "description": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/pion/dtls/v2",
+        "github.com/pion/dtls/v3"
+      ],
+      "references": [
+        "https://github.com/pion/dtls/security/advisories/GHSA-jm57-r6vj-mwg9",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-135392",
+        "https://github.com/pion/dtls/pull/1229",
+        "https://github.com/pion/dtls/commit/f444d0825ab34fed4b210607fa802dcf1edaf51f",
+        "https://github.com/pion/dtls/releases/tag/v3.1.13",
+        "https://github.com/advisories/GHSA-jm57-r6vj-mwg9"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/pion/dtls/v2",
+            "github.com/pion/dtls/v3"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/pion/dtls/v2",
+          "github.com/pion/dtls/v3"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-8jw7-8qw5-gqr3",
+      "name": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-8jw7-8qw5-gqr3",
+      "description": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+      "date": "2026-12-02",
+      "affected": [
+        "typo3/cms-lowlevel"
+      ],
+      "references": [
+        "https://github.com/TYPO3/typo3/security/advisories/GHSA-8jw7-8qw5-gqr3",
+        "https://github.com/TYPO3/typo3/commit/b8abe36978c63a0625aee70df078895216e7ee27",
+        "https://github.com/TYPO3/typo3/commit/e15da7ba0218532240578b471152f76c13cb4154",
+        "https://get.typo3.org/release-notes/14.3.7",
+        "https://github.com/FriendsOfPHP/security-advisories/blob/master/typo3/cms-lowlevel/CVE-2026-85400.yaml",
+        "https://github.com/TYPO3/typo3/tree/v14.3.7",
+        "https://news.typo3.com/security/advisory/typo3-core-sa-2026-023",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-85400",
+        "https://review.typo3.org/c/Packages/TYPO3.CMS/+/95716",
+        "https://review.typo3.org/c/Packages/TYPO3.CMS/+/95720",
+        "https://github.com/advisories/GHSA-8jw7-8qw5-gqr3"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "typo3/cms-lowlevel"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c3rg-jwq9-3233",
+      "name": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-c3rg-jwq9-3233",
+      "description": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+      "date": "2026-12-02",
+      "affected": [
+        "@convex-dev/auth"
+      ],
+      "references": [
+        "https://github.com/get-convex/convex-auth/security/advisories/GHSA-c3rg-jwq9-3233",
+        "https://github.com/convex/convex-auth/releases/tag/v0.0.95",
+        "https://github.com/advisories/GHSA-c3rg-jwq9-3233"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@convex-dev/auth"
+          ]
+        },
+        "compromised_actions": [
+          "@convex-dev/auth"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-h359-45mw-f872",
+      "name": "BBOT workflow downloads can write outside of the configured output directory",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-h359-45mw-f872",
+      "description": "BBOT workflow downloads can write outside of the configured output directory",
+      "date": "2026-12-02",
+      "affected": [
+        "bbot",
+        "bbot"
+      ],
+      "references": [
+        "https://github.com/blacklanternsecurity/bbot/security/advisories/GHSA-h359-45mw-f872",
+        "https://github.com/blacklanternsecurity/bbot/pull/3079",
+        "https://github.com/blacklanternsecurity/bbot/commit/0c5a90f944208fa261104e82084a43df9733ac76",
+        "https://github.com/blacklanternsecurity/bbot/commit/c1c6ec05ff998e2fba55a14d1026f12563ccd82f",
+        "https://github.com/advisories/GHSA-rvp7-w75q-9fv2",
+        "https://github.com/blacklanternsecurity/bbot/releases/tag/v3.0.0",
+        "https://github.com/pypa/advisory-database/blob/main/vulns/bbot/PYSEC-2026-3720.yaml",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-14967",
+        "https://github.com/advisories/GHSA-h359-45mw-f872"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-6v6c-4cxg-cc93",
+      "name": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-6v6c-4cxg-cc93",
+      "description": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
+      "date": "2026-12-02",
+      "affected": [
+        "github.com/ckotzbauer/vulnerability-operator"
+      ],
+      "references": [
+        "https://github.com/ckotzbauer/vulnerability-operator/security/advisories/GHSA-6v6c-4cxg-cc93",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-64858",
+        "https://github.com/ckotzbauer/vulnerability-operator/commit/b083ab0146e7fb301be6b5a4bc917b5e5fad6eae",
+        "https://github.com/ckotzbauer/vulnerability-operator/releases/tag/0.28.16",
+        "https://github.com/advisories/GHSA-6v6c-4cxg-cc93"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/ckotzbauer/vulnerability-operator"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/ckotzbauer/vulnerability-operator"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-m6xr-c2x3-g93f",
+      "name": "Malicious code in mrbios (PyPI)",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-m6xr-c2x3-g93f",
+      "description": "Malicious code in mrbios (PyPI)",
+      "date": "2026-12-02",
+      "affected": [
+        "mrbios",
+        "mrbios"
+      ],
+      "references": [
+        "https://github.com/pypa/advisory-database/tree/main/vulns/mrbios/PYSEC-2026-594.yaml",
+        "https://inspector.pypi.io/project/mrbios/0.1.2/packages/57/fb/c33c8829af52faa727d93f68688a53322e10e5f617c6b26f86f9c9ad35b9/mrbios-0.1.2-py3-none-any.whl//mrbios-setup.pth",
+        "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
+        "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
+        "https://github.com/advisories/GHSA-m6xr-c2x3-g93f"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-298x-3jqf-3wvc",
+      "name": "Malicious code in magique-ai (PyPI)",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-298x-3jqf-3wvc",
+      "description": "Malicious code in magique-ai (PyPI)",
+      "date": "2026-12-02",
+      "affected": [
+        "magique-ai",
+        "magique-ai"
+      ],
+      "references": [
+        "https://github.com/pypa/advisory-database/tree/main/vulns/magique-ai/PYSEC-2026-593.yaml",
+        "https://inspector.pypi.io/project/magique-ai/0.4.5/packages/33/51/f36b85977bd09b12a88aff94531b608659312497c8856b73353603f11405/magique_ai-0.4.5-py3-none-any.whl//magique_ai-setup.pth",
+        "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
+        "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
+        "https://github.com/advisories/GHSA-298x-3jqf-3wvc"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qmjc-65wp-7v34",
+      "name": "Malicious code in magique (PyPI)",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-qmjc-65wp-7v34",
+      "description": "Malicious code in magique (PyPI)",
+      "date": "2026-12-02",
+      "affected": [
+        "magique",
+        "magique"
+      ],
+      "references": [
+        "https://github.com/pypa/advisory-database/tree/main/vulns/magique/PYSEC-2026-592.yaml",
+        "https://inspector.pypi.io/project/magique/0.6.9/packages/fb/cf/376a097f8893ac5c63e3d067b233bf16de9e3c980d8da0ac887a5619b297/magique-0.6.9-py3-none-any.whl//magique-setup.pth",
+        "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
+        "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
+        "https://github.com/advisories/GHSA-qmjc-65wp-7v34"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xm6h-2993-3ch9",
+      "name": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath de",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-xm6h-2993-3ch9",
+      "description": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth \u2014 uncatchable OOM process kill",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-xm6h-2993-3ch9",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140230",
+        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-xm6h-2993-3ch9"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-9hmx-4f52-v64x",
+      "name": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-9hmx-4f52-v64x",
+      "description": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-9hmx-4f52-v64x",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140231",
+        "https://github.com/isaacs/node-tar/commit/da66090c7a44b2140bd4a6343c478a8e411e1aa7",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-9hmx-4f52-v64x"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-wpwg-r92p-fjjh",
+      "name": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and ",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-wpwg-r92p-fjjh",
+      "description": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-wpwg-r92p-fjjh",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140234",
+        "https://github.com/isaacs/node-tar/commit/f351e5b4a8916bc8c8f821d0ad926a17d26ea237",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-wpwg-r92p-fjjh"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-rgjp-p5j7-w36x",
+      "name": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing reco",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-rgjp-p5j7-w36x",
+      "description": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-rgjp-p5j7-w36x",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140235",
+        "https://github.com/isaacs/node-tar/commit/f351e5b4a8916bc8c8f821d0ad926a17d26ea237",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-rgjp-p5j7-w36x"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qv2w-fc3h-pm27",
+      "name": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-qv2w-fc3h-pm27",
+      "description": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-qv2w-fc3h-pm27",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140236",
+        "https://github.com/isaacs/node-tar/commit/f351e5b4a8916bc8c8f821d0ad926a17d26ea237",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-qv2w-fc3h-pm27"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-p96f-8xj2-g85p",
+      "name": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-p96f-8xj2-g85p",
+      "description": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-p96f-8xj2-g85p",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140237",
+        "https://github.com/isaacs/node-tar/commit/f351e5b4a8916bc8c8f821d0ad926a17d26ea237",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-p96f-8xj2-g85p"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-mpg7-vg3p-wc3m",
+      "name": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path ove",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-mpg7-vg3p-wc3m",
+      "description": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite \u2192 npm postinstall RCE on Windows)",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-mpg7-vg3p-wc3m",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140238",
+        "https://github.com/isaacs/node-tar/commit/f351e5b4a8916bc8c8f821d0ad926a17d26ea237",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-ffhw-4r4q-5cwv",
+      "name": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, b",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-ffhw-4r4q-5cwv",
+      "description": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-ffhw-4r4q-5cwv",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140239",
+        "https://github.com/isaacs/node-tar/commit/f351e5b4a8916bc8c8f821d0ad926a17d26ea237",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7c32-79xj-j3jp",
+      "name": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-7c32-79xj-j3jp",
+      "description": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-7c32-79xj-j3jp",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140240",
+        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
+        "https://github.com/isaacs/node-tar/commit/de87900752566867b422de0ebfe6592b30fa9786",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.2",
+        "https://github.com/advisories/GHSA-7c32-79xj-j3jp"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-72fp-85cc-g945",
+      "name": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node ",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-72fp-85cc-g945",
+      "description": "node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "date": "2026-12-02",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-72fp-85cc-g945",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140241",
+        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-72fp-85cc-g945"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-ph3c-p786-j4rp",
       "name": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an u",
@@ -110,1463 +1426,31 @@
         }
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-gvrf-jx37-rjv5",
-      "name": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlink",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-gvrf-jx37-rjv5",
-      "description": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-      "date": "2026-12-02",
-      "affected": [
-        "tar"
-      ],
-      "references": [
-        "https://github.com/isaacs/node-tar/security/advisories/GHSA-gvrf-jx37-rjv5",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140247",
-        "https://github.com/isaacs/node-tar/commit/23b368128b6cf7d4c26f2e302c0e4a82f70a6e3d",
-        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
-        "https://github.com/advisories/GHSA-gvrf-jx37-rjv5"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "tar"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6wwr-g865-f46r",
-      "name": "node-tar: Nested symlink target can escape node-tar extraction root",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-6wwr-g865-f46r",
-      "description": "node-tar: Nested symlink target can escape node-tar extraction root",
-      "date": "2026-12-02",
-      "affected": [
-        "tar"
-      ],
-      "references": [
-        "https://github.com/isaacs/node-tar/security/advisories/GHSA-6wwr-g865-f46r",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140248",
-        "https://github.com/isaacs/node-tar/commit/23b368128b6cf7d4c26f2e302c0e4a82f70a6e3d",
-        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
-        "https://github.com/advisories/GHSA-6wwr-g865-f46r"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "tar"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-4pf9-5fpx-xmr6",
-      "name": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-4pf9-5fpx-xmr6",
-      "description": "node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
-      "date": "2026-12-02",
-      "affected": [
-        "tar"
-      ],
-      "references": [
-        "https://github.com/isaacs/node-tar/security/advisories/GHSA-4pf9-5fpx-xmr6",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140249",
-        "https://github.com/isaacs/node-tar/commit/23b368128b6cf7d4c26f2e302c0e4a82f70a6e3d",
-        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
-        "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "tar"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3wwj-8j6r-q339",
-      "name": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve out",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3wwj-8j6r-q339",
-      "description": "node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
-      "date": "2026-12-02",
-      "affected": [
-        "tar"
-      ],
-      "references": [
-        "https://github.com/isaacs/node-tar/security/advisories/GHSA-3wwj-8j6r-q339",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140250",
-        "https://github.com/isaacs/node-tar/commit/23b368128b6cf7d4c26f2e302c0e4a82f70a6e3d",
-        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
-        "https://github.com/advisories/GHSA-3wwj-8j6r-q339"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "tar"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-98v3-7xjr-fg83",
-      "name": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative ",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-98v3-7xjr-fg83",
-      "description": "node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
-      "date": "2026-12-02",
-      "affected": [
-        "tar"
-      ],
-      "references": [
-        "https://github.com/isaacs/node-tar/security/advisories/GHSA-98v3-7xjr-fg83",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140251",
-        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
-        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
-        "https://github.com/advisories/GHSA-98v3-7xjr-fg83"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "tar"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-pj28-6c95-2682",
-      "name": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-pj28-6c95-2682",
-      "description": "Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
-      "date": "2026-12-02",
-      "affected": [
-        "bootstrap"
-      ],
-      "references": [
-        "https://github.com/twbs/bootstrap/security/advisories/GHSA-pj28-6c95-2682",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141468",
-        "https://github.com/twbs/bootstrap/commit/9598cdc049926a161de7401d4ac05e091e6ed80d",
-        "https://gist.github.com/superboy-zjc/a5fee7d574d970728defaa7aa21aa19b",
-        "https://github.com/twbs/bootstrap/releases/tag/v6.0.0-alpha.2",
-        "https://github.com/advisories/GHSA-pj28-6c95-2682"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "bootstrap"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-hhp5-vh47-5858",
-      "name": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into exec",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-hhp5-vh47-5858",
-      "description": "Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
-      "date": "2026-12-02",
-      "affected": [
-        "bootstrap"
-      ],
-      "references": [
-        "https://github.com/twbs/bootstrap/security/advisories/GHSA-hhp5-vh47-5858",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141416",
-        "https://github.com/twbs/bootstrap/commit/0710e4096c854c3be6a4a7a2bba404f93d449993",
-        "https://gist.github.com/superboy-zjc/addeea5eb1e971c01274f72185ba9b1c",
-        "https://github.com/twbs/bootstrap/releases/tag/v6.0.0-alpha.2",
-        "https://github.com/advisories/GHSA-hhp5-vh47-5858"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "bootstrap"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cwmp-x65r-27fv",
-      "name": "Addressable URI#origin= takes the host from the userinfo",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-cwmp-x65r-27fv",
-      "description": "Addressable URI#origin= takes the host from the userinfo",
-      "date": "2026-12-02",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-cwmp-x65r-27fv",
-        "https://github.com/sporkmonger/addressable/commit/56454dd45398d23402243e85ec860d8a6caedbd1",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-cwmp-x65r-27fv"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qg8x-qm93-fw27",
-      "name": "Addressable URI#request_uri returns control characters unencoded with possible HTTP request splittin",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-qg8x-qm93-fw27",
-      "description": "Addressable URI#request_uri returns control characters unencoded with possible HTTP request splitting",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-qg8x-qm93-fw27",
-        "https://github.com/sporkmonger/addressable/commit/1a46f03d6e33c19399e947b13ee5aab5c3a7c586",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-qg8x-qm93-fw27"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-c7j3-jq7p-v3pr",
-      "name": "Addressable URI#hostname strips brackets from hosts that aren't IP literals",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-c7j3-jq7p-v3pr",
-      "description": "Addressable URI#hostname strips brackets from hosts that aren't IP literals",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-c7j3-jq7p-v3pr",
-        "https://github.com/sporkmonger/addressable/commit/b56b49d54f87887fa8f0e42216618eaa9af273de",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-c7j3-jq7p-v3pr"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-v6hg-69pc-4f3f",
-      "name": "Addressable URI normalization takes quadratic time on long runs of combining marks",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-v6hg-69pc-4f3f",
-      "description": "Addressable URI normalization takes quadratic time on long runs of combining marks",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-v6hg-69pc-4f3f",
-        "https://github.com/sporkmonger/addressable/commit/971be7cf4b484d4fed43dad57d5c8d967b5d08e6",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-v6hg-69pc-4f3f"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qrq6-rcpx-pmm6",
-      "name": "Addressable URI userinfo setters store delimiters raw, so the serialized URI names a different host",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-qrq6-rcpx-pmm6",
-      "description": "Addressable URI userinfo setters store delimiters raw, so the serialized URI names a different host",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-qrq6-rcpx-pmm6",
-        "https://github.com/sporkmonger/addressable/commit/651722f370f679ce4cdf64ed1d2c9527d5e6958b",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-qrq6-rcpx-pmm6"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-mrrj-5mhw-rcf2",
-      "name": "Addressable native IDNA backend truncates a host at a pct-encoded NUL when normalizing",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-mrrj-5mhw-rcf2",
-      "description": "Addressable native IDNA backend truncates a host at a pct-encoded NUL when normalizing",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-mrrj-5mhw-rcf2",
-        "https://github.com/sporkmonger/addressable/commit/19da0e8a2f4aed2328b25cbde83d7053890d8972",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-mrrj-5mhw-rcf2"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-x378-rg7m-2c49",
-      "name": "Addressable display_uri shows a deceptive label boundary for a host label that decodes to U+3002",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-x378-rg7m-2c49",
-      "description": "Addressable display_uri shows a deceptive label boundary for a host label that decodes to U+3002",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-x378-rg7m-2c49",
-        "https://github.com/sporkmonger/addressable/commit/7212588b28b9fea6811dd456abc1da214cca6b6b",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-x378-rg7m-2c49"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-h78h-gj97-g737",
-      "name": "Addressable::Template builds its regexp in quadratic time for patterns with non-ASCII characters or ",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-h78h-gj97-g737",
-      "description": "Addressable::Template builds its regexp in quadratic time for patterns with non-ASCII characters or many adjacent expressions",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-h78h-gj97-g737",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141529",
-        "https://github.com/sporkmonger/addressable/commit/ebe911f8623bcc664d2e6df079c96c325ad181c8",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-h78h-gj97-g737"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xj9m-f88p-5j38",
-      "name": "Addressable: Regular Expression Denial of Service in templates with several variables",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-xj9m-f88p-5j38",
-      "description": "Addressable: Regular Expression Denial of Service in templates with several variables",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-xj9m-f88p-5j38",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141528",
-        "https://github.com/sporkmonger/addressable/commit/576662e4791df3cfd17c944041a98f516d3c0734",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-xj9m-f88p-5j38"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xfg6-27c4-wr4r",
-      "name": "Addressable: Regular Expression Denial of Service in templates with exploded variables next to other",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-xfg6-27c4-wr4r",
-      "description": "Addressable: Regular Expression Denial of Service in templates with exploded variables next to other variables",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-xfg6-27c4-wr4r",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141526",
-        "https://github.com/sporkmonger/addressable/commit/576662e4791df3cfd17c944041a98f516d3c0734",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-xfg6-27c4-wr4r"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-grhv-8jgq-r74x",
-      "name": "Addressable: Regular Expression Denial of Service in templates with literal text between expressions",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-grhv-8jgq-r74x",
-      "description": "Addressable: Regular Expression Denial of Service in templates with literal text between expressions",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-grhv-8jgq-r74x",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141527",
-        "https://github.com/sporkmonger/addressable/commit/576662e4791df3cfd17c944041a98f516d3c0734",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-grhv-8jgq-r74x"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-jrfq-gw62-2f3j",
-      "name": "Addressable: Regular Expression Denial of Service in Addressable templates on MRI Ruby 3.2 and Truff",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-jrfq-gw62-2f3j",
-      "description": "Addressable: Regular Expression Denial of Service in Addressable templates on MRI Ruby 3.2 and TruffleRuby",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-jrfq-gw62-2f3j",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141525",
-        "https://github.com/sporkmonger/addressable/commit/576662e4791df3cfd17c944041a98f516d3c0734",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-jrfq-gw62-2f3j"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q5vw-6v74-fg2g",
-      "name": "Addressable::Template#match and #extract take variable names from the URI, so a URI can add or reass",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-q5vw-6v74-fg2g",
-      "description": "Addressable::Template#match and #extract take variable names from the URI, so a URI can add or reassign variables",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-q5vw-6v74-fg2g",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141524",
-        "https://github.com/sporkmonger/addressable/commit/de9e4048f65b2fed2ed6a0b020f41dad77fe53f5",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-q5vw-6v74-fg2g"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7cfw-w2rf-f3jc",
-      "name": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, d",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-7cfw-w2rf-f3jc",
-      "description": "fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",
-      "date": "2026-12-01",
-      "affected": [
-        "fast-xml-parser"
-      ],
-      "references": [
-        "https://github.com/NaturalIntelligence/fast-xml-parser/security/advisories/GHSA-7cfw-w2rf-f3jc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141469",
-        "https://github.com/NaturalIntelligence/fast-xml-parser/commit/4a1623bc23c011fd5ea0b72c21b00f3109688e6c",
-        "https://github.com/NaturalIntelligence/fast-xml-parser/releases/tag/v5.12.1",
-        "https://github.com/advisories/GHSA-7cfw-w2rf-f3jc"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "fast-xml-parser"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-jwjq-c2gw-w78m",
-      "name": "Malicious code in executor-engine (PyPI)",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-jwjq-c2gw-w78m",
-      "description": "Malicious code in executor-engine (PyPI)",
-      "date": "2026-12-01",
-      "affected": [
-        "executor-engine",
-        "executor-engine"
-      ],
-      "references": [
-        "https://github.com/pypa/advisory-database/tree/main/vulns/executor-engine/PYSEC-2026-589.yaml",
-        "https://inspector.pypi.io/project/executor-engine/0.3.5/packages/e8/c5/ddb0a3baebdfd3a3a3e3f73dd1f851e94ee263a07720433adc68dc442058/executor_engine-0.3.5-py3-none-any.whl//executor_engine-setup.pth",
-        "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
-        "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
-        "https://github.com/advisories/GHSA-jwjq-c2gw-w78m"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-2cv2-jjxv-85fg",
-      "name": "Malicious code in funcdesc (PyPI)",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-2cv2-jjxv-85fg",
-      "description": "Malicious code in funcdesc (PyPI)",
-      "date": "2026-12-01",
-      "affected": [
-        "funcdesc",
-        "funcdesc"
-      ],
-      "references": [
-        "https://github.com/pypa/advisory-database/tree/main/vulns/funcdesc/PYSEC-2026-591.yaml",
-        "https://inspector.pypi.io/project/funcdesc/0.2.3/packages/ee/07/a3a5d522d90245b00ba11d6f40608c46ce63b4dad69e51f1a197323c4053/funcdesc-0.2.3-py3-none-any.whl//funcdesc-setup.pth",
-        "https://www.endorlabs.com/learn/shai-hulud-hades-wave-hits-six-pypi-bioinformatics-packages",
-        "https://www.stepsecurity.io/blog/the-hades-campaign-pypi-packages",
-        "https://github.com/advisories/GHSA-2cv2-jjxv-85fg"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5jff-8h8q-r5qx",
-      "name": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-5jff-8h8q-r5qx",
-      "description": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/config",
-        "symfony/config",
-        "symfony/config",
-        "symfony/config"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-5jff-8h8q-r5qx",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-123824",
-        "https://github.com/symfony/symfony/commit/334ef21a6039355c05b123e7df60699be0e28da3",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/config/CVE-2026-123824.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-123824.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-5jff-8h8q-r5qx"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/config",
-          "symfony/config",
-          "symfony/config",
-          "symfony/config"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8f57-m8wj-x65w",
-      "name": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-8f57-m8wj-x65w",
-      "description": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/security-http",
-        "symfony/security-http",
-        "symfony/security-http",
-        "symfony/security-http"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-8f57-m8wj-x65w",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-123746",
-        "https://github.com/symfony/symfony/commit/af0aae5012beedf0a0c3fd581fd8b9ef696240c4",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/security-http/CVE-2026-123746.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-123746.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-8f57-m8wj-x65w"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/security-http",
-          "symfony/security-http",
-          "symfony/security-http",
-          "symfony/security-http"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-fccw-gx6q-mh6c",
-      "name": "Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains ",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-fccw-gx6q-mh6c",
-      "description": "Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
-      "date": "2026-12-01",
-      "affected": [
-        "addressable"
-      ],
-      "references": [
-        "https://github.com/sporkmonger/addressable/security/advisories/GHSA-fccw-gx6q-mh6c",
-        "https://github.com/sporkmonger/addressable/commit/f44193750649a2e05f3971b46b19e9a3f19d35d7",
-        "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0",
-        "https://github.com/advisories/GHSA-fccw-gx6q-mh6c"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "addressable"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q8jq-xrf4-v5j8",
-      "name": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-q8jq-xrf4-v5j8",
-      "description": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/html-sanitizer",
-        "symfony/html-sanitizer",
-        "symfony/html-sanitizer"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-q8jq-xrf4-v5j8",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-121949",
-        "https://github.com/symfony/symfony/commit/50e7a38a8f088601c09669b9d267c9c0228884e1",
-        "https://github.com/symfony/symfony/commit/9da387d0ddbf506eebd5d9e928bfd4f8f455d8b9",
-        "https://github.com/symfony/symfony/commit/f2f47d2eef6c2552c6c5c24953caa94f7901cb43",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/html-sanitizer/CVE-2026-121949.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-121949.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/html-sanitizer",
-          "symfony/html-sanitizer",
-          "symfony/html-sanitizer"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-c76g-9c4c-gxrw",
-      "name": "Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Au",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-c76g-9c4c-gxrw",
-      "description": "Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/html-sanitizer",
-        "symfony/html-sanitizer",
-        "symfony/html-sanitizer"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-c76g-9c4c-gxrw",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-118517",
-        "https://github.com/symfony/symfony/commit/f2f47d2eef6c2552c6c5c24953caa94f7901cb43",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/html-sanitizer/CVE-2026-118517.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-118517.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://symfony.com/cve-2026-118517",
-        "https://github.com/advisories/GHSA-c76g-9c4c-gxrw"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/html-sanitizer",
-          "symfony/html-sanitizer",
-          "symfony/html-sanitizer"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-wm2w-4mgj-vw33",
-      "name": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Ref",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-wm2w-4mgj-vw33",
-      "description": "Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/html-sanitizer",
-        "symfony/html-sanitizer",
-        "symfony/html-sanitizer"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-wm2w-4mgj-vw33",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-121373",
-        "https://github.com/symfony/symfony/commit/2d4c4fe36200858b91132a95076fff3d9de89d26",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/html-sanitizer/CVE-2026-121373.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-121373.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-wm2w-4mgj-vw33"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/html-sanitizer",
-          "symfony/html-sanitizer",
-          "symfony/html-sanitizer"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5w3m-mfwg-9f8r",
-      "name": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slas",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-5w3m-mfwg-9f8r",
-      "description": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/security-http",
-        "symfony/security-http",
-        "symfony/security-http",
-        "symfony/security-http"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-5w3m-mfwg-9f8r",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-118513",
-        "https://github.com/symfony/symfony/commit/0f5e26b664d17cb235ca6b6d15bf4e7ac83d25cb",
-        "https://github.com/symfony/symfony/commit/e885d7549a234530ce1d59121d4ac3ee35b1caea",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/security-http/CVE-2026-118513.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-118513.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://symfony.com/cve-2026-118513",
-        "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/security-http",
-          "symfony/security-http",
-          "symfony/security-http",
-          "symfony/security-http"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-4qpf-57w4-m3wc",
-      "name": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: S",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-4qpf-57w4-m3wc",
-      "description": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/validator",
-        "symfony/validator",
-        "symfony/validator",
-        "symfony/validator",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-4qpf-57w4-m3wc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-123125",
-        "https://github.com/symfony/symfony/commit/3bf8ea37fcb402c5ecc502a3f63012df85a7572e",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-123125.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/validator/CVE-2026-123125.yaml",
-        "https://github.com/advisories/GHSA-4qpf-57w4-m3wc"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/validator",
-          "symfony/validator",
-          "symfony/validator",
-          "symfony/validator",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-gq53-v8w2-gjhj",
-      "name": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Netwo",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-gq53-v8w2-gjhj",
-      "description": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/http-client",
-        "symfony/http-client",
-        "symfony/http-client",
-        "symfony/http-client"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-gq53-v8w2-gjhj",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-121971",
-        "https://github.com/symfony/symfony/commit/64c34e85bd03b3f8a735d8e1af393659dda91d7c",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/http-client/CVE-2026-121971.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-121971.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-gq53-v8w2-gjhj"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/http-client",
-          "symfony/http-client",
-          "symfony/http-client",
-          "symfony/http-client"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-hqp2-7rr8-hf26",
-      "name": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-hqp2-7rr8-hf26",
-      "description": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/serializer",
-        "symfony/serializer",
-        "symfony/serializer",
-        "symfony/serializer",
-        "symfony/serializer"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-hqp2-7rr8-hf26",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-122053",
-        "https://github.com/symfony/symfony/commit/9f7390678a255f7962fb1c81c42b26fa907d3437",
-        "https://github.com/symfony/symfony/commit/fcaf87a93c7fa5b7fe9e9e8382d4ed0d0c52c67c",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/serializer/CVE-2026-122053.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-122053.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-hqp2-7rr8-hf26"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/serializer",
-          "symfony/serializer",
-          "symfony/serializer",
-          "symfony/serializer",
-          "symfony/serializer"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-wg5q-m2ww-f3c9",
-      "name": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs ",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-wg5q-m2ww-f3c9",
-      "description": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/http-kernel",
-        "symfony/http-kernel",
-        "symfony/http-kernel",
-        "symfony/http-kernel"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-wg5q-m2ww-f3c9",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-123339",
-        "https://github.com/symfony/symfony/commit/4b4e683b2c280083c6758bb776af952076add612",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/http-kernel/CVE-2026-123339.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-123339.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-wg5q-m2ww-f3c9"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/http-kernel",
-          "symfony/http-kernel",
-          "symfony/http-kernel",
-          "symfony/http-kernel"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-c7hm-wqwp-f9v8",
-      "name": "Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebindi",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-c7hm-wqwp-f9v8",
-      "description": "Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/http-client",
-        "symfony/http-client",
-        "symfony/http-client",
-        "symfony/http-client"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-c7hm-wqwp-f9v8",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-123119",
-        "https://github.com/symfony/symfony/commit/ab084826b2b5db8d0b91af635fe2b5e1c4f699f9",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/http-client/CVE-2026-123119.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-123119.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://github.com/advisories/GHSA-c7hm-wqwp-f9v8"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/http-client",
-          "symfony/http-client",
-          "symfony/http-client",
-          "symfony/http-client"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3g5q-cfh2-cq67",
-      "name": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3g5q-cfh2-cq67",
-      "description": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
-      "date": "2026-12-01",
-      "affected": [
-        "github.com/nats-io/nats-server/v2",
-        "github.com/nats-io/nats-server/v2"
-      ],
-      "references": [
-        "https://github.com/nats-io/nats-server/security/advisories/GHSA-3g5q-cfh2-cq67",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-58250",
-        "https://github.com/nats-io/nats-server/commit/8dcb26eaea78fdcbe96dbee5986d6019fd5cb94a",
-        "https://github.com/nats-io/nats-server/commit/fc5fe39177533e9dbdd651d2458285bfae1dde27",
-        "https://github.com/nats-io/nats-server/releases/tag/v2.11.17",
-        "https://github.com/nats-io/nats-server/releases/tag/v2.12.8",
-        "https://github.com/advisories/GHSA-3g5q-cfh2-cq67"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/nats-io/nats-server/v2",
-            "github.com/nats-io/nats-server/v2"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/nats-io/nats-server/v2",
-          "github.com/nats-io/nats-server/v2"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-h38r-xrmh-cwhr",
-      "name": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upl",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-h38r-xrmh-cwhr",
-      "description": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/serializer",
-        "symfony/serializer",
-        "symfony/serializer",
-        "symfony/serializer"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-h38r-xrmh-cwhr",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-118515",
-        "https://github.com/symfony/symfony/commit/72ece5bb3084e8233325166357f85c8c0650ee86",
-        "https://github.com/symfony/symfony/commit/c459104eb18ebda31e112c5490970da3f30bd668",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/serializer/CVE-2026-118515.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-118515.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://symfony.com/cve-2026-118515",
-        "https://github.com/advisories/GHSA-h38r-xrmh-cwhr"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/serializer",
-          "symfony/serializer",
-          "symfony/serializer",
-          "symfony/serializer"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cjpr-jw2g-fw99",
-      "name": "Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-cjpr-jw2g-fw99",
-      "description": "Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled",
-      "date": "2026-12-01",
-      "affected": [
-        "json",
-        "json"
-      ],
-      "references": [
-        "https://github.com/ruby/json/security/advisories/GHSA-cjpr-jw2g-fw99",
-        "https://github.com/ruby/json/commit/75e2f6453a3bf79df086ac10e41dbc5b7f124a76",
-        "https://github.com/ruby/json/commit/dcfbbcd36f240c18c3b89e5399105715f70162e3",
-        "https://github.com/ruby/json/releases/tag/v2.18.2",
-        "https://github.com/ruby/json/releases/tag/v2.19.3",
-        "https://github.com/advisories/GHSA-cjpr-jw2g-fw99"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "json",
-            "json"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xqw3-x93m-887x",
-      "name": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-xqw3-x93m-887x",
-      "description": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
-      "date": "2026-12-01",
-      "affected": [
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/symfony",
-        "symfony/routing",
-        "symfony/routing",
-        "symfony/routing",
-        "symfony/routing"
-      ],
-      "references": [
-        "https://github.com/symfony/symfony/security/advisories/GHSA-xqw3-x93m-887x",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-118516",
-        "https://github.com/symfony/symfony/commit/067cde51e29f6d605de4de53322a02c6e23b5416",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/routing/CVE-2026-118516.yaml",
-        "https://github.com/FriendsOfPHP/security-advisories/blob/master/symfony/symfony/CVE-2026-118516.yaml",
-        "https://github.com/symfony/symfony/releases/tag/v5.4.56",
-        "https://github.com/symfony/symfony/releases/tag/v6.4.50",
-        "https://github.com/symfony/symfony/releases/tag/v7.4.23",
-        "https://github.com/symfony/symfony/releases/tag/v8.1.11",
-        "https://symfony.com/cve-2026-118516",
-        "https://github.com/advisories/GHSA-xqw3-x93m-887x"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/symfony",
-          "symfony/routing",
-          "symfony/routing",
-          "symfony/routing",
-          "symfony/routing"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-25mm-r35j-6hgm",
-      "name": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imba",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-25mm-r35j-6hgm",
-      "description": "node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
-      "date": "2026-12-01",
-      "affected": [
-        "tar"
-      ],
-      "references": [
-        "https://github.com/isaacs/node-tar/security/advisories/GHSA-25mm-r35j-6hgm",
-        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
-        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
-        "https://github.com/advisories/GHSA-25mm-r35j-6hgm"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "tar"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7c6x-34q5-4g2j",
-      "name": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-7c6x-34q5-4g2j",
-      "description": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-      "date": "2026-12-01",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-ruby/security/advisories/GHSA-7c6x-34q5-4g2j",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140015",
-        "https://github.com/faye/websocket-driver-ruby/commit/a8085fea980c971cad4dea817183c42efd2290c2",
-        "https://github.com/faye/websocket-driver-ruby/releases/tag/0.9.1",
-        "https://github.com/advisories/GHSA-7c6x-34q5-4g2j"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7487-9gcw-9w8w",
-      "name": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-7487-9gcw-9w8w",
-      "description": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
-      "date": "2026-12-01",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-7487-9gcw-9w8w",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140001",
-        "https://github.com/faye/websocket-driver-node/commit/b1dc2c7d70965bff9349351b856168eeec63b280",
-        "https://github.com/advisories/GHSA-7487-9gcw-9w8w"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-v674-7268-hvqh",
-      "name": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-v674-7268-hvqh",
-      "description": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-      "date": "2026-12-01",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-v674-7268-hvqh",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140002",
-        "https://github.com/faye/websocket-driver-node/commit/189e7b7e75d49e61f2589da995de6e7323db6284",
-        "https://github.com/advisories/GHSA-v674-7268-hvqh"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3qgw-g8j9-rcg4",
-      "name": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3qgw-g8j9-rcg4",
-      "description": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-      "date": "2026-12-01",
-      "affected": [
-        "semver"
-      ],
-      "references": [
-        "https://github.com/python-semver/python-semver/security/advisories/GHSA-3qgw-g8j9-rcg4",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140095",
-        "https://github.com/python-semver/python-semver/commit/fbf1e8f21c050256579de9199e53b6807e49014a",
-        "https://github.com/python-semver/python-semver/releases/tag/3.1.3",
-        "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qppr-rxr4-jjq2",
-      "name": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-qppr-rxr4-jjq2",
-      "description": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
-      "date": "2026-12-01",
-      "affected": [
-        "vite"
-      ],
-      "references": [
-        "https://github.com/vitejs/vite/security/advisories/GHSA-qppr-rxr4-jjq2",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140098",
-        "https://github.com/vitejs/vite/pull/23168",
-        "https://github.com/vitejs/vite/pull/24206",
-        "https://github.com/vitejs/vite/commit/a78fb8a28db01e83611120012bd5d1189bab68aa",
-        "https://github.com/vitejs/vite/commit/e258ce140eef64cf89ff38c410125abd8726f274",
-        "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
-        "https://github.com/advisories/GHSA-qppr-rxr4-jjq2"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "vite"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8wcq-xq25-7fhm",
-      "name": "cookie: Private cookie nonces can repeat in processes that fork",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-8wcq-xq25-7fhm",
-      "description": "cookie: Private cookie nonces can repeat in processes that fork",
-      "date": "2026-12-01",
-      "affected": [
-        "cookie",
-        "cookie"
-      ],
-      "references": [
-        "https://github.com/rwf2/cookie-rs/security/advisories/GHSA-8wcq-xq25-7fhm",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140014",
-        "https://github.com/rwf2/cookie-rs/commit/4a5e0f31fa18731cb8270090f1d173679bca913c",
-        "https://github.com/rwf2/cookie-rs/commit/98de6032defb10ad5e49d83fa1a9bbed1873cbe4",
-        "https://github.com/rwf2/cookie-rs/releases/tag/0.18.3",
-        "https://rustsec.org/advisories/RUSTSEC-2026-0594.html",
-        "https://github.com/advisories/GHSA-8wcq-xq25-7fhm"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
-    "symfony/symfony": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-    "symfony/config": "Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-    "symfony/security-http": "Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
-    "symfony/html-sanitizer": "Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host",
-    "symfony/validator": "Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: S",
-    "symfony/http-client": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Netwo",
-    "symfony/serializer": "Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
-    "symfony/http-kernel": "Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs ",
-    "github.com/nats-io/nats-server/v2": "NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
-    "symfony/routing": "Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-"
+    "github.com/pion/dtls/v4": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+    "github.com/pion/dtls/v3": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+    "github.com/pion/dtls/v2": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+    "github.com/moby/moby": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+    "github.com/docker/docker": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+    "github.com/moby/moby/v2": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
+    "Samsung/CredSweeper": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+    "@theia/request": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+    "@theia/core": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+    "@theia/terminal": "Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution",
+    "typo3/cms-backend": "TYPO3 CMS backend exposes restricted page information through the localization wizard",
+    "tastyigniter/ti-ext-payregister": "TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment",
+    "laravel/framework": "Laravel: Empty array key validation bypass",
+    "github.com/pion/dtls": "Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS han",
+    "@waline/client": "Waline: UserList stored XSS via unescaped commenter fields",
+    "go.opentelemetry.io/collector/config/configgrpc": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+    "go.opentelemetry.io/collector/config/confighttp": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
+    "github.com/vapor/jwt-kit": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
+    "typo3/cms-lowlevel": "TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+    "@convex-dev/auth": "Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+    "github.com/ckotzbauer/vulnerability-operator": "vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler"
   },
   "malicious_packages": {
     "npm": {},
