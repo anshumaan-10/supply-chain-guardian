@@ -1,8 +1,41 @@
 {
   "version": "2026.12.04",
-  "last_updated": "2026-12-04T07:31:05.437416+00:00",
+  "last_updated": "2026-12-04T20:19:17.305367+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-w3gc-668g-rf8f",
+      "name": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-w3gc-668g-rf8f",
+      "description": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "date": "2026-12-04",
+      "affected": [
+        "cross-spawn",
+        "cross-spawn"
+      ],
+      "references": [
+        "https://github.com/moxystudio/node-cross-spawn/security/advisories/GHSA-w3gc-668g-rf8f",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-137197",
+        "https://github.com/moxystudio/node-cross-spawn/pull/196",
+        "https://github.com/moxystudio/node-cross-spawn/pull/197",
+        "https://github.com/moxystudio/node-cross-spawn/commit/4a15965b05415e9f817315206771b25558804b16",
+        "https://github.com/moxystudio/node-cross-spawn/commit/d0ead352a7380492cbb0f6548fa86f19448323c9",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v6.0.8",
+        "https://github.com/moxystudio/node-cross-spawn/releases/tag/v7.1.1",
+        "https://github.com/advisories/GHSA-w3gc-668g-rf8f"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "cross-spawn",
+            "cross-spawn"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-m6qr-m48x-3xhh",
       "name": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
@@ -1432,50 +1465,6 @@
         ]
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6m9p-4h64-m6vh",
-      "name": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-6m9p-4h64-m6vh",
-      "description": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
-      "date": "2026-12-03",
-      "affected": [
-        "github.com/moby/moby",
-        "github.com/moby/moby",
-        "github.com/docker/docker",
-        "github.com/docker/docker",
-        "github.com/moby/moby/v2"
-      ],
-      "references": [
-        "https://github.com/moby/moby/security/advisories/GHSA-6m9p-4h64-m6vh",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-92542",
-        "https://github.com/moby/moby/commit/1150173bb7e8c76866125aafe107eb3135e8e6eb",
-        "https://github.com/moby/moby/commit/250d0dd1b69942c9aa05fddd851414d1824c0534",
-        "https://github.com/moby/moby/commit/7661845b294b7dc0dcfda5b755cd99a65ef511b8",
-        "https://github.com/moby/moby/releases/tag/docker-v29.8.2",
-        "https://github.com/advisories/GHSA-6m9p-4h64-m6vh"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/moby/moby",
-            "github.com/moby/moby",
-            "github.com/docker/docker",
-            "github.com/docker/docker",
-            "github.com/moby/moby/v2"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/moby/moby",
-          "github.com/moby/moby",
-          "github.com/docker/docker",
-          "github.com/docker/docker",
-          "github.com/moby/moby/v2"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
@@ -1490,10 +1479,7 @@
     "github.com/getfider/fider": "Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover",
     "github.com/pion/dtls/v4": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
     "github.com/pion/dtls/v3": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
-    "github.com/pion/dtls/v2": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
-    "github.com/moby/moby": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
-    "github.com/docker/docker": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks",
-    "github.com/moby/moby/v2": "Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks"
+    "github.com/pion/dtls/v2": "Pion DTLS: Client authentication bypass when client and server connections share a session store"
   },
   "malicious_packages": {
     "npm": {},
