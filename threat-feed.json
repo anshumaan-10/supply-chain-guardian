@@ -1,8 +1,498 @@
 {
-  "version": "2026.12.07",
-  "last_updated": "2026-12-07T06:33:38.351392+00:00",
+  "version": "2026.12.08",
+  "last_updated": "2026-12-08T01:17:09.311011+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-m823-94r5-rmmj",
+      "name": "Dragonfly: Content-Disposition CRLF Header Injection",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-m823-94r5-rmmj",
+      "description": "Dragonfly: Content-Disposition CRLF Header Injection",
+      "date": "2026-12-07",
+      "affected": [
+        "dragonfly"
+      ],
+      "references": [
+        "https://github.com/markevans/dragonfly/security/advisories/GHSA-m823-94r5-rmmj",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-97379",
+        "https://github.com/markevans/dragonfly/pull/531",
+        "https://github.com/markevans/dragonfly/commit/6a4a81e765d8e3ca38836bb7044f233718319ed8",
+        "https://github.com/advisories/GHSA-m823-94r5-rmmj"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "rubygems": [
+            "dragonfly"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-647v-fx48-f595",
+      "name": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-647v-fx48-f595",
+      "description": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "date": "2026-12-07",
+      "affected": [
+        "whatsapp-api-js"
+      ],
+      "references": [
+        "https://github.com/Secreto31126/whatsapp-api-js/security/advisories/GHSA-647v-fx48-f595",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-84991",
+        "https://github.com/Secreto31126/whatsapp-api-js/commit/0e24308daeb5964fdc4e46e50766ff977b632e8b",
+        "https://github.com/Secreto31126/whatsapp-api-js/commit/f900a096abc8bda2525acf368e65f2c035098fc8",
+        "https://github.com/Secreto31126/whatsapp-api-js/releases/tag/6.2.2",
+        "https://github.com/advisories/GHSA-647v-fx48-f595"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "whatsapp-api-js"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-5r4m-2pw8-7gvw",
+      "name": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-suppl",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-5r4m-2pw8-7gvw",
+      "description": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+      "date": "2026-12-07",
+      "affected": [
+        "express-restify-mongoose"
+      ],
+      "references": [
+        "https://github.com/florianholzapfel/express-restify-mongoose/security/advisories/GHSA-5r4m-2pw8-7gvw",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-85281",
+        "https://github.com/florianholzapfel/express-restify-mongoose/commit/a76fa1134b102af8306ccada617f7678e65db6ba",
+        "https://github.com/florianholzapfel/express-restify-mongoose/commit/db9b8dcc0539a8f4ec5149e93840b95d47dcfd83",
+        "https://github.com/florianholzapfel/express-restify-mongoose/releases/tag/9.0.13",
+        "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "express-restify-mongoose"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-4h7c-rcfg-mqmw",
+      "name": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLea",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-4h7c-rcfg-mqmw",
+      "description": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
+      "date": "2026-12-07",
+      "affected": [
+        "github.com/nyaruka/phonenumbers/v2",
+        "github.com/nyaruka/phonenumbers"
+      ],
+      "references": [
+        "https://github.com/nyaruka/phonenumbers/security/advisories/GHSA-4h7c-rcfg-mqmw",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81492",
+        "https://github.com/nyaruka/phonenumbers/pull/269",
+        "https://github.com/nyaruka/phonenumbers/commit/be30c4cfc1ff5ff9b9213fadaee54e12a5e55a1c",
+        "https://github.com/nyaruka/phonenumbers/commit/f8908146a0f52100a499a3e940a6243a1d5b1a6a",
+        "https://github.com/nyaruka/phonenumbers/releases/tag/v1.8.1",
+        "https://github.com/nyaruka/phonenumbers/releases/tag/v2.0.4",
+        "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/nyaruka/phonenumbers/v2",
+            "github.com/nyaruka/phonenumbers"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/nyaruka/phonenumbers/v2",
+          "github.com/nyaruka/phonenumbers"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-374v-j3m9-frpm",
+      "name": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-374v-j3m9-frpm",
+      "description": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+      "date": "2026-12-07",
+      "affected": [
+        "github.com/nyaruka/phonenumbers/v2",
+        "github.com/nyaruka/phonenumbers"
+      ],
+      "references": [
+        "https://github.com/nyaruka/phonenumbers/security/advisories/GHSA-374v-j3m9-frpm",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81193",
+        "https://github.com/nyaruka/phonenumbers/pull/268",
+        "https://github.com/nyaruka/phonenumbers/commit/be30c4cfc1ff5ff9b9213fadaee54e12a5e55a1c",
+        "https://github.com/nyaruka/phonenumbers/commit/d8822927a23f06bbe0fd2fa786540452a08c2487",
+        "https://github.com/nyaruka/phonenumbers/releases/tag/v1.8.1",
+        "https://github.com/nyaruka/phonenumbers/releases/tag/v2.0.4",
+        "https://github.com/advisories/GHSA-374v-j3m9-frpm"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/nyaruka/phonenumbers/v2",
+            "github.com/nyaruka/phonenumbers"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/nyaruka/phonenumbers/v2",
+          "github.com/nyaruka/phonenumbers"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c57w-9q2x-54pc",
+      "name": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-c57w-9q2x-54pc",
+      "description": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "date": "2026-12-07",
+      "affected": [
+        "morgan"
+      ],
+      "references": [
+        "https://github.com/python-morgan/morgan/security/advisories/GHSA-c57w-9q2x-54pc",
+        "https://github.com/python-morgan/morgan/commit/d10c6a433df45d903f40069fe87dcadd9734f82e",
+        "https://github.com/python-morgan/morgan/releases/tag/v0.15.0",
+        "https://github.com/advisories/GHSA-c57w-9q2x-54pc"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-9cxw-hp3c-637x",
+      "name": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-9cxw-hp3c-637x",
+      "description": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+      "date": "2026-12-07",
+      "affected": [
+        "kimai/kimai"
+      ],
+      "references": [
+        "https://github.com/kimai/kimai/security/advisories/GHSA-9cxw-hp3c-637x",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-63008",
+        "https://github.com/kimai/kimai/pull/5971",
+        "https://github.com/kimai/kimai/commit/a2c1c71cfca58bd276dc1a91fb3c7654311a766a",
+        "https://github.com/kimai/kimai/commit/bed9fe3ae3a578c8e63d2eccbbc2722398168c57",
+        "https://github.com/kimai/kimai/releases/tag/2.60.0",
+        "https://www.kimai.org/en/security/ghsa-9cxw-hp3c-637x",
+        "https://github.com/advisories/GHSA-9cxw-hp3c-637x"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "kimai/kimai"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-x88r-fhx7-52h6",
+      "name": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-x88r-fhx7-52h6",
+      "description": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "date": "2026-12-07",
+      "affected": [
+        "nextcloud-mcp-server"
+      ],
+      "references": [
+        "https://github.com/cbcoutinho/nextcloud-mcp-server/security/advisories/GHSA-x88r-fhx7-52h6",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62970",
+        "https://github.com/cbcoutinho/nextcloud-mcp-server/pull/974",
+        "https://github.com/cbcoutinho/nextcloud-mcp-server/commit/9739058e94510433a587fdb9fa38aee2d5325e40",
+        "https://github.com/cbcoutinho/nextcloud-mcp-server/releases/tag/v0.126.4",
+        "https://github.com/advisories/GHSA-x88r-fhx7-52h6"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-h9jm-vfr6-ppcp",
+      "name": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user se",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-h9jm-vfr6-ppcp",
+      "description": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+      "date": "2026-12-07",
+      "affected": [
+        "github.com/versity/versitygw"
+      ],
+      "references": [
+        "https://github.com/versity/versitygw/security/advisories/GHSA-h9jm-vfr6-ppcp",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-64854",
+        "https://github.com/versity/versitygw/commit/9ac52cd5c7fe210db5d2323f7cff65d3c76c9f6e",
+        "https://github.com/versity/versitygw/releases/tag/v1.7.0",
+        "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/versity/versitygw"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/versity/versitygw"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-4j3m-92w4-89g3",
+      "name": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-4j3m-92w4-89g3",
+      "description": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+      "date": "2026-12-07",
+      "affected": [
+        "github.com/versity/versitygw"
+      ],
+      "references": [
+        "https://github.com/versity/versitygw/security/advisories/GHSA-4j3m-92w4-89g3",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-64853",
+        "https://github.com/versity/versitygw/commit/67aaa80d999f225724c90f8f9f562e4163075580",
+        "https://github.com/versity/versitygw/releases/tag/v1.7.0",
+        "https://github.com/advisories/GHSA-4j3m-92w4-89g3"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/versity/versitygw"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/versity/versitygw"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-q4wx-wj4j-4657",
+      "name": "OpenDJ Unbounded VLV offset array allocation \u2192 memory-exhaustion DoS",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-q4wx-wj4j-4657",
+      "description": "OpenDJ Unbounded VLV offset array allocation \u2192 memory-exhaustion DoS",
+      "date": "2026-12-07",
+      "affected": [
+        "org.openidentityplatform.opendj:opendj-server-legacy"
+      ],
+      "references": [
+        "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-q4wx-wj4j-4657",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62375",
+        "https://github.com/OpenIdentityPlatform/OpenDJ/commit/5fa8ed760437453c7694ce9e8bd76d21e2f5d683",
+        "https://github.com/OpenIdentityPlatform/OpenDJ/releases/tag/5.1.2",
+        "https://github.com/advisories/GHSA-q4wx-wj4j-4657"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qj63-3vrg-vcfx",
+      "name": "OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-qj63-3vrg-vcfx",
+      "description": "OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
+      "date": "2026-12-07",
+      "affected": [
+        "org.openidentityplatform.opendj:opendj-server-legacy"
+      ],
+      "references": [
+        "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-qj63-3vrg-vcfx",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62373",
+        "https://github.com/OpenIdentityPlatform/OpenDJ/commit/80e9ebd30a966c3d445575b4d20be77f4b7f8dfb",
+        "https://github.com/OpenIdentityPlatform/OpenDJ/releases/tag/5.1.2",
+        "https://github.com/advisories/GHSA-qj63-3vrg-vcfx"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-fpxw-qr53-pxfp",
+      "name": "LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LL",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-fpxw-qr53-pxfp",
+      "description": "LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+      "date": "2026-12-07",
+      "affected": [
+        "llm-council-core"
+      ],
+      "references": [
+        "https://github.com/amiable-dev/llm-council/security/advisories/GHSA-fpxw-qr53-pxfp",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77304",
+        "https://github.com/amiable-dev/llm-council/issues/540",
+        "https://github.com/amiable-dev/llm-council/issues/543",
+        "https://github.com/amiable-dev/llm-council/pull/564",
+        "https://github.com/amiable-dev/llm-council/pull/565",
+        "https://github.com/amiable-dev/llm-council/commit/548d5f0b70175c8e1250e35bf8e5f29693bc3536",
+        "https://github.com/amiable-dev/llm-council/commit/64188d47c4238819a33f2f5c5d9addba264b1d1d",
+        "https://github.com/amiable-dev/llm-council/releases/tag/v0.39.0",
+        "https://github.com/advisories/GHSA-fpxw-qr53-pxfp"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-2756-j7rr-9464",
+      "name": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-2756-j7rr-9464",
+      "description": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "date": "2026-12-07",
+      "affected": [
+        "unzipper"
+      ],
+      "references": [
+        "https://github.com/ZJONSSON/node-unzipper/security/advisories/GHSA-2756-j7rr-9464",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-59972",
+        "https://github.com/ZJONSSON/node-unzipper/commit/dd164d828787396d3b657ec08291dac885c11c87",
+        "https://github.com/advisories/GHSA-2756-j7rr-9464"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "unzipper"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-grm3-hcqf-hm28",
+      "name": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-grm3-hcqf-hm28",
+      "description": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "date": "2026-12-07",
+      "affected": [
+        "everos",
+        "everos"
+      ],
+      "references": [
+        "https://github.com/EverMind-AI/EverOS/security/advisories/GHSA-grm3-hcqf-hm28",
+        "https://github.com/EverMind-AI/EverOS/pull/366",
+        "https://github.com/EverMind-AI/EverOS/commit/42629dfd4d06dc833cb662a6592aa4cb8e69828b",
+        "https://github.com/EverMind-AI/EverOS/releases/tag/v1.2.1",
+        "https://github.com/advisories/GHSA-grm3-hcqf-hm28"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-rh46-vc3j-w2w3",
+      "name": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-rh46-vc3j-w2w3",
+      "description": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "date": "2026-12-07",
+      "affected": [
+        "github.com/openbao/openbao/v2",
+        "github.com/openbao/openbao"
+      ],
+      "references": [
+        "https://github.com/openbao/openbao/security/advisories/GHSA-rh46-vc3j-w2w3",
+        "https://github.com/openbao/openbao/pull/3831",
+        "https://github.com/openbao/openbao/pull/3832",
+        "https://github.com/openbao/openbao/commit/1dd5a82ae1964bb95efc7e22d532d8516d639187",
+        "https://github.com/openbao/openbao/commit/5b2d1a7575183d35a5e2566ad2edd9fec799e5b5",
+        "https://github.com/openbao/openbao/releases/tag/v2.6.2",
+        "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/openbao/openbao/v2",
+            "github.com/openbao/openbao"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/openbao/openbao/v2",
+          "github.com/openbao/openbao"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-5qxq-cgm8-6j7r",
+      "name": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-ex",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-5qxq-cgm8-6j7r",
+      "description": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "date": "2026-12-07",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-5qxq-cgm8-6j7r",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140119",
+        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-343g-5v7x-x325",
+      "name": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable O",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-343g-5v7x-x325",
+      "description": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "date": "2026-12-07",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-343g-5v7x-x325",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-140118",
+        "https://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.0",
+        "https://github.com/advisories/GHSA-343g-5v7x-x325"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-9239-v992-p74f",
       "name": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
@@ -789,580 +1279,17 @@
       ],
       "detection_signatures": {},
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-386w-3w6q-9c53",
-      "name": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-386w-3w6q-9c53",
-      "description": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-386w-3w6q-9c53",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144405",
-        "https://github.com/tox-dev/filelock/pull/968",
-        "https://github.com/tox-dev/filelock/commit/571eb998ea65c1cdd54157c70e4c592e6ac3cd04",
-        "https://github.com/tox-dev/filelock/releases/tag/4.2.12",
-        "https://github.com/advisories/GHSA-386w-3w6q-9c53"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-786j-gfwp-vhm5",
-      "name": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest o",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-786j-gfwp-vhm5",
-      "description": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
-      "date": "2026-12-04",
-      "affected": [
-        "@intlify/shared",
-        "@intlify/shared",
-        "@intlify/shared",
-        "@intlify/shared",
-        "@intlify/vue-i18n-core",
-        "@intlify/vue-i18n-core",
-        "@intlify/vue-i18n-core",
-        "@intlify/vue-i18n-core",
-        "@intlify/core",
-        "@intlify/core"
-      ],
-      "references": [
-        "https://github.com/intlify/vue-i18n/security/advisories/GHSA-786j-gfwp-vhm5",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144406",
-        "https://github.com/intlify/vue-i18n/pull/2793",
-        "https://github.com/intlify/vue-i18n/commit/813da5eee6b755c544755d86c341c84fbbecac9f",
-        "https://github.com/intlify/vue-i18n/commit/a3b3d0a8e81d2b2b7a39b197d8e359fe27e1e0af",
-        "https://github.com/intlify/vue-i18n/releases/tag/v11.4.22",
-        "https://github.com/intlify/vue-i18n/releases/tag/v12.0.0-alpha.13",
-        "https://github.com/advisories/GHSA-786j-gfwp-vhm5"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@intlify/shared",
-            "@intlify/shared",
-            "@intlify/shared",
-            "@intlify/shared",
-            "@intlify/vue-i18n-core",
-            "@intlify/vue-i18n-core",
-            "@intlify/vue-i18n-core",
-            "@intlify/vue-i18n-core",
-            "@intlify/core",
-            "@intlify/core"
-          ]
-        },
-        "compromised_actions": [
-          "@intlify/shared",
-          "@intlify/shared",
-          "@intlify/shared",
-          "@intlify/shared",
-          "@intlify/vue-i18n-core",
-          "@intlify/vue-i18n-core",
-          "@intlify/vue-i18n-core",
-          "@intlify/vue-i18n-core",
-          "@intlify/core",
-          "@intlify/core"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-9qc3-h48f-7h96",
-      "name": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-9qc3-h48f-7h96",
-      "description": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
-      "date": "2026-12-04",
-      "affected": [
-        "@intlify/shared",
-        "@intlify/shared",
-        "@intlify/shared",
-        "@intlify/shared",
-        "@intlify/vue-i18n-core",
-        "@intlify/vue-i18n-core",
-        "@intlify/vue-i18n-core",
-        "@intlify/vue-i18n-core",
-        "@intlify/core",
-        "@intlify/core"
-      ],
-      "references": [
-        "https://github.com/intlify/vue-i18n/security/advisories/GHSA-9qc3-h48f-7h96",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144408",
-        "https://github.com/intlify/vue-i18n/pull/2769",
-        "https://github.com/intlify/vue-i18n/commit/addbc3aa1bebb5542541c4ef08968e2cd0ea2d71",
-        "https://github.com/intlify/vue-i18n/commit/ef52989d0dde9e12fa3c7fc25494b306f7f05d93",
-        "https://github.com/intlify/vue-i18n/releases/tag/v11.4.19",
-        "https://github.com/intlify/vue-i18n/releases/tag/v12.0.0-alpha.10",
-        "https://github.com/advisories/GHSA-9qc3-h48f-7h96"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@intlify/shared",
-            "@intlify/shared",
-            "@intlify/shared",
-            "@intlify/shared",
-            "@intlify/vue-i18n-core",
-            "@intlify/vue-i18n-core",
-            "@intlify/vue-i18n-core",
-            "@intlify/vue-i18n-core",
-            "@intlify/core",
-            "@intlify/core"
-          ]
-        },
-        "compromised_actions": [
-          "@intlify/shared",
-          "@intlify/shared",
-          "@intlify/shared",
-          "@intlify/shared",
-          "@intlify/vue-i18n-core",
-          "@intlify/vue-i18n-core",
-          "@intlify/vue-i18n-core",
-          "@intlify/vue-i18n-core",
-          "@intlify/core",
-          "@intlify/core"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-9gqj-583v-mpqp",
-      "name": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-9gqj-583v-mpqp",
-      "description": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
-      "date": "2026-12-04",
-      "affected": [
-        "istio.io/istio"
-      ],
-      "references": [
-        "https://github.com/istio/istio/security/advisories/GHSA-9gqj-583v-mpqp",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145239",
-        "https://github.com/istio/istio/issues/62522",
-        "https://github.com/istio/istio/pull/62558",
-        "https://github.com/istio/istio/pull/62636",
-        "https://github.com/istio/istio/pull/62644",
-        "https://github.com/istio/istio/pull/62645",
-        "https://github.com/istio/istio/commit/6a20e06275da959a4d06ffbcc8260e5891d0143c",
-        "https://github.com/istio/istio/commit/9dbea67dd920f0d52ae3d1acb865c750375086bb",
-        "https://github.com/istio/istio/commit/d06f9cb29e319153d6806474405032bbbfd99561",
-        "https://github.com/istio/istio/commit/d9fa8b0cb2f652579659bde1ebcf7b3bdf013471",
-        "https://github.com/istio/istio/releases/tag/1.30.8",
-        "https://github.com/istio/istio/releases/tag/1.31.4",
-        "https://github.com/istio/istio/releases/tag/1.32.0",
-        "https://github.com/advisories/GHSA-9gqj-583v-mpqp"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "istio.io/istio"
-          ]
-        },
-        "compromised_actions": [
-          "istio.io/istio"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7m6f-j3gp-2r53",
-      "name": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the ho",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-7m6f-j3gp-2r53",
-      "description": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the host case",
-      "date": "2026-12-04",
-      "affected": [
-        "istio.io/istio"
-      ],
-      "references": [
-        "https://github.com/istio/istio/security/advisories/GHSA-7m6f-j3gp-2r53",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145236",
-        "https://github.com/istio/istio/commit/159ac99d3291f0e30f72464ec7138af3ffd0dcd9",
-        "https://github.com/istio/istio/commit/4f9c89717ca86bd65f8904f0800589500fde0c6d",
-        "https://github.com/istio/istio/commit/56134aab6a8e7836a209ed813ec09376f31edcdd",
-        "https://github.com/istio/istio/commit/86660fdfa037ccadcc9341299e5d66574ec3eec7",
-        "https://github.com/istio/istio/releases/tag/1.30.8",
-        "https://github.com/istio/istio/releases/tag/1.31.4",
-        "https://github.com/istio/istio/releases/tag/1.32.0",
-        "https://github.com/advisories/GHSA-7m6f-j3gp-2r53"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "istio.io/istio"
-          ]
-        },
-        "compromised_actions": [
-          "istio.io/istio"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cxwg-46mx-q8hf",
-      "name": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-cxwg-46mx-q8hf",
-      "description": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
-      "date": "2026-12-04",
-      "affected": [
-        "istio.io/istio"
-      ],
-      "references": [
-        "https://github.com/istio/istio/security/advisories/GHSA-cxwg-46mx-q8hf",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145240",
-        "https://github.com/istio/istio/commit/2c421b93f73e4c4dad2257ef012b0eb8096ec3cd",
-        "https://github.com/istio/istio/commit/84087332129a734b612f6ef5ec916eeeb02c6715",
-        "https://github.com/istio/istio/commit/dd6f272a9f0d5cbfe6edd36365def9d0f2bba5ed",
-        "https://github.com/istio/istio/commit/e0882256f1841ebe6567c15cc74504e41384605b",
-        "https://github.com/istio/istio/releases/tag/1.30.8",
-        "https://github.com/istio/istio/releases/tag/1.31.4",
-        "https://github.com/istio/istio/releases/tag/1.32.0",
-        "https://github.com/advisories/GHSA-cxwg-46mx-q8hf"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "istio.io/istio"
-          ]
-        },
-        "compromised_actions": [
-          "istio.io/istio"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-635j-qv98-9275",
-      "name": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-635j-qv98-9275",
-      "description": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
-      "date": "2026-12-04",
-      "affected": [
-        "istio.io/istio"
-      ],
-      "references": [
-        "https://github.com/istio/istio/security/advisories/GHSA-635j-qv98-9275",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145238",
-        "https://github.com/istio/istio/commit/01210af6e0ce7b59abed5a5423a9956d76cd8544",
-        "https://github.com/istio/istio/commit/1c37c1e13cf2b7d9b47cfd3cbe76fced2ec9d411",
-        "https://github.com/istio/istio/commit/90e57800ee6c5d653f2d87db960492b76b72e7da",
-        "https://github.com/istio/istio/commit/a079f649cbcb984cd8d9330699e165b89ff1f6a1",
-        "https://github.com/istio/istio/releases/tag/1.30.8",
-        "https://github.com/istio/istio/releases/tag/1.31.4",
-        "https://github.com/istio/istio/releases/tag/1.32.0",
-        "https://github.com/advisories/GHSA-635j-qv98-9275"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "istio.io/istio"
-          ]
-        },
-        "compromised_actions": [
-          "istio.io/istio"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-fc57-wfhg-7c2w",
-      "name": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-fc57-wfhg-7c2w",
-      "description": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
-      "date": "2026-12-04",
-      "affected": [
-        "gotatun"
-      ],
-      "references": [
-        "https://github.com/mullvad/gotatun/security/advisories/GHSA-fc57-wfhg-7c2w",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144412",
-        "https://github.com/mullvad/gotatun/pull/200",
-        "https://github.com/mullvad/gotatun/commit/891e2137bb4b42e50b6af59dfffe51de6494f55c",
-        "https://github.com/mullvad/gotatun/releases/tag/v0.10.0",
-        "https://github.com/advisories/GHSA-fc57-wfhg-7c2w"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cxjx-4v5m-2vfx",
-      "name": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-cxjx-4v5m-2vfx",
-      "description": "JimuReport password-less shares expose unauthenticated SQL injection in /jmreport/qurestSql",
-      "date": "2026-12-04",
-      "affected": [
-        "org.jeecgframework.jimureport:jimureport-spring-boot4-starter"
-      ],
-      "references": [
-        "https://github.com/jeecgboot/JeecgBoot/security/advisories/GHSA-cxjx-4v5m-2vfx",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144417",
-        "https://github.com/jeecgboot/jimureport/releases/tag/v2.5.4",
-        "https://github.com/advisories/GHSA-cxjx-4v5m-2vfx"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-rr2c-p22p-6r9r",
-      "name": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-rr2c-p22p-6r9r",
-      "description": "Istio: Ambient mode mTLS bypass via PeerAuthentication bug",
-      "date": "2026-12-04",
-      "affected": [
-        "istio.io/istio"
-      ],
-      "references": [
-        "https://github.com/istio/istio/security/advisories/GHSA-rr2c-p22p-6r9r",
-        "https://github.com/istio/istio/commit/03a427bc69a4621d2e6006c0f18bc873a6d23d3a",
-        "https://github.com/istio/istio/commit/30de921835cb2e1ca5ae4538cccc7b4f2beeaa29",
-        "https://github.com/istio/istio/commit/33369baf78eb3219f712fe48e8074f90d51f0202",
-        "https://github.com/istio/istio/commit/7bc0eb20bc839d467968b426d73e42dd7addaba3",
-        "https://github.com/istio/istio/releases/tag/1.30.8",
-        "https://github.com/istio/istio/releases/tag/1.31.4",
-        "https://github.com/istio/istio/releases/tag/1.32.0",
-        "https://github.com/advisories/GHSA-rr2c-p22p-6r9r"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "istio.io/istio"
-          ]
-        },
-        "compromised_actions": [
-          "istio.io/istio"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q3c8-h5pg-2836",
-      "name": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-q3c8-h5pg-2836",
-      "description": "websocket-driver: Excessive memory use caused by draft-75/76 buffering",
-      "date": "2026-12-04",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-ruby/security/advisories/GHSA-q3c8-h5pg-2836",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144293",
-        "https://github.com/faye/websocket-driver-ruby/commit/5a0bd6f9cbaa800a3796aa974120ad8bdb38ab35",
-        "https://github.com/faye/websocket-driver-ruby/releases/tag/0.9.2",
-        "https://github.com/advisories/GHSA-q3c8-h5pg-2836"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xr87-hm5c-qpwp",
-      "name": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the se",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-xr87-hm5c-qpwp",
-      "description": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
-      "date": "2026-12-04",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-ruby/security/advisories/GHSA-xr87-hm5c-qpwp",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144294",
-        "https://github.com/faye/websocket-driver-ruby/commit/58328fb0c78b733060a59f8d02bbd9b4210b26e3",
-        "https://github.com/faye/websocket-driver-ruby/releases/tag/0.9.2",
-        "https://github.com/advisories/GHSA-xr87-hm5c-qpwp"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "rubygems": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-mxfr-rg9v-vp3c",
-      "name": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as req",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-mxfr-rg9v-vp3c",
-      "description": "websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers",
-      "date": "2026-12-04",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-mxfr-rg9v-vp3c",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144303",
-        "https://github.com/faye/websocket-driver-node/commit/66486511c8b90ce6de4ea5b613109562f4cb5900",
-        "https://github.com/faye/websocket-driver-node/releases/tag/0.8.3",
-        "https://github.com/advisories/GHSA-mxfr-rg9v-vp3c"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-pgmr-8h6h-x8vv",
-      "name": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the se",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-pgmr-8h6h-x8vv",
-      "description": "websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
-      "date": "2026-12-04",
-      "affected": [
-        "websocket-driver"
-      ],
-      "references": [
-        "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-pgmr-8h6h-x8vv",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144302",
-        "https://github.com/faye/websocket-driver-node/commit/7f2a3f45971e302db460b5c9a1bf086dbc1cecf4",
-        "https://github.com/faye/websocket-driver-node/releases/tag/0.8.3",
-        "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "websocket-driver"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-c8pq-854x-25q2",
-      "name": "Socket.IO: Engine.IO DoS via memory exhaustion",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-c8pq-854x-25q2",
-      "description": "Socket.IO: Engine.IO DoS via memory exhaustion",
-      "date": "2026-12-04",
-      "affected": [
-        "engine.io"
-      ],
-      "references": [
-        "https://github.com/socketio/socket.io/security/advisories/GHSA-c8pq-854x-25q2",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144306",
-        "https://github.com/socketio/socket.io/commit/f0df289212e6ff138723933e33db891796f4d3d1",
-        "https://github.com/socketio/socket.io/releases/tag/engine.io@6.6.13",
-        "https://github.com/advisories/GHSA-c8pq-854x-25q2"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "engine.io"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3924-r96c-gp9w",
-      "name": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-3924-r96c-gp9w",
-      "description": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
-      "date": "2026-12-04",
-      "affected": [
-        "minimatch"
-      ],
-      "references": [
-        "https://github.com/isaacs/minimatch/security/advisories/GHSA-3924-r96c-gp9w",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141514",
-        "https://github.com/isaacs/minimatch/commit/1c1198638b1df8fa0d688b55380bbfbe59fee908",
-        "https://github.com/advisories/GHSA-3924-r96c-gp9w"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "minimatch"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q7gf-2v9f-xq2p",
-      "name": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area s",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-q7gf-2v9f-xq2p",
-      "description": "pymonocypher: argon2i_32 can overflow the heap on 32-bit builds when nb_blocks >= 2**22 (work area size wraps)",
-      "date": "2026-12-04",
-      "affected": [
-        "pymonocypher"
-      ],
-      "references": [
-        "https://github.com/jetperch/pymonocypher/security/advisories/GHSA-q7gf-2v9f-xq2p",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141548",
-        "https://github.com/jetperch/pymonocypher/commit/f741a01864e97ab4069d9f9f85a286ebb2d280ec",
-        "https://github.com/jetperch/pymonocypher/releases/tag/v4.0.3.6",
-        "https://github.com/advisories/GHSA-q7gf-2v9f-xq2p"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-hh7f-fmp2-c679",
-      "name": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in th",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-hh7f-fmp2-c679",
-      "description": "Potato: SSRF protection in /api/web_agent/proxy can be bypassed with a redirect or a backslash in the URL",
-      "date": "2026-12-04",
-      "affected": [
-        "potato-annotation"
-      ],
-      "references": [
-        "https://github.com/davidjurgens/potato/security/advisories/GHSA-hh7f-fmp2-c679",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141557",
-        "https://github.com/davidjurgens/potato/commit/4e6f4d8c4a2160cdea6cafe0c0ec58badc4ce18d",
-        "https://github.com/davidjurgens/potato/releases/tag/v2.14.1",
-        "https://github.com/advisories/GHSA-hh7f-fmp2-c679"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
-    "istio.io/istio": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate sign",
-    "@intlify/shared": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest o",
-    "@intlify/vue-i18n-core": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest o",
-    "@intlify/core": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest o"
+    "github.com/nyaruka/phonenumbers/v2": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLea",
+    "github.com/nyaruka/phonenumbers": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLea",
+    "kimai/kimai": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+    "github.com/versity/versitygw": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user se",
+    "github.com/openbao/openbao/v2": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+    "github.com/openbao/openbao": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+    "istio.io/istio": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate sign"
   },
   "malicious_packages": {
     "npm": {},
