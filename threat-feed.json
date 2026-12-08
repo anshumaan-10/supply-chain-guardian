@@ -1,8 +1,274 @@
 {
   "version": "2026.12.08",
-  "last_updated": "2026-12-08T01:17:09.311011+00:00",
+  "last_updated": "2026-12-08T17:40:44.079061+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-hcvx-6gpv-2x44",
+      "name": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry c",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-hcvx-6gpv-2x44",
+      "description": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+      "date": "2026-12-08",
+      "affected": [
+        "github.com/gruntwork-io/terragrunt"
+      ],
+      "references": [
+        "https://github.com/gruntwork-io/terragrunt/security/advisories/GHSA-hcvx-6gpv-2x44",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-115761",
+        "https://github.com/gruntwork-io/terragrunt/pull/6547",
+        "https://github.com/gruntwork-io/terragrunt/commit/6ce29a980397e9477df3ecbf23b89b171f8b52d9",
+        "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.1.2",
+        "https://github.com/advisories/GHSA-hcvx-6gpv-2x44"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/gruntwork-io/terragrunt"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/gruntwork-io/terragrunt"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-pmhq-qp9h-4gr9",
+      "name": "d9: Directus incorrectly handles `_in` filter",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-pmhq-qp9h-4gr9",
+      "description": "d9: Directus incorrectly handles `_in` filter",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/directus9",
+        "@wbce-d9/api",
+        "@wbce-d9/utils"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-pmhq-qp9h-4gr9",
+        "https://github.com/LaWebcapsule/d9/pull/416",
+        "https://github.com/LaWebcapsule/d9/commit/8a59add5b9b0039cc77f0a00f0f6874a16531100",
+        "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/directus9",
+            "@wbce-d9/api",
+            "@wbce-d9/utils"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/directus9",
+          "@wbce-d9/api",
+          "@wbce-d9/utils"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qmqf-6vxq-c7f4",
+      "name": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-qmqf-6vxq-c7f4",
+      "description": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/api"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-qmqf-6vxq-c7f4",
+        "https://github.com/LaWebcapsule/d9/commit/fbaca91348958934721cb67936c92ac26b97a2dc",
+        "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/api"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/api"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7fcv-4hr6-54fw",
+      "name": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-7fcv-4hr6-54fw",
+      "description": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+      "date": "2026-12-08",
+      "affected": [
+        "@mobilenext/mobile-mcp"
+      ],
+      "references": [
+        "https://github.com/mobile-next/mobile-mcp/security/advisories/GHSA-7fcv-4hr6-54fw",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-108391",
+        "https://github.com/mobile-next/mobile-mcp/pull/306",
+        "https://github.com/mobile-next/mobile-mcp/commit/f223952d389910675a3db598cf5424520abbfc35",
+        "https://github.com/mobile-next/mobile-mcp/releases/tag/0.0.51",
+        "https://github.com/advisories/GHSA-7fcv-4hr6-54fw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@mobilenext/mobile-mcp"
+          ]
+        },
+        "compromised_actions": [
+          "@mobilenext/mobile-mcp"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xhgj-x4mj-6c93",
+      "name": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbound",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-xhgj-x4mj-6c93",
+      "description": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/api"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-xhgj-x4mj-6c93",
+        "https://github.com/LaWebcapsule/d9/commit/cd9638dbf8b3f911aca3f1aaf57dca32027cf661",
+        "https://github.com/advisories/GHSA-xhgj-x4mj-6c93"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/api"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/api"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-f42p-ffpq-jh5c",
+      "name": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-f42p-ffpq-jh5c",
+      "description": "d9: `isRedirectAllowedOnLogin` bypass caused when backslash-prefixed targets are treated as relative; port is ignored in the PUBLIC_URL check",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/api"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-f42p-ffpq-jh5c",
+        "https://github.com/LaWebcapsule/d9/commit/e0655b1bf7b332620e22022d116deff1b163977b",
+        "https://github.com/advisories/GHSA-f42p-ffpq-jh5c"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/api"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/api"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qvr7-q37g-v896",
+      "name": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-qvr7-q37g-v896",
+      "description": "d9: Directus Has a Missing Cross-Origin Opener Policy",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/api"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-qvr7-q37g-v896",
+        "https://github.com/LaWebcapsule/d9/pull/413",
+        "https://github.com/LaWebcapsule/d9/commit/5b79c1f3135c5e1bd18ef1d3a7fcbe4e17e9bb6e",
+        "https://github.com/advisories/GHSA-qvr7-q37g-v896"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/api"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/api"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qchf-7rv9-8wmm",
+      "name": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_ch",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-qchf-7rv9-8wmm",
+      "description": "d9: OpenID login's arbitrary query parameters override `redirect_uri`, `state`, `nonce` and `code_challenge`",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/api"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-qchf-7rv9-8wmm",
+        "https://github.com/LaWebcapsule/d9/commit/7f20016c7de2a65f3153412362bdedec5e26833c",
+        "https://github.com/advisories/GHSA-qchf-7rv9-8wmm"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/api"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/api"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-2mh4-2jfx-3h7r",
+      "name": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can sha",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-2mh4-2jfx-3h7r",
+      "description": "d9: Response cache key omits role and share scope; anonymous, share and public-role requests can share cached responses",
+      "date": "2026-12-08",
+      "affected": [
+        "@wbce-d9/api"
+      ],
+      "references": [
+        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-2mh4-2jfx-3h7r",
+        "https://github.com/LaWebcapsule/d9/commit/0f20df670",
+        "https://github.com/advisories/GHSA-2mh4-2jfx-3h7r"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@wbce-d9/api"
+          ]
+        },
+        "compromised_actions": [
+          "@wbce-d9/api"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-m823-94r5-rmmj",
       "name": "Dragonfly: Content-Disposition CRLF Header Injection",
@@ -1081,208 +1347,15 @@
       ],
       "detection_signatures": {},
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8f2v-28m2-26xx",
-      "name": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-8f2v-28m2-26xx",
-      "description": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-8f2v-28m2-26xx",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144388",
-        "https://github.com/tox-dev/filelock/pull/990",
-        "https://github.com/tox-dev/filelock/commit/57a8d6498cfe807a6c53598e36ce29a790b8fc6b",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-8f2v-28m2-26xx"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-f37p-fqrx-f498",
-      "name": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-f37p-fqrx-f498",
-      "description": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-f37p-fqrx-f498",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144392",
-        "https://github.com/tox-dev/filelock/pull/987",
-        "https://github.com/tox-dev/filelock/commit/5aa061c429efcaec93df35f453a7e7c8299e0449",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-f37p-fqrx-f498"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q5j8-xrw5-8mhf",
-      "name": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-q5j8-xrw5-8mhf",
-      "description": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-q5j8-xrw5-8mhf",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144391",
-        "https://github.com/tox-dev/filelock/pull/985",
-        "https://github.com/tox-dev/filelock/commit/d746e455b427ec3139ee36596cd226c0bf6d4484",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8gxc-gmm5-cjc4",
-      "name": "filelock: Failed async release can unlock under a later holder",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-8gxc-gmm5-cjc4",
-      "description": "filelock: Failed async release can unlock under a later holder",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-8gxc-gmm5-cjc4",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144383",
-        "https://github.com/tox-dev/filelock/pull/986",
-        "https://github.com/tox-dev/filelock/commit/2e1e1f6dca24f18cde0e8badda5ccaa444f63809",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-jw9g-h6rh-jp8v",
-      "name": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-jw9g-h6rh-jp8v",
-      "description": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-jw9g-h6rh-jp8v",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144393",
-        "https://github.com/tox-dev/filelock/pull/988",
-        "https://github.com/tox-dev/filelock/commit/45ad9959a4ab8b78fc701db9b4947517f54fb232",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6w8w-m5rc-xhvp",
-      "name": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-6w8w-m5rc-xhvp",
-      "description": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-6w8w-m5rc-xhvp",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144403",
-        "https://github.com/tox-dev/filelock/pull/992",
-        "https://github.com/tox-dev/filelock/commit/7daf40d54221471123a76a66714120facd26bcb1",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-fff3-xpx8-wvvv",
-      "name": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-fff3-xpx8-wvvv",
-      "description": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-fff3-xpx8-wvvv",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144394",
-        "https://github.com/tox-dev/filelock/pull/988",
-        "https://github.com/tox-dev/filelock/commit/45ad9959a4ab8b78fc701db9b4947517f54fb232",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-fff3-xpx8-wvvv"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-22wc-j8c9-7gxg",
-      "name": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-22wc-j8c9-7gxg",
-      "description": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-22wc-j8c9-7gxg",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144395",
-        "https://github.com/tox-dev/filelock/pull/1096",
-        "https://github.com/tox-dev/filelock/commit/d7324f591a2532e28427dae342d73680cc4cf6e7",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-22wc-j8c9-7gxg"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qhq2-c99f-cqjv",
-      "name": "filelock: Read-only handles can strand strict lock claims on Windows",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-qhq2-c99f-cqjv",
-      "description": "filelock: Read-only handles can strand strict lock claims on Windows",
-      "date": "2026-12-04",
-      "affected": [
-        "filelock"
-      ],
-      "references": [
-        "https://github.com/tox-dev/filelock/security/advisories/GHSA-qhq2-c99f-cqjv",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144404",
-        "https://github.com/tox-dev/filelock/pull/989",
-        "https://github.com/tox-dev/filelock/commit/51978e4a4bf433ec6c2d21b1b95baf9547f43b91",
-        "https://github.com/tox-dev/filelock/releases/tag/4.3.0",
-        "https://github.com/advisories/GHSA-qhq2-c99f-cqjv"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "github.com/gruntwork-io/terragrunt": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry c",
+    "@wbce-d9/directus9": "d9: Directus incorrectly handles `_in` filter",
+    "@wbce-d9/api": "d9: Directus incorrectly handles `_in` filter",
+    "@wbce-d9/utils": "d9: Directus incorrectly handles `_in` filter",
+    "@mobilenext/mobile-mcp": "Mobile Next: HTTP server mode is reachable from the network without authentication",
     "github.com/nyaruka/phonenumbers/v2": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLea",
     "github.com/nyaruka/phonenumbers": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLea",
     "kimai/kimai": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
