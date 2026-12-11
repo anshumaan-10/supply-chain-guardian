@@ -1,8 +1,881 @@
 {
-  "version": "2026.12.10",
-  "last_updated": "2026-12-10T13:03:48.355862+00:00",
+  "version": "2026.12.11",
+  "last_updated": "2026-12-11T08:53:51.621511+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-8q4p-mhxr-fq83",
+      "name": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-8q4p-mhxr-fq83",
+      "description": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+      "date": "2026-12-11",
+      "affected": [
+        "@tinyhttp/res"
+      ],
+      "references": [
+        "https://github.com/tinyhttp/tinyhttp/security/advisories/GHSA-8q4p-mhxr-fq83",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-85989",
+        "https://github.com/tinyhttp/tinyhttp/pull/514",
+        "https://github.com/tinyhttp/tinyhttp/commit/4869a413e4c0b3adb9ff5cb68dedeb45f282cd1a",
+        "https://github.com/tinyhttp/tinyhttp/releases/tag/@tinyhttp/res@2.2.13",
+        "https://github.com/advisories/GHSA-8q4p-mhxr-fq83"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@tinyhttp/res"
+          ]
+        },
+        "compromised_actions": [
+          "@tinyhttp/res"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-6j45-w2wp-gg6g",
+      "name": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specifie",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-6j45-w2wp-gg6g",
+      "description": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+      "date": "2026-12-11",
+      "affected": [
+        "@tinyhttp/send"
+      ],
+      "references": [
+        "https://github.com/tinyhttp/tinyhttp/security/advisories/GHSA-6j45-w2wp-gg6g",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-85722",
+        "https://github.com/tinyhttp/tinyhttp/pull/510",
+        "https://github.com/tinyhttp/tinyhttp/commit/65fa2f76313835ab5a5562c1a900f0760a7b60c2",
+        "https://github.com/tinyhttp/tinyhttp/releases/tag/@tinyhttp/send@2.2.6",
+        "https://github.com/advisories/GHSA-6j45-w2wp-gg6g"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@tinyhttp/send"
+          ]
+        },
+        "compromised_actions": [
+          "@tinyhttp/send"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xwg7-7579-vg67",
+      "name": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-xwg7-7579-vg67",
+      "description": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "date": "2026-12-11",
+      "affected": [
+        "braintrust"
+      ],
+      "references": [
+        "https://github.com/braintrustdata/braintrust-sdk-python/security/advisories/GHSA-xwg7-7579-vg67",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-85276",
+        "https://github.com/braintrustdata/braintrust-sdk-python/pull/578",
+        "https://github.com/braintrustdata/braintrust-sdk-python/commit/1f6d89cbd94daa79c89ba4bf80408b6d1444d7a5",
+        "https://github.com/braintrustdata/braintrust-sdk-python/commit/97d4988c8ccfb194a7d01d2c427e6796ed36c5e1",
+        "https://github.com/braintrustdata/braintrust-sdk-python/releases/tag/py-sdk-v0.28.0",
+        "https://github.com/advisories/GHSA-xwg7-7579-vg67"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-h8xp-g5cq-35xw",
+      "name": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-h8xp-g5cq-35xw",
+      "description": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "date": "2026-12-11",
+      "affected": [
+        "braintrust"
+      ],
+      "references": [
+        "https://github.com/braintrustdata/braintrust-sdk-javascript/security/advisories/GHSA-h8xp-g5cq-35xw",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-85273",
+        "https://github.com/braintrustdata/braintrust-sdk-javascript/pull/2240",
+        "https://github.com/braintrustdata/braintrust-sdk-javascript/commit/6e7aef5b4b4c6cf84ce51a4d8b947eda306a26b5",
+        "https://github.com/braintrustdata/braintrust-sdk-javascript/commit/c5413bff4bb55fed8a7e665954922290576b6848",
+        "https://github.com/braintrustdata/braintrust-sdk-javascript/releases/tag/braintrust@3.23.1",
+        "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "braintrust"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-r7g8-78wq-m666",
+      "name": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization polic",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-r7g8-78wq-m666",
+      "description": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+      "date": "2026-12-11",
+      "affected": [
+        "github.com/kubeflow/hub"
+      ],
+      "references": [
+        "https://github.com/kubeflow/hub/security/advisories/GHSA-r7g8-78wq-m666",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-63631",
+        "https://github.com/kubeflow/hub/pull/2941",
+        "https://github.com/kubeflow/hub/commit/4bbb86556300f8708eabe13abdd08e7124aececf",
+        "https://github.com/kubeflow/hub/releases/tag/py-v0.3.11",
+        "https://github.com/advisories/GHSA-r7g8-78wq-m666"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/kubeflow/hub"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/kubeflow/hub"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-f5rx-pv38-28f9",
+      "name": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-f5rx-pv38-28f9",
+      "description": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "date": "2026-12-11",
+      "affected": [
+        "bracex"
+      ],
+      "references": [
+        "https://github.com/facelessuser/bracex/security/advisories/GHSA-f5rx-pv38-28f9",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-63185",
+        "https://github.com/facelessuser/bracex/commit/bb8a15a9449f119c1b388f8ed2147500b83e3108",
+        "https://github.com/facelessuser/bracex/blob/3.0/docs/src/markdown/about/changelog.md",
+        "https://github.com/advisories/GHSA-f5rx-pv38-28f9"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-m735-6r63-9h7q",
+      "name": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations ",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-m735-6r63-9h7q",
+      "description": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "date": "2026-12-11",
+      "affected": [
+        "@opena2a/aim-sdk"
+      ],
+      "references": [
+        "https://github.com/opena2a-org/agent-identity-management/security/advisories/GHSA-m735-6r63-9h7q",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-82400",
+        "https://github.com/opena2a-org/agent-identity-management/pull/342",
+        "https://github.com/opena2a-org/agent-identity-management/commit/0a54fed47e3a8838650bd80da4204a5e0401389f",
+        "https://github.com/opena2a-org/agent-identity-management/releases/tag/sdk-ts-v1.0.3",
+        "https://github.com/advisories/GHSA-m735-6r63-9h7q"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@opena2a/aim-sdk"
+          ]
+        },
+        "compromised_actions": [
+          "@opena2a/aim-sdk"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-82ww-mx23-fmq6",
+      "name": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-syn",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-82ww-mx23-fmq6",
+      "description": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+      "date": "2026-12-11",
+      "affected": [
+        "holocron-sync"
+      ],
+      "references": [
+        "https://github.com/Someniak/holocron/security/advisories/GHSA-82ww-mx23-fmq6",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81512",
+        "https://github.com/Someniak/holocron/pull/34",
+        "https://github.com/Someniak/holocron/commit/0c6e83567d1bbb1a785878c93b9a39aa06738405",
+        "https://github.com/Someniak/holocron/commit/86075e20cfafee3478caa4dcb581bf7afdd21887",
+        "https://github.com/Someniak/holocron/releases/tag/v1.4.1",
+        "https://github.com/advisories/GHSA-82ww-mx23-fmq6"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-fcw5-h6vw-hqqh",
+      "name": "Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-fcw5-h6vw-hqqh",
+      "description": "Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "date": "2026-12-11",
+      "affected": [
+        "holocron-sync"
+      ],
+      "references": [
+        "https://github.com/Someniak/holocron/security/advisories/GHSA-fcw5-h6vw-hqqh",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81514",
+        "https://github.com/Someniak/holocron/pull/34",
+        "https://github.com/Someniak/holocron/commit/f0d12e7460cf404305377c93c73eacd7af7e1439",
+        "https://github.com/Someniak/holocron/releases/tag/v1.4.1",
+        "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-wwxm-35r5-c6vw",
+      "name": "Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-wwxm-35r5-c6vw",
+      "description": "Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+      "date": "2026-12-11",
+      "affected": [
+        "holocron-sync"
+      ],
+      "references": [
+        "https://github.com/Someniak/holocron/security/advisories/GHSA-wwxm-35r5-c6vw",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81513",
+        "https://github.com/Someniak/holocron/pull/34",
+        "https://github.com/Someniak/holocron/commit/0c6e83567d1bbb1a785878c93b9a39aa06738405",
+        "https://github.com/Someniak/holocron/releases/tag/v1.4.1",
+        "https://github.com/advisories/GHSA-wwxm-35r5-c6vw"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-q3p5-v4g2-85hm",
+      "name": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-q3p5-v4g2-85hm",
+      "description": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "date": "2026-12-11",
+      "affected": [
+        "bracex"
+      ],
+      "references": [
+        "https://github.com/facelessuser/bracex/security/advisories/GHSA-q3p5-v4g2-85hm",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62981",
+        "https://github.com/facelessuser/bracex/commit/1251f7b93b5de54cc3956ab37cb780dc1e5e1676",
+        "https://github.com/facelessuser/bracex/commit/2e466c31385de3a0c7dd925dff05ce604733c48c",
+        "https://github.com/facelessuser/bracex/blob/2.7/docs/src/markdown/about/changelog.md",
+        "https://github.com/advisories/GHSA-q3p5-v4g2-85hm"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-88pj-cgpg-492r",
+      "name": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-88pj-cgpg-492r",
+      "description": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "date": "2026-12-11",
+      "affected": [
+        "bracex"
+      ],
+      "references": [
+        "https://github.com/facelessuser/bracex/security/advisories/GHSA-88pj-cgpg-492r",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62980",
+        "https://github.com/facelessuser/bracex/commit/71f8f6f7e97f4bd032c7a0a3fced8fa3edf54c89",
+        "https://github.com/facelessuser/bracex/blob/2.7/docs/src/markdown/about/changelog.md",
+        "https://github.com/advisories/GHSA-88pj-cgpg-492r"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c84m-p8px-4wpx",
+      "name": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-c84m-p8px-4wpx",
+      "description": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "date": "2026-12-11",
+      "affected": [
+        "spiral/session",
+        "spiral/session",
+        "spiral/framework",
+        "spiral/framework"
+      ],
+      "references": [
+        "https://github.com/spiral/framework/security/advisories/GHSA-c84m-p8px-4wpx",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77402",
+        "https://github.com/spiral/framework/pull/1291",
+        "https://github.com/spiral/framework/commit/9dafc402bbe0dc2363c503965d7db4a2b19363ea",
+        "https://github.com/spiral/framework/commit/a38d2c64f26a1204a0320958b08d616b06cb04e6",
+        "https://github.com/spiral/framework/releases/tag/3.13.1",
+        "https://github.com/spiral/framework/releases/tag/3.17.1",
+        "https://github.com/advisories/GHSA-c84m-p8px-4wpx"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "spiral/session",
+          "spiral/session",
+          "spiral/framework",
+          "spiral/framework"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-mq5m-fmj8-28hr",
+      "name": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-mq5m-fmj8-28hr",
+      "description": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+      "date": "2026-12-11",
+      "affected": [
+        "io.micronaut.grpc:micronaut-protobuff-json-support",
+        "io.micronaut.grpc:micronaut-protobuff-json-support"
+      ],
+      "references": [
+        "https://github.com/micronaut-projects/micronaut-grpc/security/advisories/GHSA-mq5m-fmj8-28hr",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-81191",
+        "https://github.com/micronaut-projects/micronaut-grpc/commit/10257d0cb176a819acbf7ea11c40fa7bd729e488",
+        "https://github.com/micronaut-projects/micronaut-grpc/commit/36465ad48aaf0da95081ca7b8271da830c09a484",
+        "https://github.com/micronaut-projects/micronaut-grpc/releases/tag/v4.13.0",
+        "https://github.com/micronaut-projects/micronaut-grpc/releases/tag/v5.0.1",
+        "https://github.com/advisories/GHSA-mq5m-fmj8-28hr"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xx8h-gw9m-m95p",
+      "name": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-xx8h-gw9m-m95p",
+      "description": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+      "date": "2026-12-11",
+      "affected": [
+        "github.com/akuity/kargo",
+        "github.com/akuity/kargo",
+        "github.com/akuity/kargo"
+      ],
+      "references": [
+        "https://github.com/akuity/kargo/security/advisories/GHSA-xx8h-gw9m-m95p",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77624",
+        "https://github.com/akuity/kargo/pull/8207",
+        "https://github.com/akuity/kargo/commit/07183012e350cf8c3921574c26aeda8e6dd944ec",
+        "https://github.com/akuity/kargo/commit/30fe13615e2a826b4d1d3dd3452737644ceb14a9",
+        "https://github.com/akuity/kargo/commit/61a0cb831366ffc96594863bc9b1d8acf899d3da",
+        "https://github.com/akuity/kargo/commit/fdacc01420b24878eabf54ba7a9ee8d6b8b2e900",
+        "https://github.com/akuity/kargo/releases/tag/v1.10.9",
+        "https://github.com/akuity/kargo/releases/tag/v1.11.12",
+        "https://github.com/akuity/kargo/releases/tag/v1.12.0",
+        "https://github.com/akuity/kargo/releases/tag/v1.9.10",
+        "https://github.com/advisories/GHSA-xx8h-gw9m-m95p"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/akuity/kargo",
+            "github.com/akuity/kargo",
+            "github.com/akuity/kargo"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/akuity/kargo",
+          "github.com/akuity/kargo",
+          "github.com/akuity/kargo"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-f72x-6fm6-94rq",
+      "name": "Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-f72x-6fm6-94rq",
+      "description": "Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints",
+      "date": "2026-12-11",
+      "affected": [
+        "github.com/akuity/kargo",
+        "github.com/akuity/kargo",
+        "github.com/akuity/kargo"
+      ],
+      "references": [
+        "https://github.com/akuity/kargo/security/advisories/GHSA-f72x-6fm6-94rq",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77623",
+        "https://github.com/akuity/kargo/pull/8207",
+        "https://github.com/akuity/kargo/commit/07183012e350cf8c3921574c26aeda8e6dd944ec",
+        "https://github.com/akuity/kargo/commit/30fe13615e2a826b4d1d3dd3452737644ceb14a9",
+        "https://github.com/akuity/kargo/commit/61a0cb831366ffc96594863bc9b1d8acf899d3da",
+        "https://github.com/akuity/kargo/commit/fdacc01420b24878eabf54ba7a9ee8d6b8b2e900",
+        "https://github.com/akuity/kargo/releases/tag/v1.10.9",
+        "https://github.com/akuity/kargo/releases/tag/v1.11.12",
+        "https://github.com/akuity/kargo/releases/tag/v1.12.0",
+        "https://github.com/akuity/kargo/releases/tag/v1.9.10",
+        "https://github.com/advisories/GHSA-f72x-6fm6-94rq"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/akuity/kargo",
+            "github.com/akuity/kargo",
+            "github.com/akuity/kargo"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/akuity/kargo",
+          "github.com/akuity/kargo",
+          "github.com/akuity/kargo"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-33x2-jv8j-4cxv",
+      "name": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-33x2-jv8j-4cxv",
+      "description": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "date": "2026-12-11",
+      "affected": [
+        "kanban"
+      ],
+      "references": [
+        "https://github.com/cline/kanban/security/advisories/GHSA-33x2-jv8j-4cxv",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62678",
+        "https://github.com/cline/kanban/pull/421",
+        "https://github.com/cline/kanban/commit/c54b7669eca9b74d28d44f79352b09de0939f31c",
+        "https://github.com/cline/kanban/releases/tag/v0.1.66",
+        "https://github.com/advisories/GHSA-33x2-jv8j-4cxv"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "kanban"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qfq7-8jgh-2272",
+      "name": "secon-tool: Sender Impersonation via Certificate Issuer Validation Gap",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-qfq7-8jgh-2272",
+      "description": "secon-tool: Sender Impersonation via Certificate Issuer Validation Gap",
+      "date": "2026-12-11",
+      "affected": [
+        "de.tk.opensource:secon-tool"
+      ],
+      "references": [
+        "https://github.com/DieTechniker/secon-tool/security/advisories/GHSA-qfq7-8jgh-2272",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62359",
+        "https://github.com/DieTechniker/secon-tool/pull/62",
+        "https://github.com/DieTechniker/secon-tool/commit/3b0b7dfd80e730e49f71a9a9114c608983ba5a90",
+        "https://github.com/DieTechniker/secon-tool/releases/tag/1.2.3",
+        "https://www.machinespirits.com/advisory/1f6bd9",
+        "https://github.com/advisories/GHSA-qfq7-8jgh-2272"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-2c7x-4vwq-c58v",
+      "name": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-2c7x-4vwq-c58v",
+      "description": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+      "date": "2026-12-11",
+      "affected": [
+        "de.tk.opensource:secon-tool"
+      ],
+      "references": [
+        "https://github.com/DieTechniker/secon-tool/security/advisories/GHSA-2c7x-4vwq-c58v",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-62358",
+        "https://github.com/DieTechniker/secon-tool/pull/60",
+        "https://github.com/DieTechniker/secon-tool/commit/d969689080ec3fe087b903e02792dddb1522b034",
+        "https://github.com/DieTechniker/secon-tool/releases/tag/1.2.2",
+        "https://www.machinespirits.com/advisory/d8f902",
+        "https://github.com/advisories/GHSA-2c7x-4vwq-c58v"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-2r59-v6hw-47v8",
+      "name": "DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependen",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-2r59-v6hw-47v8",
+      "description": "DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependency-vuln event creation",
+      "date": "2026-12-11",
+      "affected": [
+        "github.com/l3montree-dev/devguard"
+      ],
+      "references": [
+        "https://github.com/l3montree-dev/devguard/security/advisories/GHSA-2r59-v6hw-47v8",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77562",
+        "https://github.com/l3montree-dev/devguard/pull/2204",
+        "https://github.com/l3montree-dev/devguard/commit/b52a8dd142c5a2b75748362a30ca50112a1bad72",
+        "https://github.com/l3montree-dev/devguard/releases/tag/v1.8.0",
+        "https://github.com/advisories/GHSA-2r59-v6hw-47v8"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/l3montree-dev/devguard"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/l3montree-dev/devguard"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-55x7-cxhh-m8j3",
+      "name": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-55x7-cxhh-m8j3",
+      "description": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server",
+      "date": "2026-12-11",
+      "affected": [
+        "github.com/l3montree-dev/devguard"
+      ],
+      "references": [
+        "https://github.com/l3montree-dev/devguard/security/advisories/GHSA-55x7-cxhh-m8j3",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-63480",
+        "https://github.com/l3montree-dev/devguard/commit/c65e76fc94339eabe8842fb3f4d628665b89b608",
+        "https://github.com/l3montree-dev/devguard/releases/tag/v1.8.0",
+        "https://github.com/advisories/GHSA-55x7-cxhh-m8j3"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/l3montree-dev/devguard"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/l3montree-dev/devguard"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xwh8-95w6-jjqc",
+      "name": "Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-xwh8-95w6-jjqc",
+      "description": "Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
+      "date": "2026-12-11",
+      "affected": [
+        "riari/laravel-forum",
+        "riari/laravel-forum"
+      ],
+      "references": [
+        "https://github.com/Team-Tea-Time/laravel-forum/security/advisories/GHSA-xwh8-95w6-jjqc",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-77515",
+        "https://github.com/Team-Tea-Time/laravel-forum/commit/0dc70ac15d766817649223d1d501f0cc17880a47",
+        "https://github.com/Team-Tea-Time/laravel-forum/commit/535740be7c14de6553186ff5645d6ee0517dc01b",
+        "https://github.com/Team-Tea-Time/laravel-forum/releases/tag/7.0.4",
+        "https://github.com/Team-Tea-Time/laravel-forum/releases/tag/8.0.2",
+        "https://github.com/advisories/GHSA-xwh8-95w6-jjqc"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "riari/laravel-forum",
+          "riari/laravel-forum"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-mr7c-36pq-2g89",
+      "name": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-mr7c-36pq-2g89",
+      "description": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+      "date": "2026-12-11",
+      "affected": [
+        "System.Text.Json",
+        "System.Text.Json",
+        "Microsoft.NETCore.App.Runtime.osx-x64",
+        "Microsoft.NETCore.App.Runtime.osx-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+        "Microsoft.NETCore.App.Runtime.linux-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-arm"
+      ],
+      "references": [
+        "https://github.com/dotnet/runtime/security/advisories/GHSA-mr7c-36pq-2g89",
+        "https://github.com/dotnet/dotnet/releases/tag/v10.0.16",
+        "https://github.com/dotnet/dotnet/releases/tag/v11.0.1",
+        "https://github.com/dotnet/runtime/releases/tag/v10.0.16",
+        "https://github.com/dotnet/runtime/releases/tag/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136570",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-136570",
+        "https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-jwwr-vjj5-fwh3",
+      "name": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-jwwr-vjj5-fwh3",
+      "description": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+      "date": "2026-12-11",
+      "affected": [
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+        "Microsoft.NETCore.App.Runtime.linux-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-arm",
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm"
+      ],
+      "references": [
+        "https://github.com/dotnet/runtime/security/advisories/GHSA-jwwr-vjj5-fwh3",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133301",
+        "https://github.com/dotnet/announcements/issues/534",
+        "https://github.com/dotnet/runtime/releases/tag/v10.0.16",
+        "https://github.com/dotnet/runtime/tree/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133301",
+        "https://www.cve.org/CVERecord?id=CVE-2026-133301",
+        "https://github.com/advisories/GHSA-jwwr-vjj5-fwh3"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qq45-j3hf-6c4j",
+      "name": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-qq45-j3hf-6c4j",
+      "description": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+      "date": "2026-12-11",
+      "affected": [
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+        "Microsoft.NETCore.App.Runtime.linux-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-arm",
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm"
+      ],
+      "references": [
+        "https://github.com/dotnet/runtime/security/advisories/GHSA-qq45-j3hf-6c4j",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133284",
+        "https://github.com/dotnet/announcements/issues/528",
+        "https://github.com/dotnet/runtime/releases/tag/v10.0.16",
+        "https://github.com/dotnet/runtime/tree/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133284",
+        "https://www.cve.org/CVERecord?id=CVE-2026-133284",
+        "https://github.com/advisories/GHSA-qq45-j3hf-6c4j"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-h75v-rcgg-854x",
+      "name": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-h75v-rcgg-854x",
+      "description": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+      "date": "2026-12-11",
+      "affected": [
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm",
+        "Microsoft.NETCore.App.Runtime.linux-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-arm",
+        "Microsoft.NETCore.App.Runtime.linux-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-x64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.NETCore.App.Runtime.linux-musl-arm"
+      ],
+      "references": [
+        "https://github.com/dotnet/runtime/security/advisories/GHSA-h75v-rcgg-854x",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133290",
+        "https://github.com/dotnet/announcements/issues/532",
+        "https://github.com/dotnet/runtime/releases/tag/v10.0.16",
+        "https://github.com/dotnet/runtime/releases/tag/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133290",
+        "https://www.cve.org/CVERecord?id=CVE-2026-133290",
+        "https://github.com/advisories/GHSA-h75v-rcgg-854x"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-fq9x-gv3c-8fxr",
+      "name": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-fq9x-gv3c-8fxr",
+      "description": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+      "date": "2026-12-10",
+      "affected": [
+        "Microsoft.Extensions.Identity.Core",
+        "Microsoft.Extensions.Identity.Core",
+        "Microsoft.Extensions.Identity.Core",
+        "Microsoft.AspNetCore.App.Runtime.osx-x64",
+        "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-x64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+        "Microsoft.AspNetCore.App.Runtime.linux-arm64"
+      ],
+      "references": [
+        "https://github.com/dotnet/aspnetcore/security/advisories/GHSA-fq9x-gv3c-8fxr",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133289",
+        "https://github.com/dotnet/aspnetcore/tree/v10.0.16",
+        "https://github.com/dotnet/aspnetcore/tree/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133289",
+        "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-cxwx-m655-xx65",
+      "name": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-cxwx-m655-xx65",
+      "description": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+      "date": "2026-12-10",
+      "affected": [
+        "Microsoft.AspNetCore.Mvc.Formatters.Xml",
+        "Microsoft.AspNetCore.App.Runtime.osx-x64",
+        "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-x64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+        "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-arm",
+        "Microsoft.AspNetCore.App.Runtime.win-x86"
+      ],
+      "references": [
+        "https://github.com/dotnet/aspnetcore/security/advisories/GHSA-cxwx-m655-xx65",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-133291",
+        "https://github.com/dotnet/announcements/issues/551",
+        "https://github.com/dotnet/aspnetcore/tree/v10.0.16",
+        "https://github.com/dotnet/aspnetcore/tree/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133291",
+        "https://www.cve.org/CVERecord?id=CVE-2026-133291",
+        "https://github.com/advisories/GHSA-cxwx-m655-xx65"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c5cf-gf4q-92vj",
+      "name": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback b",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-c5cf-gf4q-92vj",
+      "description": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "date": "2026-12-10",
+      "affected": [
+        "mongodb"
+      ],
+      "references": [
+        "https://github.com/mongodb/node-mongodb-native/security/advisories/GHSA-c5cf-gf4q-92vj",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-126835",
+        "https://github.com/mongodb/node-mongodb-native/commit/9b7f1176dba52ea6ed5bbde46b216c7b69d5af80",
+        "https://github.com/mongodb/node-mongodb-native/releases/tag/v7.9.0",
+        "https://jira.mongodb.org/browse/NODE-7887",
+        "https://github.com/advisories/GHSA-c5cf-gf4q-92vj"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "mongodb"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c5hg-8685-jpp7",
+      "name": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-c5hg-8685-jpp7",
+      "description": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+      "date": "2026-12-10",
+      "affected": [
+        "Microsoft.AspNetCore.App.Runtime.osx-x64",
+        "Microsoft.AspNetCore.App.Runtime.osx-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-x64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-x64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-musl-arm",
+        "Microsoft.AspNetCore.App.Runtime.linux-arm64",
+        "Microsoft.AspNetCore.App.Runtime.linux-arm",
+        "Microsoft.AspNetCore.App.Runtime.win-x86",
+        "Microsoft.AspNetCore.App.Runtime.win-x64"
+      ],
+      "references": [
+        "https://github.com/dotnet/aspnetcore/security/advisories/GHSA-c5hg-8685-jpp7",
+        "https://github.com/dotnet/announcements/issues/540",
+        "https://github.com/dotnet/aspnetcore/releases/tag/v10.0.16",
+        "https://github.com/dotnet/aspnetcore/releases/tag/v11.0.1",
+        "https://github.com/dotnet/dotnet/releases/tag/v10.0.16",
+        "https://github.com/dotnet/dotnet/releases/tag/v11.0.1",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133296",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-133296",
+        "https://github.com/advisories/GHSA-c5hg-8685-jpp7"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-c35g-x539-955v",
       "name": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
@@ -586,920 +1459,20 @@
         ]
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5m4p-gmwq-gpww",
-      "name": "Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion fro",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-5m4p-gmwq-gpww",
-      "description": "Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)",
-      "date": "2026-12-10",
-      "affected": [
-        "nesbot/carbon"
-      ],
-      "references": [
-        "https://github.com/CarbonPHP/carbon/security/advisories/GHSA-5m4p-gmwq-gpww",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140253",
-        "https://github.com/CarbonPHP/carbon/commit/2405a576007b595acd210b43b3754613a990254b",
-        "https://github.com/CarbonPHP/carbon/commit/cfe4575f2dd37e5e646409bfc98ddceb15f81a72",
-        "https://github.com/CarbonPHP/carbon/releases/tag/3.15.2",
-        "https://github.com/advisories/GHSA-5m4p-gmwq-gpww"
-      ],
-      "detection_signatures": {
-        "compromised_actions": [
-          "nesbot/carbon"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-vmv4-587g-282m",
-      "name": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted li",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-vmv4-587g-282m",
-      "description": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
-      "date": "2026-12-10",
-      "affected": [
-        "open-webui"
-      ],
-      "references": [
-        "https://github.com/open-webui/open-webui/security/advisories/GHSA-vmv4-587g-282m",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-140117",
-        "https://github.com/open-webui/open-webui/commit/0ffd86967fd2e5a537f69934b13c899b7f5c6f32",
-        "https://github.com/open-webui/open-webui/commit/91853205e817b0234fb3038f06cddf669ec7d335",
-        "https://github.com/open-webui/open-webui/releases/tag/v0.12.0",
-        "https://github.com/advisories/GHSA-vmv4-587g-282m"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-vr58-973w-rrxh",
-      "name": "protobufjs: Unbounded recursion in Any.fromObject conversion",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-vr58-973w-rrxh",
-      "description": "protobufjs: Unbounded recursion in Any.fromObject conversion",
-      "date": "2026-12-09",
-      "affected": [
-        "protobufjs",
-        "protobufjs"
-      ],
-      "references": [
-        "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-vr58-973w-rrxh",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-137194",
-        "https://github.com/protobufjs/protobuf.js/pull/2419",
-        "https://github.com/protobufjs/protobuf.js/pull/2422",
-        "https://github.com/protobufjs/protobuf.js/commit/3dd064e3e7ed0fad6e134947d0cd0287ac58ddbd",
-        "https://github.com/protobufjs/protobuf.js/commit/d3db676fd732cf8db976174576280f26614fbc79",
-        "https://github.com/protobufjs/protobuf.js/releases/tag/protobufjs-v7.6.6",
-        "https://github.com/protobufjs/protobuf.js/releases/tag/protobufjs-v8.8.0",
-        "https://github.com/advisories/GHSA-vr58-973w-rrxh"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "protobufjs",
-            "protobufjs"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-85hq-9rm8-3w8q",
-      "name": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-85hq-9rm8-3w8q",
-      "description": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-      "date": "2026-12-09",
-      "affected": [
-        "protobufjs",
-        "protobufjs"
-      ],
-      "references": [
-        "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-85hq-9rm8-3w8q",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-137193",
-        "https://github.com/protobufjs/protobuf.js/pull/2420",
-        "https://github.com/protobufjs/protobuf.js/pull/2422",
-        "https://github.com/protobufjs/protobuf.js/commit/1650d74c287641a271028efecfa1248ceb4cb452",
-        "https://github.com/protobufjs/protobuf.js/commit/d3db676fd732cf8db976174576280f26614fbc79",
-        "https://github.com/protobufjs/protobuf.js/releases/tag/protobufjs-v7.6.6",
-        "https://github.com/protobufjs/protobuf.js/releases/tag/protobufjs-v8.8.0",
-        "https://github.com/advisories/GHSA-85hq-9rm8-3w8q"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "protobufjs",
-            "protobufjs"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-v773-3wx6-qc35",
-      "name": "protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-v773-3wx6-qc35",
-      "description": "protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
-      "date": "2026-12-09",
-      "affected": [
-        "protobufjs"
-      ],
-      "references": [
-        "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-v773-3wx6-qc35",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-137192",
-        "https://github.com/protobufjs/protobuf.js/pull/2418",
-        "https://github.com/protobufjs/protobuf.js/commit/9f0bc7424c6ba0d636130c95aeb94d3661f13991",
-        "https://github.com/protobufjs/protobuf.js/releases/tag/protobufjs-v8.8.0",
-        "https://github.com/advisories/GHSA-v773-3wx6-qc35"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "protobufjs"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5554-xpxf-j3jr",
-      "name": "Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-5554-xpxf-j3jr",
-      "description": "Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
-      "date": "2026-12-09",
-      "affected": [
-        "mongoose",
-        "mongoose",
-        "mongoose",
-        "mongoose"
-      ],
-      "references": [
-        "https://github.com/Automattic/mongoose/security/advisories/GHSA-5554-xpxf-j3jr",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-142597",
-        "https://github.com/Automattic/mongoose/commit/27c94b3f0cb9b6e9f8653f610d91da58d6ae1fb0",
-        "https://github.com/Automattic/mongoose/commit/c369da407ee8bea907bb5af7bb94ce5deeb3e0e4",
-        "https://github.com/Automattic/mongoose/commit/c5483b71438ececde3a272feef65e14666614093",
-        "https://github.com/Automattic/mongoose/commit/e68fc77a51cb5981ef107b823a19120bcd083404",
-        "https://github.com/advisories/GHSA-5554-xpxf-j3jr"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "mongoose",
-            "mongoose",
-            "mongoose",
-            "mongoose"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-65mr-5frw-93xf",
-      "name": "GeoServer: Two Chained Flaws \u2192 Unauthenticated Style Planting + Stored XSS Against Admin (GeoServer ",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-65mr-5frw-93xf",
-      "description": "GeoServer: Two Chained Flaws \u2192 Unauthenticated Style Planting + Stored XSS Against Admin (GeoServer OGC API Styles + Web Admin)",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.community:gs-ogcapi-styles",
-        "org.geoserver.community:gs-ogcapi-styles",
-        "org.geoserver.community:gs-ogcapi-styles"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-65mr-5frw-93xf",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129294",
-        "https://github.com/geoserver/geoserver/commit/02fff3f5ed3a70beac9f5a00bb907c1a6f0e2ae7",
-        "https://github.com/geoserver/geoserver/commit/680c0bdfb6b1718f1e095a2b72cfb8fba66fd499",
-        "https://github.com/geoserver/geoserver/commit/a2501e44210b6a8939a1bd101288bb3859a63f77",
-        "https://github.com/geoserver/geoserver/commit/cdd4289ee07692806fce13362eb01dbdf061c08a",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12236",
-        "https://github.com/advisories/GHSA-65mr-5frw-93xf"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3xvw-cfcr-v3h7",
-      "name": "GeoServer: Stored XSS via style name in style editor Layer Preview",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3xvw-cfcr-v3h7",
-      "description": "GeoServer: Stored XSS via style name in style editor Layer Preview",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.web:gs-web-wms",
-        "org.geoserver.web:gs-web-wms",
-        "org.geoserver.web:gs-web-wms"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-3xvw-cfcr-v3h7",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129293",
-        "https://github.com/geoserver/geoserver/commit/459210eac23f8ebd36111daeba9e65c4f654079a",
-        "https://github.com/geoserver/geoserver/commit/bb65cadfe9458a7819a0dbe35eb47cdca1aeacc4",
-        "https://github.com/geoserver/geoserver/commit/c4f4dbe39d22dbd7248a9f2b0f6b79e5fdc87e9d",
-        "https://github.com/geoserver/geoserver/commit/f2c1ad7ce46318b5db97c863eae449f192e49bb2",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12237",
-        "https://github.com/advisories/GHSA-3xvw-cfcr-v3h7"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-hgm3-wq4h-8vvq",
-      "name": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-hgm3-wq4h-8vvq",
-      "description": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver:gs-main",
-        "org.geoserver:gs-main",
-        "org.geoserver:gs-main"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-hgm3-wq4h-8vvq",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129245",
-        "https://github.com/geoserver/geoserver/pull/10008",
-        "https://github.com/geoserver/geoserver/commit/0debb8d23a21c48e4ea0102ed451ad6705dcd61c",
-        "https://github.com/geoserver/geoserver/commit/2b513c6ab7ee36ff82a3767d76c8f957740191d6",
-        "https://github.com/geoserver/geoserver/commit/6466b5297d5b17557cdde6b5c0924c4bf9f66901",
-        "https://github.com/geoserver/geoserver/commit/c49ef3cac9684de99a7c1814289f50d9aa9bb7a8",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-4v26-c537-jvxc",
-      "name": "GeoServer: WFS stored query exception discloses data directory path",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-4v26-c537-jvxc",
-      "description": "GeoServer: WFS stored query exception discloses data directory path",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver:gs-wfs",
-        "org.geoserver:gs-wfs",
-        "org.geoserver:gs-wfs-core"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-4v26-c537-jvxc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129244",
-        "https://github.com/geoserver/geoserver/commit/9170959881e270434a0d2cea026ebc7bf3f35a7f",
-        "https://github.com/geoserver/geoserver/commit/b4a4f6932e66313bec2b38b84f660e0de2cf32b9",
-        "https://github.com/geoserver/geoserver/commit/c1df9cd2d965b10b2374d198e592f102461e826b",
-        "https://github.com/geoserver/geoserver/commit/f9c5ca06ec302f138446822bf9e0b4c80d8c0813",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12240",
-        "https://github.com/advisories/GHSA-4v26-c537-jvxc"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-9wf2-fcgq-vxhq",
-      "name": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-9wf2-fcgq-vxhq",
-      "description": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.security:gs-sec-jdbc",
-        "org.geoserver.security:gs-sec-jdbc",
-        "org.geoserver.security:gs-sec-jdbc"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-9wf2-fcgq-vxhq",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129242",
-        "https://github.com/geoserver/geoserver/commit/1501072adf8f45809da7a52118c56e51d09ff0af",
-        "https://github.com/geoserver/geoserver/commit/5b701203b16424a756602264c7063f445ecea1b9",
-        "https://github.com/geoserver/geoserver/commit/64d16ce80cfb9d0170301dc9ec6b5471c1564d07",
-        "https://github.com/geoserver/geoserver/commit/a2ec17b738dfc2a51dc36f23eb5910ce5423a43c",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12239",
-        "https://github.com/advisories/GHSA-9wf2-fcgq-vxhq"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7h2h-f5h3-mjg5",
-      "name": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-7h2h-f5h3-mjg5",
-      "description": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-      "date": "2026-12-09",
-      "affected": [
-        "@enclave-vm/core"
-      ],
-      "references": [
-        "https://github.com/agentfront/enclave/security/advisories/GHSA-7h2h-f5h3-mjg5",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129311",
-        "https://github.com/agentfront/enclave/pull/110",
-        "https://github.com/agentfront/enclave/commit/59aa24c56815466584ea8f84a122332201fb3067",
-        "https://github.com/agentfront/enclave/releases/tag/v2.19.0",
-        "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@enclave-vm/core"
-          ]
-        },
-        "compromised_actions": [
-          "@enclave-vm/core"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-j3v4-xfqw-7r96",
-      "name": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/c",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-j3v4-xfqw-7r96",
-      "description": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
-      "date": "2026-12-09",
-      "affected": [
-        "@enclave-vm/core"
-      ],
-      "references": [
-        "https://github.com/agentfront/enclave/security/advisories/GHSA-j3v4-xfqw-7r96",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129310",
-        "https://github.com/agentfront/enclave/pull/110",
-        "https://github.com/agentfront/enclave/commit/59aa24c56815466584ea8f84a122332201fb3067",
-        "https://github.com/agentfront/enclave/releases/tag/v2.19.0",
-        "https://github.com/advisories/GHSA-j3v4-xfqw-7r96"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@enclave-vm/core"
-          ]
-        },
-        "compromised_actions": [
-          "@enclave-vm/core"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3pfc-79r8-p8r7",
-      "name": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3pfc-79r8-p8r7",
-      "description": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
-      "date": "2026-12-09",
-      "affected": [
-        "ray"
-      ],
-      "references": [
-        "https://github.com/ray-project/ray/security/advisories/GHSA-3pfc-79r8-p8r7",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-126195",
-        "https://github.com/ray-project/ray/pull/64684",
-        "https://github.com/ray-project/ray/commit/82b9e44af1bb2e104da499ec8866d53540a0d637",
-        "https://github.com/ray-project/ray/releases/tag/ray-2.57.0",
-        "https://github.com/advisories/GHSA-3pfc-79r8-p8r7"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-9vfc-p7x6-xxwh",
-      "name": "MapFish Print: Unauthenticated SSRF and File Read via mapfish-print Legends Icon URL",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-9vfc-p7x6-xxwh",
-      "description": "MapFish Print: Unauthenticated SSRF and File Read via mapfish-print Legends Icon URL",
-      "date": "2026-12-09",
-      "affected": [
-        "org.mapfish.print:print-lib",
-        "org.mapfish.print:print-lib",
-        "org.mapfish.print:print-lib",
-        "org.geoserver.extension:gs-printing",
-        "org.geoserver.extension:gs-printing",
-        "org.geoserver.extension:gs-printing"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-9vfc-p7x6-xxwh",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120709",
-        "https://github.com/mapfish/mapfish-print-v2/pull/120",
-        "https://github.com/mapfish/mapfish-print-v2/pull/121",
-        "https://github.com/mapfish/mapfish-print-v2/pull/122",
-        "https://github.com/geoserver/geoserver/commit/61a96a7e1529141c6cad7d733628299aec4ea2fb",
-        "https://github.com/geoserver/geoserver/commit/a29ecf60de11c727e0dc3018e3da370c62cc0098",
-        "https://github.com/mapfish/mapfish-print-v2/commit/6e2036b61fbf35b68c6b873371fc3c1708f329a2",
-        "https://github.com/mapfish/mapfish-print-v2/commit/7da9592b80eab63892faa4a1ccd2aa8cf49b4ffa",
-        "https://github.com/mapfish/mapfish-print-v2/commit/a9f8326e38279c5e206743f3b8c475edbd1c6797",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12274",
-        "https://github.com/advisories/GHSA-9vfc-p7x6-xxwh"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-9j5h-q8xc-hppq",
-      "name": "GeoServer ACL Module Access Restriction Bypass via Spoofed Source IP",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-9j5h-q8xc-hppq",
-      "description": "GeoServer ACL Module Access Restriction Bypass via Spoofed Source IP",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.acl.plugin:gs-acl-plugin-accessmanager",
-        "org.geoserver.acl.plugin:gs-acl-plugin-accessmanager",
-        "org.geoserver.community:gs-acl-plugin-accessmanager"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-9j5h-q8xc-hppq",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120708",
-        "https://github.com/geoserver/geoserver/commit/197f4c0c99ef6060cc26f5f17d7abcbdae72b704",
-        "https://github.com/geoserver/geoserver/commit/7627b56d44245925dcdc4843368809bb156215ed",
-        "https://github.com/geoserver/geoserver/commit/9cc2e49b85a1c39f70464161ed5c19dae7ee25aa",
-        "https://github.com/geoserver/geoserver/commit/d9e6ff08e90800963e3dffdeff275b4ea9d32d13",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12235",
-        "https://github.com/advisories/GHSA-9j5h-q8xc-hppq"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-37mm-jp7f-64jp",
-      "name": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-37mm-jp7f-64jp",
-      "description": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.extension:gs-geofence",
-        "org.geoserver.extension:gs-geofence",
-        "org.geoserver.extension:gs-geofence"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-37mm-jp7f-64jp",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120707",
-        "https://github.com/geoserver/geoserver/commit/197f4c0c99ef6060cc26f5f17d7abcbdae72b704",
-        "https://github.com/geoserver/geoserver/commit/7627b56d44245925dcdc4843368809bb156215ed",
-        "https://github.com/geoserver/geoserver/commit/9cc2e49b85a1c39f70464161ed5c19dae7ee25aa",
-        "https://github.com/geoserver/geoserver/commit/d9e6ff08e90800963e3dffdeff275b4ea9d32d13",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12235",
-        "https://github.com/advisories/GHSA-37mm-jp7f-64jp"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5v3x-f56f-2xm8",
-      "name": "GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-5v3x-f56f-2xm8",
-      "description": "GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.extension:gs-wps-core",
-        "org.geoserver.extension:gs-wps-core",
-        "org.geoserver.extension:gs-wps-core"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-5v3x-f56f-2xm8",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120706",
-        "https://github.com/geoserver/geoserver/pull/10004",
-        "https://github.com/geoserver/geoserver/commit/4cac11f1ffd9e7784dbba95abc5d5bea4405ad6a",
-        "https://github.com/geoserver/geoserver/commit/5c22dcde605d3bbe3b241295c116e3ee4407833b",
-        "https://github.com/geoserver/geoserver/commit/5db03eca7703897c8de7542b55b6f7246e2dad8c",
-        "https://github.com/geoserver/geoserver/commit/5ea69345f4ea094a7450aab69117eb28636ad653",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://github.com/advisories/GHSA-5v3x-f56f-2xm8"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-wc3v-48j7-xf57",
-      "name": "GeoServer: Remote Code Execution via SQLite JDBC Extension Loading in GeoServer JDBC Security Config",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-wc3v-48j7-xf57",
-      "description": "GeoServer: Remote Code Execution via SQLite JDBC Extension Loading in GeoServer JDBC Security Configuration",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.security:gs-sec-jdbc",
-        "org.geoserver.security:gs-sec-jdbc",
-        "org.geoserver.security:gs-sec-jdbc"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-wc3v-48j7-xf57",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120704",
-        "https://github.com/geoserver/geoserver/commit/02ca48ccec0beae8a22affd28ba55b84f2dbc8b8",
-        "https://github.com/geoserver/geoserver/commit/88e95ca418db7324b9b752bf58820e20c743e995",
-        "https://github.com/geoserver/geoserver/commit/ba9fdd0fe8cf310dc3ee4721733b34b9cfcebc4c",
-        "https://github.com/geoserver/geoserver/commit/ebeaaa5e80d36dc161f7d1f9431345682a124200",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12234",
-        "https://github.com/advisories/GHSA-wc3v-48j7-xf57"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-vv34-hm2r-7h59",
-      "name": "GeoServer JWT Headers Module Allows Low-Privilege Users to Forge Roles and Escalate to Administrator",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-vv34-hm2r-7h59",
-      "description": "GeoServer JWT Headers Module Allows Low-Privilege Users to Forge Roles and Escalate to Administrator",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.community.jwt-headers:gs-jwt-headers",
-        "org.geoserver.community.jwt-headers:gs-jwt-headers",
-        "org.geoserver.community.jwt-headers:gs-jwt-headers"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-vv34-hm2r-7h59",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120703",
-        "https://github.com/geoserver/geoserver/pull/10037",
-        "https://github.com/geoserver/geoserver/commit/ed9322fd1ccfb948f21b858fcc5e47fd882bb9dd",
-        "https://github.com/geoserver/geoserver/commit/e9e4fc5c3a79f179d481697b5d64fd4d55e8d028",
-        "https://github.com/geoserver/geoserver/commit/e93d573c733138b320b5a5a6daaefe35a38e69fd",
-        "https://github.com/geoserver/geoserver/commit/9d882daf53c14688c652ec7514c19aec0f23783b",
-        "https://github.com/geoserver/geoserver/commit/881de34e5aea39640a83a6acf7e9a5b224e703a4",
-        "https://github.com/geoserver/geoserver/commit/822d144bf456419c3fdecd3a4e887675ebde4a40",
-        "https://github.com/geoserver/geoserver/commit/692a05ba237e116d6b2ff63448fe85851e3b762f",
-        "https://github.com/geoserver/geoserver/commit/4225d41addddfe521de9f9f61d0b6f4af287f8d5",
-        "https://github.com/geoserver/geoserver/commit/3cad6219eef81a51626eb25eaf02f850a9040342",
-        "https://github.com/geoserver/geoserver/commit/2c00435a0a77c92d7231280f612a6b91e6fa2736",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12222",
-        "https://github.com/advisories/GHSA-vv34-hm2r-7h59"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8w5h-q76f-7mc7",
-      "name": "GeoServer Raw Data Can Still Be Directly Downloaded After Raw Data Download Is Disabled",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-8w5h-q76f-7mc7",
-      "description": "GeoServer Raw Data Can Still Be Directly Downloaded After Raw Data Download Is Disabled",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.csw:gs-csw-core",
-        "org.geoserver.csw:gs-csw-core",
-        "org.geoserver.csw:gs-csw-core"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-8w5h-q76f-7mc7",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120702",
-        "https://github.com/geoserver/geoserver/commit/00bdfbdd5f5a4eee76f7405e4c708e796a28f42c",
-        "https://github.com/geoserver/geoserver/commit/2e676b6c3b2bb14ad8a64bd556ab6ce17f9cdd87",
-        "https://github.com/geoserver/geoserver/commit/367d25f836370c38bd99bb5ad79ee36f3031af42",
-        "https://github.com/geoserver/geoserver/commit/ea31dbe29d915a514a085ef1c9479db618bf5a1b",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12238",
-        "https://github.com/advisories/GHSA-8w5h-q76f-7mc7"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3x82-qq72-g4p3",
-      "name": "GeoServer: Unauthenticated SSRF via WPS `gs:DownloadMap` (`wps-download` extension)",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3x82-qq72-g4p3",
-      "description": "GeoServer: Unauthenticated SSRF via WPS `gs:DownloadMap` (`wps-download` extension)",
-      "date": "2026-12-09",
-      "affected": [
-        "org.geoserver.extension:gs-wps-download",
-        "org.geoserver.extension:gs-wps-download",
-        "org.geoserver.extension:gs-wps-download"
-      ],
-      "references": [
-        "https://github.com/geoserver/geoserver/security/advisories/GHSA-3x82-qq72-g4p3",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-120701",
-        "https://github.com/geoserver/geoserver/pull/9755",
-        "https://github.com/geoserver/geoserver/commit/555a1214a028fe74085ddae28151381e4d776c82",
-        "https://github.com/geoserver/geoserver/commit/5b71c3786f70ff7c043a0b9ab31a85f41d5251c6",
-        "https://github.com/geoserver/geoserver/commit/6ec4354e627bd29a25fc725e28641e4a5f71de22",
-        "https://github.com/geoserver/geoserver/commit/85e1553b2b3fdb28c5958832bec6e87a6a2a022c",
-        "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
-        "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
-        "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
-        "https://osgeo-org.atlassian.net/jira/browse/GEOS-12160",
-        "https://github.com/advisories/GHSA-3x82-qq72-g4p3"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3hmc-phch-vq53",
-      "name": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expe",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3hmc-phch-vq53",
-      "description": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expensive Health Check Resolver",
-      "date": "2026-12-09",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-3hmc-phch-vq53",
-        "https://github.com/github/advisory-database-curation/issues/468",
-        "https://github.com/LaWebcapsule/d9/commit/cfb05b8fc5bb00d15b00ed385caa848f694b2ccf",
-        "https://github.com/advisories/GHSA-3hmc-phch-vq53"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7w35-v7pm-5hfg",
-      "name": "d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity ",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-7w35-v7pm-5hfg",
-      "description": "d9: Directus Has GraphQL Alias Amplification Denial of Service Due to Missing Query Cost/Complexity Limits",
-      "date": "2026-12-09",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-7w35-v7pm-5hfg",
-        "https://github.com/LaWebcapsule/d9/pull/476",
-        "https://github.com/LaWebcapsule/d9/commit/86ade753e889713fd59b543b482150a655a64cf2",
-        "https://github.com/advisories/GHSA-7w35-v7pm-5hfg"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-m9x7-h9px-p447",
-      "name": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the C",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-m9x7-h9px-p447",
-      "description": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-      "date": "2026-12-09",
-      "affected": [
-        "@circleci/mcp-server-circleci"
-      ],
-      "references": [
-        "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-m9x7-h9px-p447",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/pull/169",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/commit/a06e26c09f1c77a72f38f3a97aeaa20fa26ef8c3",
-        "https://github.com/advisories/GHSA-m9x7-h9px-p447"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@circleci/mcp-server-circleci"
-          ]
-        },
-        "compromised_actions": [
-          "@circleci/mcp-server-circleci"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-jwj7-74jh-p5c4",
-      "name": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-jwj7-74jh-p5c4",
-      "description": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "date": "2026-12-09",
-      "affected": [
-        "@circleci/mcp-server-circleci"
-      ],
-      "references": [
-        "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-jwj7-74jh-p5c4",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/pull/171",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/commit/e10e4a8b823b044281c1dee599d9634f7f41ed2d",
-        "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@circleci/mcp-server-circleci"
-          ]
-        },
-        "compromised_actions": [
-          "@circleci/mcp-server-circleci"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8xjg-jpfh-5257",
-      "name": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-8xjg-jpfh-5257",
-      "description": "CircleCI MCP Server: Missing destructiveHint annotations on destructive MCP tools",
-      "date": "2026-12-09",
-      "affected": [
-        "@circleci/mcp-server-circleci"
-      ],
-      "references": [
-        "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-8xjg-jpfh-5257",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/commit/394581e2443c6d74a313027e0c0448d743b7273d",
-        "https://github.com/advisories/GHSA-8xjg-jpfh-5257"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@circleci/mcp-server-circleci"
-          ]
-        },
-        "compromised_actions": [
-          "@circleci/mcp-server-circleci"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q786-2x7v-hqmc",
-      "name": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-q786-2x7v-hqmc",
-      "description": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
-      "date": "2026-12-09",
-      "affected": [
-        "io.contract-testing.contractcase:contract-case",
-        "@contract-case/case-connector"
-      ],
-      "references": [
-        "https://github.com/case-contract-testing/contract-case/security/advisories/GHSA-q786-2x7v-hqmc",
-        "https://github.com/case-contract-testing/contract-case/commit/0e6827a13427dc469f6a0b14fe6cc8d45f34c6ea",
-        "https://github.com/case-contract-testing/contract-case/releases/tag/v0.30.0",
-        "https://github.com/advisories/GHSA-q786-2x7v-hqmc"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@contract-case/case-connector"
-          ]
-        },
-        "compromised_actions": [
-          "@contract-case/case-connector"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q27g-6v5j-m8v3",
-      "name": "d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-q27g-6v5j-m8v3",
-      "description": "d9: Directus's S3 assets become unavailable after a burst of malformed transformations",
-      "date": "2026-12-09",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/storage-driver-s3",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-q27g-6v5j-m8v3",
-        "https://github.com/LaWebcapsule/d9/pull/475",
-        "https://github.com/LaWebcapsule/d9/commit/7914db700b5134d019074a18b958480d5819e0fd",
-        "https://github.com/advisories/GHSA-q27g-6v5j-m8v3"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/storage-driver-s3",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/storage-driver-s3",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-hf4r-j8mx-g7pj",
-      "name": "d9: Directus's S3 assets become unavailable after a burst of HEAD requests",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-hf4r-j8mx-g7pj",
-      "description": "d9: Directus's S3 assets become unavailable after a burst of HEAD requests",
-      "date": "2026-12-09",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/storage-driver-s3",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-hf4r-j8mx-g7pj",
-        "https://github.com/LaWebcapsule/d9/pull/475",
-        "https://github.com/LaWebcapsule/d9/commit/7914db700b5134d019074a18b958480d5819e0fd",
-        "https://github.com/advisories/GHSA-hf4r-j8mx-g7pj"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/storage-driver-s3",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/storage-driver-s3",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
-    "nesbot/carbon": "Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string",
-    "@enclave-vm/core": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-    "@wbce-d9/directus9": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expe",
-    "@wbce-d9/api": "d9: Directus Vulnerable to Unauthenticated Denial of Service via GraphQL Alias Amplification of Expe",
-    "@circleci/mcp-server-circleci": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the C",
-    "@contract-case/case-connector": "ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()",
-    "@wbce-d9/storage-driver-s3": "d9: Directus's S3 assets become unavailable after a burst of malformed transformations"
+    "@tinyhttp/res": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+    "@tinyhttp/send": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specifie",
+    "github.com/kubeflow/hub": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization polic",
+    "@opena2a/aim-sdk": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations ",
+    "spiral/session": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+    "spiral/framework": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+    "github.com/akuity/kargo": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+    "github.com/l3montree-dev/devguard": "DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependen",
+    "riari/laravel-forum": "Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
+    "nesbot/carbon": "Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string"
   },
   "malicious_packages": {
     "npm": {},
