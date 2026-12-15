@@ -1,8 +1,207 @@
 {
-  "version": "2026.12.14",
-  "last_updated": "2026-12-14T03:16:33.752152+00:00",
+  "version": "2026.12.15",
+  "last_updated": "2026-12-15T00:35:58.209737+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-2mw9-3rwf-qwcg",
+      "name": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-2mw9-3rwf-qwcg",
+      "description": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "date": "2026-12-14",
+      "affected": [
+        "tedious"
+      ],
+      "references": [
+        "https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-150442",
+        "https://github.com/tediousjs/tedious/pull/1852",
+        "https://github.com/tediousjs/tedious/commit/4bbdac8934156cc974d7685609b499ef0e5676a5",
+        "https://github.com/tediousjs/tedious/blob/v20.4.0/src/outgoing-message-stream.ts#L29-L43",
+        "https://github.com/tediousjs/tedious/releases/tag/v20.4.1",
+        "https://www.vulncheck.com/advisories/tedious-from-0.0.5-before-20.4.1-infinite-loop-via-envchange-packet-size",
+        "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tedious"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-27g4-8gfp-mm2j",
+      "name": "parse-nested-form-data vulnerable to denial of service via large array indices",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-27g4-8gfp-mm2j",
+      "description": "parse-nested-form-data vulnerable to denial of service via large array indices",
+      "date": "2026-12-14",
+      "affected": [
+        "parse-nested-form-data"
+      ],
+      "references": [
+        "https://github.com/milamer/parse-nested-form-data/security/advisories/GHSA-27g4-8gfp-mm2j",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-150447",
+        "https://github.com/milamer/parse-nested-form-data/commit/cd88e9e2f8ff087b6aff85904a581363fcc08834",
+        "https://github.com/milamer/parse-nested-form-data/blob/v1.0.1/src/index.ts#L527-L531",
+        "https://github.com/milamer/parse-nested-form-data/releases/tag/v1.1.0",
+        "https://www.vulncheck.com/advisories/parse-nested-form-data-from-1.0.0-before-1.1.0-inefficient-algorithmic-complexity-via-parseformdata",
+        "https://github.com/advisories/GHSA-27g4-8gfp-mm2j"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "parse-nested-form-data"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-v5f6-vr9p-5pr6",
+      "name": "Convex Auth v1: Account takeover with phone sign-in",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-v5f6-vr9p-5pr6",
+      "description": "Convex Auth v1: Account takeover with phone sign-in",
+      "date": "2026-12-14",
+      "affected": [
+        "@convex-dev/auth"
+      ],
+      "references": [
+        "https://github.com/convex/convex-auth/security/advisories/GHSA-v5f6-vr9p-5pr6",
+        "https://github.com/convex/convex-auth/commit/2e0457bda73380a97dd950596d1961a1fb5bd121",
+        "https://github.com/convex/convex-auth/commit/a0474d3b8fa2757fb2c24915603e65aaea94c88a",
+        "https://github.com/convex/convex-auth/releases/tag/v0.0.99",
+        "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@convex-dev/auth"
+          ]
+        },
+        "compromised_actions": [
+          "@convex-dev/auth"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-8294-qrgq-r2pw",
+      "name": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "category": "ghsa_advisory",
+      "severity": "critical",
+      "cve": "GHSA-8294-qrgq-r2pw",
+      "description": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "date": "2026-12-14",
+      "affected": [
+        "@convex-dev/auth"
+      ],
+      "references": [
+        "https://github.com/convex/convex-auth/security/advisories/GHSA-8294-qrgq-r2pw",
+        "https://github.com/convex/convex-auth/commit/03d0d726b0176276b5ac77a67db979a959a3e095",
+        "https://github.com/convex/convex-auth/commit/2e0457bda73380a97dd950596d1961a1fb5bd121",
+        "https://github.com/convex/convex-auth/releases/tag/v0.0.99",
+        "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@convex-dev/auth"
+          ]
+        },
+        "compromised_actions": [
+          "@convex-dev/auth"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-x7w9-v9f4-288p",
+      "name": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-x7w9-v9f4-288p",
+      "description": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+      "date": "2026-12-14",
+      "affected": [
+        "convex"
+      ],
+      "references": [
+        "https://github.com/convex/convex-backend/security/advisories/GHSA-x7w9-v9f4-288p",
+        "https://github.com/convex/convex-backend/commit/58a14389d5752cc9c3303f6fe71a1d942453c821",
+        "https://github.com/advisories/GHSA-x7w9-v9f4-288p"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "convex"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-9mw5-7p28-rvv4",
+      "name": "Convex CLI improperly validates local deployment backend versions",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-9mw5-7p28-rvv4",
+      "description": "Convex CLI improperly validates local deployment backend versions",
+      "date": "2026-12-14",
+      "affected": [
+        "convex"
+      ],
+      "references": [
+        "https://github.com/convex/convex-backend/security/advisories/GHSA-9mw5-7p28-rvv4",
+        "https://github.com/convex/convex-backend/commit/6a287a338fa7a581e065e5cbd52c9a3df97062f0",
+        "https://github.com/advisories/GHSA-9mw5-7p28-rvv4"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "convex"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-579h-4cfp-fh53",
+      "name": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-579h-4cfp-fh53",
+      "description": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+      "date": "2026-12-14",
+      "affected": [
+        "@convex-dev/auth"
+      ],
+      "references": [
+        "https://github.com/get-convex/convex-auth/security/advisories/GHSA-579h-4cfp-fh53",
+        "https://github.com/convex/convex-auth/pull/665",
+        "https://github.com/convex/convex-auth/commit/d2c2b827064405be7fadd7cba4245cdc1cfca4f2",
+        "https://github.com/convex/convex-auth/releases/tag/v0.0.96",
+        "https://github.com/advisories/GHSA-579h-4cfp-fh53"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@convex-dev/auth"
+          ]
+        },
+        "compromised_actions": [
+          "@convex-dev/auth"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-qw8j-4xj7-6f28",
       "name": "convex: DNS rebinding can execute code on a developer\u2019s computer in anonymous mode",
@@ -996,6 +1195,64 @@
       "remediation": "Update affected packages per advisory guidance."
     },
     {
+      "id": "FEED-GHSA-rxmq-gmrf-5fpx",
+      "name": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-rxmq-gmrf-5fpx",
+      "description": "Duplicate Advisory: Unbounded array index in field names causes event loop DoS",
+      "date": "2026-12-11",
+      "affected": [
+        "parse-nested-form-data"
+      ],
+      "references": [
+        "https://github.com/milamer/parse-nested-form-data/security/advisories/GHSA-27g4-8gfp-mm2j",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-150447",
+        "https://github.com/milamer/parse-nested-form-data/commit/cd88e9e2f8ff087b6aff85904a581363fcc08834",
+        "https://github.com/milamer/parse-nested-form-data/blob/v1.0.1/src/index.ts#L527-L531",
+        "https://github.com/milamer/parse-nested-form-data/releases/tag/v1.1.0",
+        "https://www.vulncheck.com/advisories/parse-nested-form-data-from-1.0.0-before-1.1.0-inefficient-algorithmic-complexity-via-parseformdata",
+        "https://github.com/advisories/GHSA-rxmq-gmrf-5fpx"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "parse-nested-form-data"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-667v-p4hv-c6vx",
+      "name": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-667v-p4hv-c6vx",
+      "description": "Duplicate Advisory: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+      "date": "2026-12-11",
+      "affected": [
+        "tedious"
+      ],
+      "references": [
+        "https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-150442",
+        "https://github.com/tediousjs/tedious/commit/4bbdac8934156cc974d7685609b499ef0e5676a5",
+        "https://github.com/tediousjs/tedious/blob/v20.4.0/src/outgoing-message-stream.ts#L29-L43",
+        "https://github.com/tediousjs/tedious/releases/tag/v20.4.1",
+        "https://www.vulncheck.com/advisories/tedious-from-0.0.5-before-20.4.1-infinite-loop-via-envchange-packet-size",
+        "https://github.com/advisories/GHSA-667v-p4hv-c6vx"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tedious"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
       "id": "FEED-GHSA-qh3v-q696-68m4",
       "name": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
       "category": "ghsa_advisory",
@@ -1183,246 +1440,13 @@
         ]
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6j45-w2wp-gg6g",
-      "name": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specifie",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-6j45-w2wp-gg6g",
-      "description": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
-      "date": "2026-12-11",
-      "affected": [
-        "@tinyhttp/send"
-      ],
-      "references": [
-        "https://github.com/tinyhttp/tinyhttp/security/advisories/GHSA-6j45-w2wp-gg6g",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-85722",
-        "https://github.com/tinyhttp/tinyhttp/pull/510",
-        "https://github.com/tinyhttp/tinyhttp/commit/65fa2f76313835ab5a5562c1a900f0760a7b60c2",
-        "https://github.com/tinyhttp/tinyhttp/releases/tag/@tinyhttp/send@2.2.6",
-        "https://github.com/advisories/GHSA-6j45-w2wp-gg6g"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@tinyhttp/send"
-          ]
-        },
-        "compromised_actions": [
-          "@tinyhttp/send"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xwg7-7579-vg67",
-      "name": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-xwg7-7579-vg67",
-      "description": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
-      "date": "2026-12-11",
-      "affected": [
-        "braintrust"
-      ],
-      "references": [
-        "https://github.com/braintrustdata/braintrust-sdk-python/security/advisories/GHSA-xwg7-7579-vg67",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-85276",
-        "https://github.com/braintrustdata/braintrust-sdk-python/pull/578",
-        "https://github.com/braintrustdata/braintrust-sdk-python/commit/1f6d89cbd94daa79c89ba4bf80408b6d1444d7a5",
-        "https://github.com/braintrustdata/braintrust-sdk-python/commit/97d4988c8ccfb194a7d01d2c427e6796ed36c5e1",
-        "https://github.com/braintrustdata/braintrust-sdk-python/releases/tag/py-sdk-v0.28.0",
-        "https://github.com/advisories/GHSA-xwg7-7579-vg67"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-h8xp-g5cq-35xw",
-      "name": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-h8xp-g5cq-35xw",
-      "description": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
-      "date": "2026-12-11",
-      "affected": [
-        "braintrust"
-      ],
-      "references": [
-        "https://github.com/braintrustdata/braintrust-sdk-javascript/security/advisories/GHSA-h8xp-g5cq-35xw",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-85273",
-        "https://github.com/braintrustdata/braintrust-sdk-javascript/pull/2240",
-        "https://github.com/braintrustdata/braintrust-sdk-javascript/commit/6e7aef5b4b4c6cf84ce51a4d8b947eda306a26b5",
-        "https://github.com/braintrustdata/braintrust-sdk-javascript/commit/c5413bff4bb55fed8a7e665954922290576b6848",
-        "https://github.com/braintrustdata/braintrust-sdk-javascript/releases/tag/braintrust@3.23.1",
-        "https://github.com/advisories/GHSA-h8xp-g5cq-35xw"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "braintrust"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-r7g8-78wq-m666",
-      "name": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization polic",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-r7g8-78wq-m666",
-      "description": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
-      "date": "2026-12-11",
-      "affected": [
-        "github.com/kubeflow/hub"
-      ],
-      "references": [
-        "https://github.com/kubeflow/hub/security/advisories/GHSA-r7g8-78wq-m666",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63631",
-        "https://github.com/kubeflow/hub/pull/2941",
-        "https://github.com/kubeflow/hub/commit/4bbb86556300f8708eabe13abdd08e7124aececf",
-        "https://github.com/kubeflow/hub/releases/tag/py-v0.3.11",
-        "https://github.com/advisories/GHSA-r7g8-78wq-m666"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/kubeflow/hub"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/kubeflow/hub"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-f5rx-pv38-28f9",
-      "name": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-f5rx-pv38-28f9",
-      "description": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
-      "date": "2026-12-11",
-      "affected": [
-        "bracex"
-      ],
-      "references": [
-        "https://github.com/facelessuser/bracex/security/advisories/GHSA-f5rx-pv38-28f9",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63185",
-        "https://github.com/facelessuser/bracex/commit/bb8a15a9449f119c1b388f8ed2147500b83e3108",
-        "https://github.com/facelessuser/bracex/blob/3.0/docs/src/markdown/about/changelog.md",
-        "https://github.com/advisories/GHSA-f5rx-pv38-28f9"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-m735-6r63-9h7q",
-      "name": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations ",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-m735-6r63-9h7q",
-      "description": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
-      "date": "2026-12-11",
-      "affected": [
-        "@opena2a/aim-sdk"
-      ],
-      "references": [
-        "https://github.com/opena2a-org/agent-identity-management/security/advisories/GHSA-m735-6r63-9h7q",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-82400",
-        "https://github.com/opena2a-org/agent-identity-management/pull/342",
-        "https://github.com/opena2a-org/agent-identity-management/commit/0a54fed47e3a8838650bd80da4204a5e0401389f",
-        "https://github.com/opena2a-org/agent-identity-management/releases/tag/sdk-ts-v1.0.3",
-        "https://github.com/advisories/GHSA-m735-6r63-9h7q"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@opena2a/aim-sdk"
-          ]
-        },
-        "compromised_actions": [
-          "@opena2a/aim-sdk"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-82ww-mx23-fmq6",
-      "name": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-syn",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-82ww-mx23-fmq6",
-      "description": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
-      "date": "2026-12-11",
-      "affected": [
-        "holocron-sync"
-      ],
-      "references": [
-        "https://github.com/Someniak/holocron/security/advisories/GHSA-82ww-mx23-fmq6",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-81512",
-        "https://github.com/Someniak/holocron/pull/34",
-        "https://github.com/Someniak/holocron/commit/0c6e83567d1bbb1a785878c93b9a39aa06738405",
-        "https://github.com/Someniak/holocron/commit/86075e20cfafee3478caa4dcb581bf7afdd21887",
-        "https://github.com/Someniak/holocron/releases/tag/v1.4.1",
-        "https://github.com/advisories/GHSA-82ww-mx23-fmq6"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-fcw5-h6vw-hqqh",
-      "name": "Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-fcw5-h6vw-hqqh",
-      "description": "Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
-      "date": "2026-12-11",
-      "affected": [
-        "holocron-sync"
-      ],
-      "references": [
-        "https://github.com/Someniak/holocron/security/advisories/GHSA-fcw5-h6vw-hqqh",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-81514",
-        "https://github.com/Someniak/holocron/pull/34",
-        "https://github.com/Someniak/holocron/commit/f0d12e7460cf404305377c93c73eacd7af7e1439",
-        "https://github.com/Someniak/holocron/releases/tag/v1.4.1",
-        "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-wwxm-35r5-c6vw",
-      "name": "Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-wwxm-35r5-c6vw",
-      "description": "Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
-      "date": "2026-12-11",
-      "affected": [
-        "holocron-sync"
-      ],
-      "references": [
-        "https://github.com/Someniak/holocron/security/advisories/GHSA-wwxm-35r5-c6vw",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-81513",
-        "https://github.com/Someniak/holocron/pull/34",
-        "https://github.com/Someniak/holocron/commit/0c6e83567d1bbb1a785878c93b9a39aa06738405",
-        "https://github.com/Someniak/holocron/releases/tag/v1.4.1",
-        "https://github.com/advisories/GHSA-wwxm-35r5-c6vw"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "@convex-dev/auth": "Convex Auth v1: Account takeover with phone sign-in",
     "github.com/sparkle-project/Sparkle": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
     "snipe/snipe-it": "Snipe-IT: FMCS tenant isolation bypass for company-less users \u2014 regression of GHSA-jqgw-vpjc-86fc vi",
-    "@convex-dev/auth": "Convex-dev/auth: Account takeover via verification-code brute force",
     "@wbce-d9/directus9": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r",
     "@wbce-d9/api": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r",
     "github.com/l3montree-dev/devguard": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webho",
@@ -1434,10 +1458,7 @@
     "@frontmcp/sdk": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/s",
     "@frontmcp/auth": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/s",
     "github.com/vshulcz/deja-vu": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume comman",
-    "@tinyhttp/res": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
-    "@tinyhttp/send": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specifie",
-    "github.com/kubeflow/hub": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization polic",
-    "@opena2a/aim-sdk": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations "
+    "@tinyhttp/res": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res"
   },
   "malicious_packages": {
     "npm": {},
