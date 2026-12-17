@@ -1,8 +1,84 @@
 {
   "version": "2026.12.17",
-  "last_updated": "2026-12-17T12:23:59.895321+00:00",
+  "last_updated": "2026-12-17T21:47:32.420200+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-v8x5-rchq-jr47",
+      "name": "fulgur denial of service via quadratic style processing",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-v8x5-rchq-jr47",
+      "description": "fulgur denial of service via quadratic style processing",
+      "date": "2026-12-17",
+      "affected": [
+        "fulgur"
+      ],
+      "references": [
+        "https://github.com/fulgur-rs/fulgur/security/advisories/GHSA-v8x5-rchq-jr47",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-68540",
+        "https://github.com/fulgur-rs/fulgur/pull/602",
+        "https://github.com/fulgur-rs/fulgur/commit/0b29bc50391e6911eb13710f41eef56f6aae43cb",
+        "https://github.com/fulgur-rs/fulgur/commit/8fabbca271313c56ef48f1d20d0040e1cf130de5",
+        "https://github.com/fulgur-rs/fulgur/releases/tag/v0.33.0",
+        "https://github.com/advisories/GHSA-v8x5-rchq-jr47"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-fr98-mjq9-7jmj",
+      "name": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-fr98-mjq9-7jmj",
+      "description": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+      "date": "2026-12-17",
+      "affected": [
+        "wwbn/avideo"
+      ],
+      "references": [
+        "https://github.com/WWBN/AVideo/security/advisories/GHSA-cmcr-q4jf-p6q9",
+        "https://github.com/WWBN/AVideo/security/advisories/GHSA-fr98-mjq9-7jmj",
+        "https://github.com/WWBN/AVideo/commit/0dbadbcaaa1b415c7db078a72dc4b26d9fac0485",
+        "https://github.com/WWBN/AVideo/commit/22dfa808d837a545f4e2fd745b31fa78e4ccd58a",
+        "https://github.com/WWBN/AVideo/commit/3d681ce322d4c522dbc073718087987f014576f9",
+        "https://github.com/WWBN/AVideo/commit/5d074825ae410bef426de67cdb0d9409a0ccfc72",
+        "https://github.com/WWBN/AVideo/commit/d67d956b28f0c5f1bdf5ddce49bb07d6a6cfeb9c",
+        "https://github.com/advisories/GHSA-fr98-mjq9-7jmj"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "wwbn/avideo"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-rhpm-4qpj-gpx6",
+      "name": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-rhpm-4qpj-gpx6",
+      "description": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+      "date": "2026-12-17",
+      "affected": [
+        "j0k3r/graby"
+      ],
+      "references": [
+        "https://github.com/j0k3r/graby/security/advisories/GHSA-3h6j-9x8m-rg3g",
+        "https://github.com/j0k3r/graby/security/advisories/GHSA-rhpm-4qpj-gpx6",
+        "https://github.com/j0k3r/graby/commit/644cde60b773fa6ea75d4f0f291c5c22cd15e435",
+        "https://github.com/j0k3r/graby/releases/tag/2.5.2",
+        "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "j0k3r/graby"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-qc22-rmgc-vg94",
       "name": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
@@ -1349,98 +1425,12 @@
       ],
       "detection_signatures": {},
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-4pxc-9x5p-39fc",
-      "name": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-4pxc-9x5p-39fc",
-      "description": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
-      "date": "2026-12-11",
-      "affected": [
-        "@circleci/mcp-server-circleci"
-      ],
-      "references": [
-        "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-4pxc-9x5p-39fc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-95857",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/pull/183",
-        "https://github.com/CircleCI-Public/mcp-server-circleci/commit/9455eb34c98dd9691e3fb510eddf63abffc4516d",
-        "https://github.com/advisories/GHSA-4pxc-9x5p-39fc"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@circleci/mcp-server-circleci"
-          ]
-        },
-        "compromised_actions": [
-          "@circleci/mcp-server-circleci"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6vhf-4wcm-2r83",
-      "name": "Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-6vhf-4wcm-2r83",
-      "description": "Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text",
-      "date": "2026-12-11",
-      "affected": [
-        "github.com/zzet/gortex"
-      ],
-      "references": [
-        "https://github.com/zzet/gortex/security/advisories/GHSA-6vhf-4wcm-2r83",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-87003",
-        "https://github.com/zzet/gortex/commit/d79d6af909476b639f60fc9450c7713e818e2f76",
-        "https://github.com/zzet/gortex/releases/tag/v0.63.0",
-        "https://github.com/advisories/GHSA-6vhf-4wcm-2r83"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/zzet/gortex"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/zzet/gortex"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5j8x-q7q6-58j5",
-      "name": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-5j8x-q7q6-58j5",
-      "description": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
-      "date": "2026-12-11",
-      "affected": [
-        "openlore"
-      ],
-      "references": [
-        "https://github.com/clay-good/OpenLore/security/advisories/GHSA-5j8x-q7q6-58j5",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-87001",
-        "https://github.com/clay-good/OpenLore/pull/311",
-        "https://github.com/clay-good/OpenLore/commit/c0466d27ea021412196cd84cd9ab886fe552ab79",
-        "https://github.com/clay-good/OpenLore/releases/tag/v2.1.8",
-        "https://github.com/advisories/GHSA-5j8x-q7q6-58j5"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "openlore"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "wwbn/avideo": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+    "j0k3r/graby": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
     "go.qbee.io/transport": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
     "@convex-dev/auth": "Convex Auth v1: Account takeover with phone sign-in",
     "github.com/sparkle-project/Sparkle": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
@@ -1448,8 +1438,7 @@
     "@wbce-d9/directus9": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r",
     "@wbce-d9/api": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r",
     "github.com/l3montree-dev/devguard": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webho",
-    "@circleci/mcp-server-circleci": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request aut",
-    "github.com/zzet/gortex": "Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text"
+    "@circleci/mcp-server-circleci": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request aut"
   },
   "malicious_packages": {
     "npm": {},
