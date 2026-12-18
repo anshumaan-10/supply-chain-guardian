@@ -1,8 +1,34 @@
 {
-  "version": "2026.12.17",
-  "last_updated": "2026-12-17T21:47:32.420200+00:00",
+  "version": "2026.12.18",
+  "last_updated": "2026-12-18T03:59:06.126330+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-w8m6-r35w-9xrq",
+      "name": "baserCMS Admin API SQL injection via unvalidated query conditions",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-w8m6-r35w-9xrq",
+      "description": "baserCMS Admin API SQL injection via unvalidated query conditions",
+      "date": "2026-12-17",
+      "affected": [
+        "baserproject/basercms"
+      ],
+      "references": [
+        "https://github.com/baserproject/basercms/security/advisories/GHSA-w8m6-r35w-9xrq",
+        "https://github.com/baserproject/basercms/commit/048e095cf9abacfbe5a74a97122e9951109d7595",
+        "https://github.com/baserproject/basercms/commit/464227b8770704076ee6eddd4bd464c184786eca",
+        "https://github.com/baserproject/basercms/tree/5.2.9",
+        "https://github.com/baserproject/basercms/tree/5.3.0",
+        "https://github.com/advisories/GHSA-w8m6-r35w-9xrq"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "baserproject/basercms"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-v8x5-rchq-jr47",
       "name": "fulgur denial of service via quadratic style processing",
@@ -1399,36 +1425,11 @@
         ]
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5jp3-339h-vxqw",
-      "name": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-5jp3-339h-vxqw",
-      "description": "fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect",
-      "date": "2026-12-11",
-      "affected": [
-        "crw-server",
-        "crw-renderer"
-      ],
-      "references": [
-        "https://github.com/fastcrw/crw/security/advisories/GHSA-5jp3-339h-vxqw",
-        "https://github.com/us/crw/security/advisories/GHSA-5jp3-339h-vxqw",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-87007",
-        "https://github.com/fastcrw/crw/pull/410",
-        "https://github.com/fastcrw/crw/commit/30ca299d15b65b352e67edf90ccf28eb33f6cc02",
-        "https://github.com/fastcrw/crw/commit/4695bfaa6a1f3f739d2f6888c1a376db77c06c22",
-        "https://github.com/fastcrw/crw/commit/d57f6a411cff2c6c009a54b43b2daef79583e437",
-        "https://github.com/fastcrw/crw/releases/tag/v0.30.0",
-        "https://github.com/advisories/GHSA-5jp3-339h-vxqw"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "baserproject/basercms": "baserCMS Admin API SQL injection via unvalidated query conditions",
     "wwbn/avideo": "AVideo: SSRF in encoder URL fetch after incomplete fix",
     "j0k3r/graby": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
     "go.qbee.io/transport": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
