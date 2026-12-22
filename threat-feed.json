@@ -1,8 +1,325 @@
 {
-  "version": "2026.12.21",
-  "last_updated": "2026-12-21T14:16:43.991477+00:00",
+  "version": "2026.12.22",
+  "last_updated": "2026-12-22T00:03:29.240027+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-jqc8-qjfv-5m6r",
+      "name": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-jqc8-qjfv-5m6r",
+      "description": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "date": "2026-12-21",
+      "affected": [
+        "numcodecs",
+        "numcodecs",
+        "numcodecs"
+      ],
+      "references": [
+        "https://github.com/zarr-developers/numcodecs/security/advisories/GHSA-jqc8-qjfv-5m6r",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-149205",
+        "https://github.com/zarr-developers/numcodecs/commit/40c29ef2a886f74df10a5debe5db868c11432f4d",
+        "https://github.com/zarr-developers/numcodecs/commit/54fc2744c5d08adcb1f987204d690d41dfc48785",
+        "https://github.com/zarr-developers/numcodecs/commit/c00099581671a7bb5b8d7db6a90ade4d02212891",
+        "https://github.com/zarr-developers/numcodecs/blob/v0.17.0/src/numcodecs/__init__.py#L92-L94",
+        "https://github.com/zarr-developers/numcodecs/blob/v0.17.0/src/numcodecs/pickles.py#L41-L43",
+        "https://github.com/zarr-developers/numcodecs/releases/tag/v0.15.2",
+        "https://github.com/zarr-developers/numcodecs/releases/tag/v0.16.6",
+        "https://github.com/zarr-developers/numcodecs/releases/tag/v0.17.1",
+        "https://www.vulncheck.com/advisories/numcodecs-0.1.0-before-0.15.2-0.16.0-before-0.16.6-and-0.17.0-before-0.17.1-rce-via-pickle-codec",
+        "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-8g3h-c45c-7pg3",
+      "name": "ultrajson leaks objects returned by a recursive `default` handler",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-8g3h-c45c-7pg3",
+      "description": "ultrajson leaks objects returned by a recursive `default` handler",
+      "date": "2026-12-21",
+      "affected": [
+        "ultrajson"
+      ],
+      "references": [
+        "https://github.com/ultrajson/ultrajson/security/advisories/GHSA-8g3h-c45c-7pg3",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145573",
+        "https://github.com/ultrajson/ultrajson/commit/12492c2deb0e60ac66da40dc15f06ba967ed3e0a",
+        "https://github.com/ultrajson/ultrajson/blob/5.13.0/src/ujson/python/objToJSON.c#L543-L590",
+        "https://github.com/ultrajson/ultrajson/releases/tag/6.0.0",
+        "https://www.vulncheck.com/advisories/ultrajson-4.2.0-before-6.0.0-memory-leak-via-ujson-dumps-default-handler",
+        "https://github.com/advisories/GHSA-8g3h-c45c-7pg3"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-5v8x-rm7w-m4c7",
+      "name": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-5v8x-rm7w-m4c7",
+      "description": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+      "date": "2026-12-21",
+      "affected": [
+        "probe-image-size"
+      ],
+      "references": [
+        "https://github.com/nodeca/probe-image-size/security/advisories/GHSA-5v8x-rm7w-m4c7",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-134166",
+        "https://github.com/nodeca/probe-image-size/commit/d91678eaff2aad93f7b05bc5212b75856164ec7a",
+        "https://github.com/nodeca/probe-image-size/blob/64565c3c8b4b69655426cdfce250e6a93455c9da/lib/parse_stream/webp.js#L91-L92",
+        "https://github.com/nodeca/probe-image-size/releases/tag/7.5.0",
+        "https://www.vulncheck.com/advisories/probe-image-size-before-7.5.0-memory-exhaustion-via-webp-exif-chunk-length",
+        "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "probe-image-size"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7pqp-3q23-mwr8",
+      "name": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-7pqp-3q23-mwr8",
+      "description": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+      "date": "2026-12-21",
+      "affected": [
+        "probe-image-size"
+      ],
+      "references": [
+        "https://github.com/nodeca/probe-image-size/security/advisories/GHSA-7pqp-3q23-mwr8",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-134165",
+        "https://github.com/nodeca/probe-image-size/commit/2d37c88f56c2fa3948f383beb16c67c95ef09eee",
+        "https://github.com/nodeca/probe-image-size/blob/64565c3c8b4b69655426cdfce250e6a93455c9da/lib/parse_stream/avif.js#L151",
+        "https://github.com/nodeca/probe-image-size/releases/tag/7.5.0",
+        "https://www.vulncheck.com/advisories/probe-image-size-before-7.5.0-memory-exhaustion-via-avif-box-size",
+        "https://github.com/advisories/GHSA-7pqp-3q23-mwr8"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "probe-image-size"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-gvwc-5hr5-44p8",
+      "name": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-gvwc-5hr5-44p8",
+      "description": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+      "date": "2026-12-21",
+      "affected": [
+        "probe-image-size"
+      ],
+      "references": [
+        "https://github.com/nodeca/probe-image-size/security/advisories/GHSA-gvwc-5hr5-44p8",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-134164",
+        "https://github.com/nodeca/probe-image-size/commit/d91678eaff2aad93f7b05bc5212b75856164ec7a",
+        "https://github.com/nodeca/probe-image-size/blob/64565c3c8b4b69655426cdfce250e6a93455c9da/lib/exif_utils.js#L210-L216",
+        "https://github.com/nodeca/probe-image-size/releases/tag/7.5.0",
+        "https://www.vulncheck.com/advisories/probe-image-size-before-7.5.0-denial-of-service-via-exif-sub-ifd-traversal",
+        "https://github.com/advisories/GHSA-gvwc-5hr5-44p8"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "probe-image-size"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-xfv2-cqh5-2wc4",
+      "name": "Vaadin Framework 8 session lock leak allows denial of service",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-xfv2-cqh5-2wc4",
+      "description": "Vaadin Framework 8 session lock leak allows denial of service",
+      "date": "2026-12-21",
+      "affected": [
+        "com.vaadin:vaadin-server-mpr-jakarta",
+        "com.vaadin:vaadin-server"
+      ],
+      "references": [
+        "https://github.com/vaadin/framework/security/advisories/GHSA-xfv2-cqh5-2wc4",
+        "https://github.com/vaadin/framework/releases/tag/8.32.2",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-110803",
+        "https://vaadin.com/security/cve-2026-110803",
+        "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-r9w7-75q6-r884",
+      "name": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.pa",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-r9w7-75q6-r884",
+      "description": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+      "date": "2026-12-21",
+      "affected": [
+        "cron-parser"
+      ],
+      "references": [
+        "https://github.com/harrisiirak/cron-parser/security/advisories/GHSA-r9w7-75q6-r884",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-137058",
+        "https://github.com/harrisiirak/cron-parser/pull/450",
+        "https://github.com/harrisiirak/cron-parser/commit/95bac55c58b88d1b40b25ce637d983fb59645a14",
+        "https://github.com/harrisiirak/cron-parser/blob/v5.10.0/src/CronExpressionParser.ts#L399-L428",
+        "https://github.com/harrisiirak/cron-parser/releases/tag/v5.10.1",
+        "https://www.vulncheck.com/advisories/cron-parser-through-5.10.0-unbounded-memory-allocation-via-cronexpressionparser-parse",
+        "https://github.com/advisories/GHSA-r9w7-75q6-r884"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "cron-parser"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7cfq-22r6-qp73",
+      "name": "Docker Engine insecure-registry fallback via malicious DNS responses",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-7cfq-22r6-qp73",
+      "description": "Docker Engine insecure-registry fallback via malicious DNS responses",
+      "date": "2026-12-21",
+      "affected": [
+        "github.com/docker/docker",
+        "github.com/moby/moby/v2"
+      ],
+      "references": [
+        "https://github.com/moby/moby/security/advisories/GHSA-7cfq-22r6-qp73",
+        "https://github.com/moby/moby/commit/db9f143dae0692f11ee7a2d32cdc9066049a673b",
+        "https://github.com/moby/moby/commit/fa42933fd5c2eda65cedbdf84657e77fa860530b",
+        "https://github.com/moby/moby/releases/tag/docker-v29.8.2",
+        "https://nvd.nist.gov/vuln/detail/cve-2026-92543",
+        "https://github.com/advisories/GHSA-7cfq-22r6-qp73"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/docker/docker",
+            "github.com/moby/moby/v2"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/docker/docker",
+          "github.com/moby/moby/v2"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-f763-mv98-7rv9",
+      "name": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-f763-mv98-7rv9",
+      "description": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+      "date": "2026-12-21",
+      "affected": [
+        "mysql2"
+      ],
+      "references": [
+        "https://github.com/sidorares/node-mysql2/security/advisories/GHSA-f763-mv98-7rv9",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-139877",
+        "https://github.com/sidorares/node-mysql2/commit/ef0dfa494a4fd30d82fa8ce5af3d2e46049d85ea",
+        "https://github.com/sidorares/node-mysql2/blob/v3.24.6/lib/base/connection.js#L648-L675",
+        "https://github.com/sidorares/node-mysql2/releases/tag/v3.25.0",
+        "https://www.vulncheck.com/advisories/mysql2-before-3.25.0-sql-injection-via-placeholder-escaping-under-no-backslash-escapes",
+        "https://github.com/advisories/GHSA-f763-mv98-7rv9"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "mysql2"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-22pj-m7g6-rh43",
+      "name": "ShellHub passes untrusted environment variables into SSH sessions",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-22pj-m7g6-rh43",
+      "description": "ShellHub passes untrusted environment variables into SSH sessions",
+      "date": "2026-12-21",
+      "affected": [
+        "github.com/shellhub-io/shellhub"
+      ],
+      "references": [
+        "https://github.com/shellhub-io/shellhub/security/advisories/GHSA-22pj-m7g6-rh43",
+        "https://github.com/shellhub-io/shellhub/commit/3bc7fb4ddf781ebc2eeb009fcdde7ff25862a8a9",
+        "https://github.com/shellhub-io/shellhub/blob/093900eb83c2a9f6dd5894964b06dc734bdd8d3e/agent/server/modes/host/command/command_native.go",
+        "https://pkg.go.dev/github.com/shellhub-io/shellhub",
+        "https://github.com/advisories/GHSA-22pj-m7g6-rh43"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/shellhub-io/shellhub"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/shellhub-io/shellhub"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-v4w4-w6jm-frqw",
+      "name": "Minder emails have HTML injection through organization names",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-v4w4-w6jm-frqw",
+      "description": "Minder emails have HTML injection through organization names",
+      "date": "2026-12-21",
+      "affected": [
+        "github.com/mindersec/minder"
+      ],
+      "references": [
+        "https://github.com/mindersec/minder/security/advisories/GHSA-v4w4-w6jm-frqw",
+        "https://github.com/mindersec/minder/pull/4835",
+        "https://github.com/mindersec/minder/pull/4918",
+        "https://github.com/mindersec/minder/commit/9dbe0507160a2266413c378dd038d5b1c352aabb",
+        "https://github.com/mindersec/minder/commit/df4a1ea749a6192d647eddb7bd777d39c104431f",
+        "https://github.com/mindersec/minder/releases/tag/v0.0.73",
+        "https://github.com/advisories/GHSA-v4w4-w6jm-frqw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/mindersec/minder"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/mindersec/minder"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-4j9p-q6f9-vmwg",
       "name": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
@@ -249,14 +566,14 @@
       "affected": [
         "com.vaadin:vaadin-spreadsheet-flow",
         "com.vaadin:vaadin-spreadsheet-flow",
+        "com.vaadin:vaadin",
+        "com.vaadin:vaadin",
+        "com.vaadin:vaadin-spreadsheet-flow",
+        "com.vaadin:vaadin",
         "com.vaadin:vaadin-spreadsheet-flow",
         "com.vaadin:vaadin-spreadsheet-flow",
         "com.vaadin:vaadin-spreadsheet-flow",
-        "com.vaadin:vaadin",
-        "com.vaadin:vaadin",
-        "com.vaadin:vaadin",
-        "com.vaadin:vaadin",
-        "com.vaadin:vaadin"
+        "com.vaadin:vaadin-spreadsheet-flow"
       ],
       "references": [
         "https://github.com/vaadin/flow-components/security/advisories/GHSA-7574-87vg-px7c",
@@ -269,6 +586,14 @@
         "https://github.com/vaadin/flow-components/pull/9956",
         "https://github.com/vaadin/spreadsheet/pull/866",
         "https://vaadin.com/security/cve-2026-93547",
+        "https://github.com/vaadin/flow-components/commit/f2fe734f9088f6d722b1f91d2c1922d302cd9077",
+        "https://github.com/vaadin/flow-components/commit/caf9f55276e27f9dd1ebdc4fba4bed67c725340f",
+        "https://github.com/vaadin/flow-components/commit/ac6aab2c40f424a3a410fb65eaa3a85a98387cfe",
+        "https://github.com/vaadin/flow-components/commit/a89d820e0d9ae5c92576bea61887e475b6b36a59",
+        "https://github.com/vaadin/flow-components/commit/86b6e9a1d1381c7a1c19c9119f7eb01b4c505237",
+        "https://github.com/vaadin/flow-components/commit/83680d4946042934fe6b96e8c1c83afbb7cc32f8",
+        "https://github.com/vaadin/flow-components/commit/7e3951a1ef87880b6994dc69966c5969dd730c8a",
+        "https://github.com/vaadin/flow-components/commit/0a85ca8e9cb3bb7e6dad5fd7e06a8517b9d360f2",
         "https://github.com/advisories/GHSA-7574-87vg-px7c"
       ],
       "detection_signatures": {},
@@ -1167,341 +1492,14 @@
         ]
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-wpxp-gqx6-4p5w",
-      "name": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-wpxp-gqx6-4p5w",
-      "description": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
-      "date": "2026-12-12",
-      "affected": [
-        "convex-helpers"
-      ],
-      "references": [
-        "https://github.com/convex/convex-helpers/security/advisories/GHSA-wpxp-gqx6-4p5w",
-        "https://github.com/convex/convex-helpers/pull/1054",
-        "https://github.com/convex/convex-helpers/commit/d036c7e4c643e00b8adf65cf7c5e7b56802667df",
-        "https://github.com/convex/convex-helpers/tree/npm/0.1.132",
-        "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "convex-helpers"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-hmvv-g278-4x95",
-      "name": "Convex-dev/auth: Account takeover via verification-code brute force",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-hmvv-g278-4x95",
-      "description": "Convex-dev/auth: Account takeover via verification-code brute force",
-      "date": "2026-12-12",
-      "affected": [
-        "@convex-dev/auth"
-      ],
-      "references": [
-        "https://github.com/convex/convex-auth/security/advisories/GHSA-hmvv-g278-4x95",
-        "https://github.com/convex/convex-auth/commit/5a14a6df2ef68bf6eead2a00d1df76c957af13ad",
-        "https://github.com/convex/convex-auth/commit/9c8ffa9549c8678f73b4a1da6b48a4d8cf713fa8",
-        "https://github.com/convex/convex-auth/tree/v0.0.98",
-        "https://github.com/advisories/GHSA-hmvv-g278-4x95"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@convex-dev/auth"
-          ]
-        },
-        "compromised_actions": [
-          "@convex-dev/auth"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-g8h8-gjm6-rcx9",
-      "name": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-g8h8-gjm6-rcx9",
-      "description": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-      "date": "2026-12-12",
-      "affected": [
-        "Microsoft.NETCore.App.Runtime.win-x86",
-        "Microsoft.NETCore.App.Runtime.win-x64",
-        "Microsoft.NETCore.App.Runtime.win-arm64",
-        "Microsoft.NETCore.App.Runtime.win-x86",
-        "Microsoft.NETCore.App.Runtime.win-x64",
-        "Microsoft.NETCore.App.Runtime.win-arm64"
-      ],
-      "references": [
-        "https://github.com/dotnet/runtime/security/advisories/GHSA-g8h8-gjm6-rcx9",
-        "https://github.com/microsoft/msquic/security/advisories/GHSA-cq3q-3qc2-2cpx",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-139922",
-        "https://github.com/dotnet/announcements/issues/536",
-        "https://github.com/dotnet/runtime/tree/v10.0.16",
-        "https://github.com/dotnet/runtime/tree/v11.0.1",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139922",
-        "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cq3q-3qc2-2cpx",
-      "name": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-cq3q-3qc2-2cpx",
-      "description": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-      "date": "2026-12-12",
-      "affected": [
-        "microsoft.native.quic.msquic.schannel",
-        "microsoft.native.quic.msquic.openssl",
-        "microsoft.native.quic.msquic.openssl",
-        "microsoft.native.quic.msquic.schannel"
-      ],
-      "references": [
-        "https://github.com/microsoft/msquic/security/advisories/GHSA-cq3q-3qc2-2cpx",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-139922",
-        "https://github.com/dotnet/announcements/issues/536",
-        "https://github.com/microsoft/msquic/releases/tag/v2.5.14",
-        "https://github.com/microsoft/msquic/releases/tag/v2.6.5",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139922",
-        "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-jfx5-jp5x-pm67",
-      "name": "Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-jfx5-jp5x-pm67",
-      "description": "Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
-      "date": "2026-12-12",
-      "affected": [
-        "dotnet-sos",
-        "dotnet-dump",
-        "dotnet-debugger-extensions",
-        "dotnet-debug"
-      ],
-      "references": [
-        "https://github.com/dotnet/diagnostics/security/advisories/GHSA-jfx5-jp5x-pm67",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-118738",
-        "https://github.com/dotnet/announcements/issues/549",
-        "https://github.com/dotnet/diagnostics/issues/6304",
-        "https://github.com/dotnet/diagnostics/releases/tag/v10.0.745401",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118738",
-        "https://www.cve.org/CVERecord?id=CVE-2026-118738",
-        "https://github.com/advisories/GHSA-jfx5-jp5x-pm67"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-mf59-3w52-vvfv",
-      "name": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-mf59-3w52-vvfv",
-      "description": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-      "date": "2026-12-12",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-mf59-3w52-vvfv",
-        "https://github.com/LaWebcapsule/d9/pull/540",
-        "https://github.com/LaWebcapsule/d9/commit/b410b6fbe8348d9134a10dd93e74306e541e0026",
-        "https://github.com/advisories/GHSA-mf59-3w52-vvfv"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-j4r8-p2w5-vqg7",
-      "name": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-j4r8-p2w5-vqg7",
-      "description": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-      "date": "2026-12-11",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-j4r8-p2w5-vqg7",
-        "https://github.com/LaWebcapsule/d9/pull/534",
-        "https://github.com/LaWebcapsule/d9/commit/eab2e326c6c27b87955b02d491f384545416c3db",
-        "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xgcf-vwwf-555c",
-      "name": "d9: Directus GraphQL Field Duplication Denial of Service",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-xgcf-vwwf-555c",
-      "description": "d9: Directus GraphQL Field Duplication Denial of Service",
-      "date": "2026-12-11",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-xgcf-vwwf-555c",
-        "https://github.com/LaWebcapsule/d9/pull/528",
-        "https://github.com/LaWebcapsule/d9/commit/23aa12647137e25e52842eedf5ce2c503186bd49",
-        "https://github.com/advisories/GHSA-xgcf-vwwf-555c"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-3422-566c-6jgv",
-      "name": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query paramet",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-3422-566c-6jgv",
-      "description": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-      "date": "2026-12-11",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-3422-566c-6jgv",
-        "https://github.com/LaWebcapsule/d9/pull/527",
-        "https://github.com/LaWebcapsule/d9/commit/88a884a7cad780a01799ff8e3ee5382b26372145",
-        "https://github.com/advisories/GHSA-3422-566c-6jgv"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-vj8w-6ggc-jp53",
-      "name": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoint",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-vj8w-6ggc-jp53",
-      "description": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-      "date": "2026-12-11",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-vj8w-6ggc-jp53",
-        "https://github.com/LaWebcapsule/d9/pull/529",
-        "https://github.com/LaWebcapsule/d9/commit/009767d2fe77aafb8ae8c0b1136f20387ca291db",
-        "https://github.com/advisories/GHSA-vj8w-6ggc-jp53"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-x6rf-prwv-q8pp",
-      "name": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-x6rf-prwv-q8pp",
-      "description": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-      "date": "2026-12-11",
-      "affected": [
-        "@wbce-d9/directus9",
-        "@wbce-d9/api"
-      ],
-      "references": [
-        "https://github.com/LaWebcapsule/d9/security/advisories/GHSA-x6rf-prwv-q8pp",
-        "https://github.com/LaWebcapsule/d9/pull/530",
-        "https://github.com/LaWebcapsule/d9/commit/de68b0bd2e140ddd90725c9572172bbd3dc85aae",
-        "https://github.com/advisories/GHSA-x6rf-prwv-q8pp"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@wbce-d9/directus9",
-            "@wbce-d9/api"
-          ]
-        },
-        "compromised_actions": [
-          "@wbce-d9/directus9",
-          "@wbce-d9/api"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "github.com/docker/docker": "Docker Engine insecure-registry fallback via malicious DNS responses",
+    "github.com/moby/moby/v2": "Docker Engine insecure-registry fallback via malicious DNS responses",
+    "github.com/shellhub-io/shellhub": "ShellHub passes untrusted environment variables into SSH sessions",
+    "github.com/mindersec/minder": "Minder emails have HTML injection through organization names",
     "@vaadin/icon": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
     "@vaadin/component-base": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
     "@vaadin/charts": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
@@ -1513,9 +1511,7 @@
     "go.qbee.io/transport": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
     "@convex-dev/auth": "Convex Auth v1: Account takeover with phone sign-in",
     "github.com/sparkle-project/Sparkle": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-    "snipe/snipe-it": "Snipe-IT: FMCS tenant isolation bypass for company-less users \u2014 regression of GHSA-jqgw-vpjc-86fc vi",
-    "@wbce-d9/directus9": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r",
-    "@wbce-d9/api": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-r"
+    "snipe/snipe-it": "Snipe-IT: FMCS tenant isolation bypass for company-less users \u2014 regression of GHSA-jqgw-vpjc-86fc vi"
   },
   "malicious_packages": {
     "npm": {},
