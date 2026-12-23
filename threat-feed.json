@@ -1,8 +1,95 @@
 {
   "version": "2026.12.23",
-  "last_updated": "2026-12-23T13:07:30.777264+00:00",
+  "last_updated": "2026-12-23T22:34:58.277355+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-wm65-64rq-rh8r",
+      "name": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-wm65-64rq-rh8r",
+      "description": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "date": "2026-12-23",
+      "affected": [
+        "wsgidav"
+      ],
+      "references": [
+        "https://github.com/mar10/wsgidav/security/advisories/GHSA-wm65-64rq-rh8r",
+        "https://github.com/mar10/wsgidav/commit/12380f3134491707ffa3431cfe45105c7c89998b",
+        "https://github.com/mar10/wsgidav/releases/tag/v4.3.5",
+        "https://github.com/advisories/GHSA-wm65-64rq-rh8r"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-f37j-mqhm-fvh9",
+      "name": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-f37j-mqhm-fvh9",
+      "description": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "date": "2026-12-23",
+      "affected": [
+        "@novu/application-generic"
+      ],
+      "references": [
+        "https://github.com/novuhq/novu/security/advisories/GHSA-f37j-mqhm-fvh9",
+        "https://github.com/novuhq/novu/blob/v3.17.0/apps/api/src/app/environments-v2/services/environment-validation.service.ts",
+        "https://github.com/novuhq/novu/blob/v3.17.0/apps/api/src/app/integrations/integrations.controller.ts",
+        "https://github.com/novuhq/novu/blob/v3.17.0/apps/api/src/app/workflows-v2/workflow.controller.ts",
+        "https://github.com/novuhq/novu/blob/v3.17.0/libs/application-generic/src/usecases/get-workflow/get-workflow.usecase.ts",
+        "https://github.com/novuhq/novu/blob/v3.18.0/libs/application-generic/src/usecases/get-workflow/get-workflow.usecase.ts",
+        "https://github.com/novuhq/novu/releases/tag/v3.18.0",
+        "https://github.com/advisories/GHSA-f37j-mqhm-fvh9"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@novu/application-generic"
+          ]
+        },
+        "compromised_actions": [
+          "@novu/application-generic"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-wppr-qmp4-w627",
+      "name": "line/liff: DOM-based cross-site scripting",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-wppr-qmp4-w627",
+      "description": "line/liff: DOM-based cross-site scripting",
+      "date": "2026-12-23",
+      "affected": [
+        "@line/liff"
+      ],
+      "references": [
+        "https://github.com/line/liff/security/advisories/GHSA-wppr-qmp4-w627",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-112148",
+        "https://developers.line.biz/en/docs/liff/release-notes/#liff-v2-31-1",
+        "https://developers.line.biz/en/news/2026/09/30/release-liff-2-31-1",
+        "https://line.github.io/security-advisory-blog/CVE-2026-112148",
+        "https://www.npmjs.com/package/@line/liff/v/2.20.0",
+        "https://www.npmjs.com/package/@line/liff/v/2.31.0",
+        "https://www.npmjs.com/package/@line/liff/v/2.31.1",
+        "https://github.com/advisories/GHSA-wppr-qmp4-w627"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@line/liff"
+          ]
+        },
+        "compromised_actions": [
+          "@line/liff"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-4pqj-3c56-5fqq",
       "name": "OpenClaw : Workspace dotenv files could override provider credentials",
@@ -1242,97 +1329,12 @@
         }
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-mc5p-3gj7-h877",
-      "name": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three in",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-mc5p-3gj7-h877",
-      "description": "es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
-      "date": "2026-12-22",
-      "affected": [
-        "es-toolkit"
-      ],
-      "references": [
-        "https://github.com/toss/es-toolkit/security/advisories/GHSA-mc5p-3gj7-h877",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144776",
-        "https://github.com/toss/es-toolkit/commit/7204b9b47cfb07e1ada0b0aa6d089660d1b51693",
-        "https://github.com/toss/es-toolkit/releases/tag/v1.53.1",
-        "https://vuldb.com/cve/CVE-2026-144776",
-        "https://vuldb.com/submit/1083877",
-        "https://vuldb.com/vuln/449626",
-        "https://github.com/advisories/GHSA-mc5p-3gj7-h877"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "es-toolkit"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-67xj-gfww-g738",
-      "name": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-67xj-gfww-g738",
-      "description": "postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
-      "date": "2026-12-22",
-      "affected": [
-        "postcss-selector-parser",
-        "postcss-selector-parser"
-      ],
-      "references": [
-        "https://github.com/postcss/postcss-selector-parser/security/advisories/GHSA-67xj-gfww-g738",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-144684",
-        "https://github.com/postcss/postcss-selector-parser/commit/6e311aa71c1eff5423b79ad662b376755cfa4e65",
-        "https://github.com/postcss/postcss-selector-parser/commit/71504d19170efeb57f3693c8dbdb86d8584d6278",
-        "https://github.com/postcss/postcss-selector-parser/blob/7.1.7/src/parser.js#L1005",
-        "https://github.com/postcss/postcss-selector-parser/blob/7.1.7/src/parser.js#L936",
-        "https://github.com/postcss/postcss-selector-parser/releases/tag/6.1.6",
-        "https://github.com/postcss/postcss-selector-parser/releases/tag/7.1.8",
-        "https://www.vulncheck.com/advisories/postcss-selector-parser-before-6.1.6-and-7.1.8-quadratic-time-parsing-denial-of-service",
-        "https://github.com/advisories/GHSA-67xj-gfww-g738"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "postcss-selector-parser",
-            "postcss-selector-parser"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5fhc-4v76-7q52",
-      "name": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `*",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-5fhc-4v76-7q52",
-      "description": "Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
-      "date": "2026-12-22",
-      "affected": [
-        "wcmatch"
-      ],
-      "references": [
-        "https://github.com/facelessuser/wcmatch/security/advisories/GHSA-5fhc-4v76-7q52",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141598",
-        "https://github.com/facelessuser/wcmatch/commit/fffd25336b52b19fa75dcea21f4b8c179c735e0e",
-        "https://github.com/facelessuser/wcmatch/blob/12.0.4/wcmatch/_wcparse.py#L245-L247",
-        "https://github.com/facelessuser/wcmatch/releases/tag/13.0",
-        "https://www.vulncheck.com/advisories/wcmatch-before-13.0-redos-via-multiple-globstar-segments-in-handle-star",
-        "https://github.com/advisories/GHSA-5fhc-4v76-7q52"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "@novu/application-generic": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+    "@line/liff": "line/liff: DOM-based cross-site scripting",
     "@enclave-vm/core": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
     "github.com/snowflakedb/gosnowflake/v2": "Snowflake drivers: Workload identity attestation generated before login host validation",
     "github.com/snowflakedb/gosnowflake": "Snowflake drivers: Workload identity attestation generated before login host validation",
