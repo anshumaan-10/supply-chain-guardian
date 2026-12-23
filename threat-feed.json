@@ -1,8 +1,152 @@
 {
-  "version": "2026.12.22",
-  "last_updated": "2026-12-22T22:44:42.570253+00:00",
+  "version": "2026.12.23",
+  "last_updated": "2026-12-23T04:51:22.857621+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-4pqj-3c56-5fqq",
+      "name": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-4pqj-3c56-5fqq",
+      "description": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "date": "2026-12-22",
+      "affected": [
+        "openclaw"
+      ],
+      "references": [
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-4pqj-3c56-5fqq",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-59261",
+        "https://github.com/openclaw/openclaw/pull/83655",
+        "https://github.com/openclaw/openclaw/commit/85277c2db1fa98af84b234df91bbab1f87a37d96",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.5.28",
+        "https://www.vulncheck.com/advisories/openclaw-credential-override-via-workspace-dotenv-files",
+        "https://github.com/advisories/GHSA-4pqj-3c56-5fqq"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "openclaw"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-crg9-c62w-j2p5",
+      "name": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-crg9-c62w-j2p5",
+      "description": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "date": "2026-12-22",
+      "affected": [
+        "openclaw"
+      ],
+      "references": [
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-crg9-c62w-j2p5",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-100597",
+        "https://github.com/openclaw/openclaw/commit/c6f5725906dcaaaeeb0b5942addc844ffc579caf",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+        "https://www.vulncheck.com/advisories/openclaw-before-2026.7.1-path-traversal-via-filesystem-race",
+        "https://github.com/advisories/GHSA-crg9-c62w-j2p5"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "openclaw"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-q9j5-4xr6-xqqw",
+      "name": "OpenClaw: Group activation changes could omit owner authorization",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-q9j5-4xr6-xqqw",
+      "description": "OpenClaw: Group activation changes could omit owner authorization",
+      "date": "2026-12-22",
+      "affected": [
+        "openclaw"
+      ],
+      "references": [
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-q9j5-4xr6-xqqw",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-100593",
+        "https://github.com/openclaw/openclaw/pull/97838",
+        "https://github.com/openclaw/openclaw/commit/3d4b7cade9cda614a29b920d6953ecd96219c476",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+        "https://www.vulncheck.com/advisories/openclaw-before-2026.7.1-authentication-bypass-via-activation",
+        "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "openclaw"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-8xxh-v4vc-qvm4",
+      "name": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-8xxh-v4vc-qvm4",
+      "description": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "date": "2026-12-22",
+      "affected": [
+        "openclaw"
+      ],
+      "references": [
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-8xxh-v4vc-qvm4",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-100580",
+        "https://github.com/openclaw/openclaw/pull/101350",
+        "https://github.com/openclaw/openclaw/commit/9133d552ac19ebea40403f58a04415ea75053c25",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+        "https://www.vulncheck.com/advisories/openclaw-before-2026.7.1-remote-code-execution-via-cron-tool",
+        "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "openclaw"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-4wvr-f35r-f8w4",
+      "name": "OpenClaw : message.action could trust spoofed requester provenance",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-4wvr-f35r-f8w4",
+      "description": "OpenClaw : message.action could trust spoofed requester provenance",
+      "date": "2026-12-22",
+      "affected": [
+        "openclaw"
+      ],
+      "references": [
+        "https://github.com/openclaw/openclaw/security/advisories/GHSA-4wvr-f35r-f8w4",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-100579",
+        "https://github.com/openclaw/openclaw/pull/102031",
+        "https://github.com/openclaw/openclaw/commit/e25fa79c5d1975dacb261ae7819e416702fea446",
+        "https://github.com/openclaw/openclaw/releases/tag/v2026.7.1",
+        "https://www.vulncheck.com/advisories/openclaw-before-2026.7.1-authentication-bypass-via-spoofed-requester",
+        "https://github.com/advisories/GHSA-4wvr-f35r-f8w4"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "openclaw"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-72p2-79fg-pvph",
       "name": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
@@ -1184,145 +1328,6 @@
         "https://github.com/advisories/GHSA-5fhc-4v76-7q52"
       ],
       "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q747-mqgr-4gh7",
-      "name": "better-auth: Phone numbers can be claimed before they are verified",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-q747-mqgr-4gh7",
-      "description": "better-auth: Phone numbers can be claimed before they are verified",
-      "date": "2026-12-22",
-      "affected": [
-        "better-auth",
-        "better-auth"
-      ],
-      "references": [
-        "https://github.com/better-auth/better-auth/security/advisories/GHSA-q747-mqgr-4gh7",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-141323",
-        "https://github.com/better-auth/better-auth/pull/12198",
-        "https://github.com/better-auth/better-auth/commit/f25081ac0476a9a4295f7a9736ae7239974c7b1e",
-        "https://github.com/better-auth/better-auth/blob/v1.7.15/packages/better-auth/src/plugins/phone-number/routes.ts#L289-L292",
-        "https://github.com/better-auth/better-auth/releases/tag/v1.7.16",
-        "https://github.com/better-auth/better-auth/releases/tag/v1.8.0-beta.5",
-        "https://www.vulncheck.com/advisories/better-auth-1.2.6-beta.8-before-1.7.16-authentication-bypass-via-phone-number-plugin-verification",
-        "https://github.com/advisories/GHSA-q747-mqgr-4gh7"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "better-auth",
-            "better-auth"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6746-99mh-37fc",
-      "name": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-6746-99mh-37fc",
-      "description": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
-      "date": "2026-12-22",
-      "affected": [
-        "axios"
-      ],
-      "references": [
-        "https://github.com/axios/axios/security/advisories/GHSA-6746-99mh-37fc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-139876",
-        "https://github.com/axios/axios/pull/11242",
-        "https://github.com/axios/axios/commit/2498c233438eb72c9a9ee8540ded19c6ef4224fa",
-        "https://github.com/axios/axios/blob/v1.20.0/lib/helpers/composeSignals.js#L36-L46",
-        "https://github.com/axios/axios/releases/tag/v1.21.0",
-        "https://www.vulncheck.com/advisories/axios-1.7.6-before-1.21.0-denial-of-service-via-prototype-polluted-unsubscribe",
-        "https://github.com/advisories/GHSA-6746-99mh-37fc"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "axios"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cmj4-5g24-pp37",
-      "name": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> ",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-cmj4-5g24-pp37",
-      "description": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
-      "date": "2026-12-22",
-      "affected": [
-        "svglib"
-      ],
-      "references": [
-        "https://github.com/deeplook/svglib/security/advisories/GHSA-cmj4-5g24-pp37",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-137952",
-        "https://github.com/deeplook/svglib/commit/be3c218c35845acb5ad88cca6352a85b0eaad00e",
-        "https://github.com/deeplook/svglib/blob/f99f799e6ed5841e3a405d0536a0a79ed991331c/src/svglib/svglib.py#L1427-L1440",
-        "https://github.com/deeplook/svglib/releases/tag/v2.5.0",
-        "https://www.vulncheck.com/advisories/svglib-before-2.5.0-denial-of-service-via-recursive-image-fragment-references",
-        "https://github.com/advisories/GHSA-cmj4-5g24-pp37"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xmww-55xg-h3vc",
-      "name": "sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-xmww-55xg-h3vc",
-      "description": "sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
-      "date": "2026-12-22",
-      "affected": [
-        "sqlparse"
-      ],
-      "references": [
-        "https://github.com/andialbrecht/sqlparse/security/advisories/GHSA-xmww-55xg-h3vc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-112307",
-        "https://github.com/andialbrecht/sqlparse/pull/930",
-        "https://github.com/andialbrecht/sqlparse/commit/bb3c50a52dc2f267c786f0d99c27b25519f9331f",
-        "https://github.com/andialbrecht/sqlparse/releases/tag/0.6.1",
-        "https://www.vulncheck.com/advisories/sqlparse-through-0.6.0-php-code-injection-via-output-format-php",
-        "http://www.openwall.com/lists/oss-security/2026/11/10/20",
-        "https://github.com/advisories/GHSA-xmww-55xg-h3vc"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6454-5x88-m6jw",
-      "name": "vm2 host Promise species handling allows sandbox escape",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-6454-5x88-m6jw",
-      "description": "vm2 host Promise species handling allows sandbox escape",
-      "date": "2026-12-22",
-      "affected": [
-        "vm2"
-      ],
-      "references": [
-        "https://github.com/patriksimek/vm2/security/advisories/GHSA-6454-5x88-m6jw",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-93606",
-        "https://github.com/patriksimek/vm2/commit/1cbbf3d2d17f3336cc0480b9157fe92b2b1d2f16",
-        "https://github.com/patriksimek/vm2/blob/v3.12.0/lib/bridge.js#L1410-L1497",
-        "https://github.com/patriksimek/vm2/releases/tag/v3.12.1",
-        "https://www.vulncheck.com/advisories/vm2-before-3.12.1-sandbox-escape-via-promise-symbol-species",
-        "https://github.com/advisories/GHSA-6454-5x88-m6jw"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "vm2"
-          ]
-        }
-      },
       "remediation": "Update affected packages per advisory guidance."
     }
   ],
