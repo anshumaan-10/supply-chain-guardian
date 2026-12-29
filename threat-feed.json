@@ -1,8 +1,745 @@
 {
   "version": "2026.12.29",
-  "last_updated": "2026-12-29T14:34:17.008513+00:00",
+  "last_updated": "2026-12-29T23:05:42.565582+00:00",
   "generator": "supply-chain-guardian/update_threat_db.py",
   "patterns": [
+    {
+      "id": "FEED-GHSA-p4w4-63wp-74wq",
+      "name": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling bo",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-p4w4-63wp-74wq",
+      "description": "node-tar: Trailing-slash regular-file header coerced to Directory discards native size, smuggling body bytes as extra entries past GNU tar",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-p4w4-63wp-74wq",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162100",
+        "https://github.com/isaacs/node-tar/commit/55ad345be42e4db2c164a2b9beab3b0332132710",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.5",
+        "https://github.com/advisories/GHSA-p4w4-63wp-74wq"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-5mp5-f8vr-fwgg",
+      "name": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-5mp5-f8vr-fwgg",
+      "description": "node-tar: Oversized PAX header is silently ignored, causing a parser differential that hides archive entries from other tar implementations",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-5mp5-f8vr-fwgg",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162101",
+        "https://github.com/isaacs/node-tar/commit/116372cfb226216bb90f9f45295910a0774f4633",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.4",
+        "https://github.com/advisories/GHSA-5mp5-f8vr-fwgg"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qm2x-gh7j-rqqf",
+      "name": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to th",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-qm2x-gh7j-rqqf",
+      "description": "node-tar: After a header the parser refuses, its body is read as headers and its PAX fields go to the next entry",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-qm2x-gh7j-rqqf",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162102",
+        "https://github.com/isaacs/node-tar/commit/816f9468c7e38f81a9d3a6542c751366f236bd3a",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.0.3",
+        "https://github.com/advisories/GHSA-qm2x-gh7j-rqqf"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7vx5-x39w-q24g",
+      "name": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-7vx5-x39w-q24g",
+      "description": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+      "date": "2026-12-29",
+      "affected": [
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce",
+        "woocommerce/woocommerce"
+      ],
+      "references": [
+        "https://github.com/woocommerce/woocommerce/security/advisories/GHSA-7vx5-x39w-q24g",
+        "https://nvd.nist.gov/vuln/detail/CVE-2021-32790",
+        "https://github.com/woocommerce/woocommerce/commit/ead0e524eec4ff54c14b20810d497fd8cc1cd3e4",
+        "https://github.com/woocommerce/woocommerce/commit/d5bafc3fd75c40600b7f4f9bdfc4e99ae33d1981",
+        "https://github.com/woocommerce/woocommerce/commit/c8ed6e03848995c348a3d6a8f27c136cc011bb21",
+        "https://github.com/woocommerce/woocommerce/commit/c38e869e7d64e7e85031ba2a26bdb1ceadde6ed6",
+        "https://github.com/woocommerce/woocommerce/commit/ae7f2a691720cf78744dacde9d12b586ae5f01b1",
+        "https://github.com/woocommerce/woocommerce/commit/9af8cb15be530f0d195cd671ae07e549150e87bc",
+        "https://github.com/woocommerce/woocommerce/commit/901dbd2d29ca87aaeaebaa486981f65da1c1a52c",
+        "https://github.com/woocommerce/woocommerce/commit/7f2346ebabc55383fcac703841acc3e1bb47a885",
+        "https://github.com/woocommerce/woocommerce/commit/7b4211276162f7e44868847b72eba655d7b93f52",
+        "https://github.com/woocommerce/woocommerce/commit/74d5679ff631ba7ac957ed4cee411147de47ff57",
+        "https://github.com/woocommerce/woocommerce/commit/67a8bdbc73cd880226172cee358523cff8fb5080",
+        "https://github.com/woocommerce/woocommerce/commit/62fac9f0614397d58451e94da961de4d306e8353",
+        "https://github.com/woocommerce/woocommerce/commit/5d642df1e145e5f33cbda31e6d97c969df120e42",
+        "https://github.com/woocommerce/woocommerce/commit/4fec0b34927089c6a84b46aed363d054a0fe7730",
+        "https://github.com/woocommerce/woocommerce/commit/4cbb4a882c60b44ccb0b156aaae6d94167e42301",
+        "https://github.com/woocommerce/woocommerce/commit/3f869efe06b32462cea259b836f48933de3d76df",
+        "https://github.com/woocommerce/woocommerce/commit/3eeb0f220dfe1088e7014f05d6ca272f3656b265",
+        "https://github.com/woocommerce/woocommerce/commit/1fa9d156cd63afb44501675c3e4ce2f4768d44af",
+        "https://github.com/woocommerce/woocommerce/commit/1b144ae839f0d86a81d2b2f99ccd84de858b50d3",
+        "https://github.com/woocommerce/woocommerce/commit/139515fe64e7920d71946fad426d70c9c262e413",
+        "https://github.com/woocommerce/woocommerce/commit/1244530ee57d348cf8b558fe2c312ab0989c70e3",
+        "https://github.com/woocommerce/woocommerce/commit/10aedc7c9be0aa7504ff3ef9401eac7eb51e6e95",
+        "https://github.com/woocommerce/woocommerce/commit/0c8e3dd875c2796a3fec176a4c71c04f6770c016",
+        "https://woocommerce.com/posts/critical-vulnerability-detected-july-2021",
+        "https://github.com/advisories/GHSA-7vx5-x39w-q24g"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce",
+          "woocommerce/woocommerce"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-6946-mq52-g438",
+      "name": "Uproot: Code Injection via TStreamerInfo Metadata",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-6946-mq52-g438",
+      "description": "Uproot: Code Injection via TStreamerInfo Metadata",
+      "date": "2026-12-29",
+      "affected": [
+        "uproot"
+      ],
+      "references": [
+        "https://github.com/scikit-hep/uproot5/security/advisories/GHSA-6946-mq52-g438",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-9147",
+        "https://github.com/scikit-hep/uproot5/commit/c045c2824295d907d2e705f31110c742928e50e7",
+        "https://github.com/SaiTeja-Erukude/CVE-2026-9147-uproot-rce",
+        "https://www.vulncheck.com/advisories/uproot-and-before-code-injection-via-tstreamerinfo-metadata",
+        "https://github.com/advisories/GHSA-6946-mq52-g438"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c6fm-453r-fqww",
+      "name": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-c6fm-453r-fqww",
+      "description": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+      "date": "2026-12-29",
+      "affected": [
+        "librenms/librenms"
+      ],
+      "references": [
+        "https://github.com/librenms/librenms/security/advisories/GHSA-c6fm-453r-fqww",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161964",
+        "https://github.com/librenms/librenms/pull/21284",
+        "https://github.com/librenms/librenms/commit/a9727a0c389bc25d98c31d6ac6924774dc393066",
+        "https://github.com/librenms/librenms/releases/tag/26.11.0",
+        "https://github.com/advisories/GHSA-c6fm-453r-fqww"
+      ],
+      "detection_signatures": {
+        "compromised_actions": [
+          "librenms/librenms"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-qxp6-2fh7-hvwj",
+      "name": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler a",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-qxp6-2fh7-hvwj",
+      "description": "node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-qxp6-2fh7-hvwj",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162048",
+        "https://github.com/isaacs/node-tar/commit/96a6d96fea97e3f0d8f69b66a1f7d87834ab1f25",
+        "https://gist.github.com/DicksonWu654/0ce689a576ba25579cbbe8b24264d9e5",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.1.5",
+        "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-2h56-6pjq-xv8m",
+      "name": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as h",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-2h56-6pjq-xv8m",
+      "description": "node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-2h56-6pjq-xv8m",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162021",
+        "https://github.com/isaacs/node-tar/commit/90043850f2c033da6c7b6e7b621ebdb2415d6283",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.1.6",
+        "https://github.com/advisories/GHSA-2h56-6pjq-xv8m"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-5vw7-xqq4-x9hg",
+      "name": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-5vw7-xqq4-x9hg",
+      "description": "node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-5vw7-xqq4-x9hg",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162093",
+        "https://github.com/isaacs/node-tar/commit/ca6aded152eedd3958e1055ef8cfc34a6f29d6a7",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.1.4",
+        "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-q6pp-gp3x-fc7h",
+      "name": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind ",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-q6pp-gp3x-fc7h",
+      "description": "node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-q6pp-gp3x-fc7h",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162092",
+        "https://github.com/isaacs/node-tar/commit/31e0dddd470f3fff7a91cfd8194ee3fe740c3856",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.1.4",
+        "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-hjrx-998g-jwmr",
+      "name": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-fra",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-hjrx-998g-jwmr",
+      "description": "node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-hjrx-998g-jwmr",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162095",
+        "https://github.com/isaacs/node-tar/commit/daae9495dbd45adde342f7a5910e966a1ab6b9b7",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.1.1",
+        "https://github.com/advisories/GHSA-hjrx-998g-jwmr"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-9pfw-68pj-348w",
+      "name": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, caus",
+      "category": "ghsa_advisory",
+      "severity": "low",
+      "cve": "GHSA-9pfw-68pj-348w",
+      "description": "node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+      "date": "2026-12-29",
+      "affected": [
+        "tar"
+      ],
+      "references": [
+        "https://github.com/isaacs/node-tar/security/advisories/GHSA-9pfw-68pj-348w",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-162094",
+        "https://github.com/isaacs/node-tar/commit/cbc130e40e2774c1ee66feb6eea27e2fb784f52a",
+        "https://github.com/isaacs/node-tar/releases/tag/v8.1.3",
+        "https://github.com/advisories/GHSA-9pfw-68pj-348w"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "tar"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-c2f4-jhh5-6jxf",
+      "name": "Forge: Prototype pollution in forge.form.serialize() via form field names",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-c2f4-jhh5-6jxf",
+      "description": "Forge: Prototype pollution in forge.form.serialize() via form field names",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-c2f4-jhh5-6jxf",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161312",
+        "https://github.com/digitalbazaar/forge/commit/f09d93d12d43709382d452dca5be7300fc2400ad",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-7748-3pxh-4r6r",
+      "name": "Forge: TLS crash on resuming a session whose handshake did not complete",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-7748-3pxh-4r6r",
+      "description": "Forge: TLS crash on resuming a session whose handshake did not complete",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-7748-3pxh-4r6r",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161314",
+        "https://github.com/digitalbazaar/forge/commit/0a3132277b7acda9adf87b992eb585af35d172e5",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-7748-3pxh-4r6r"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-mvv2-m5qf-cfcc",
+      "name": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-mvv2-m5qf-cfcc",
+      "description": "Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-mvv2-m5qf-cfcc",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161315",
+        "https://github.com/digitalbazaar/forge/commit/1ae944440ba1e58814078fea270915971cf94f84",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-x728-49rf-gm68",
+      "name": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-x728-49rf-gm68",
+      "description": "Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-x728-49rf-gm68",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161316",
+        "https://github.com/digitalbazaar/forge/commit/528fd927381ac3749f41f2c6ad0e453a96da707a",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-x728-49rf-gm68"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-fx9c-v7fv-x2gr",
+      "name": "Forge: X.509 name constraints bypass via directoryName string types",
+      "category": "ghsa_advisory",
+      "severity": "medium",
+      "cve": "GHSA-fx9c-v7fv-x2gr",
+      "description": "Forge: X.509 name constraints bypass via directoryName string types",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-fx9c-v7fv-x2gr",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161317",
+        "https://github.com/digitalbazaar/forge/commit/f83026aa68130c22a1e43eff5c7dedd3d8480229",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-3749-gxg9-4qm7",
+      "name": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-3749-gxg9-4qm7",
+      "description": "Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-3749-gxg9-4qm7",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161318",
+        "https://github.com/digitalbazaar/forge/commit/ad1e0a403df78e08f8fa63bc6f52bc6627bf70e6",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-3749-gxg9-4qm7"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-m29p-c7xq-xwj3",
+      "name": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued cer",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-m29p-c7xq-xwj3",
+      "description": "Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-m29p-c7xq-xwj3",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161319",
+        "https://github.com/digitalbazaar/forge/commit/3150ff55e7ec58784b4202629b416462c3a97317",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-m29p-c7xq-xwj3"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-4f2g-8g52-xpr2",
+      "name": "Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-4f2g-8g52-xpr2",
+      "description": "Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+      "date": "2026-12-29",
+      "affected": [
+        "node-forge"
+      ],
+      "references": [
+        "https://github.com/digitalbazaar/forge/security/advisories/GHSA-4f2g-8g52-xpr2",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161320",
+        "https://github.com/digitalbazaar/forge/commit/3a05ecdd25e4eb4e5d561838d8861b31f7038a2c",
+        "https://github.com/digitalbazaar/forge/releases/tag/v1.4.5",
+        "https://github.com/advisories/GHSA-4f2g-8g52-xpr2"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "node-forge"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-r7jh-phfh-fm3q",
+      "name": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal ",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-r7jh-phfh-fm3q",
+      "description": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
+      "date": "2026-12-29",
+      "affected": [
+        "github.com/0xJacky/Nginx-UI"
+      ],
+      "references": [
+        "https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-r7jh-phfh-fm3q",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161188",
+        "https://github.com/0xJacky/nginx-ui/commit/d29d549d043e00ea911a70dfc2181e75985fcdd1",
+        "https://github.com/0xJacky/nginx-ui/commit/e9c97f2e470c5a824ddbb74a6699672810971875",
+        "https://github.com/0xJacky/nginx-ui/releases/tag/v3.0.0",
+        "https://github.com/advisories/GHSA-r7jh-phfh-fm3q"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "go": [
+            "github.com/0xJacky/Nginx-UI"
+          ]
+        },
+        "compromised_actions": [
+          "github.com/0xJacky/Nginx-UI"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-q7pr-3hx6-cgc4",
+      "name": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-q7pr-3hx6-cgc4",
+      "description": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+      "date": "2026-12-29",
+      "affected": [
+        "smallvec"
+      ],
+      "references": [
+        "https://github.com/smallvec/smallvec/security/advisories/GHSA-q7pr-3hx6-cgc4",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161201",
+        "https://github.com/smallvec/smallvec/pull/918",
+        "https://github.com/smallvec/smallvec/commit/efce337f20845ccd3ef0932e9e1e5651b81c810b",
+        "https://github.com/smallvec/smallvec/blob/v2.0.0-beta.5/src/conversions.rs#L333-L351",
+        "https://github.com/smallvec/smallvec/releases/tag/v2.0.0-rc.1",
+        "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-g8j9-wcpg-fwqf",
+      "name": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all inter",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-g8j9-wcpg-fwqf",
+      "description": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+      "date": "2026-12-29",
+      "affected": [
+        "rnrun"
+      ],
+      "references": [
+        "https://github.com/RapidNative/reactnative-run/security/advisories/GHSA-g8j9-wcpg-fwqf",
+        "https://github.com/RapidNative/reactnative-run/pull/75",
+        "https://github.com/RapidNative/reactnative-run/commit/f9b8a5b5ba6290720ccbf50a86b9c89fa98e746e",
+        "https://github.com/RapidNative/reactnative-run/releases/tag/rnrun-v0.4.0",
+        "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "rnrun"
+          ]
+        }
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-hfjj-rfm5-6x53",
+      "name": "Cube: SQL Injection in database drivers via a specially crafted request",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-hfjj-rfm5-6x53",
+      "description": "Cube: SQL Injection in database drivers via a specially crafted request",
+      "date": "2026-12-29",
+      "affected": [
+        "@cubejs-backend/shared",
+        "@cubejs-backend/shared",
+        "@cubejs-backend/shared",
+        "@cubejs-backend/jdbc-driver",
+        "@cubejs-backend/jdbc-driver",
+        "@cubejs-backend/jdbc-driver",
+        "@cubejs-backend/dremio-driver",
+        "@cubejs-backend/dremio-driver",
+        "@cubejs-backend/dremio-driver",
+        "@cubejs-backend/pinot-driver"
+      ],
+      "references": [
+        "https://github.com/cube-js/cube/security/advisories/GHSA-hfjj-rfm5-6x53",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-161194",
+        "https://github.com/cube-js/cube/pull/11345",
+        "https://github.com/cube-js/cube/commit/20931cafbb115bd37dc90b94dbd171f4d15ba7ab",
+        "https://github.com/cube-js/cube/commit/2d9fc6ddbfc381ca8dfe6199e4595fa1b5208280",
+        "https://github.com/cube-js/cube/commit/463e60284a5a4073eb7b7d2f11c4b315deaa2d94",
+        "https://github.com/cube-js/cube/releases/tag/v1.4.4",
+        "https://github.com/cube-js/cube/releases/tag/v1.6.70",
+        "https://github.com/cube-js/cube/releases/tag/v1.7.12",
+        "https://github.com/advisories/GHSA-hfjj-rfm5-6x53"
+      ],
+      "detection_signatures": {
+        "malicious_packages": {
+          "npm": [
+            "@cubejs-backend/shared",
+            "@cubejs-backend/shared",
+            "@cubejs-backend/shared",
+            "@cubejs-backend/jdbc-driver",
+            "@cubejs-backend/jdbc-driver",
+            "@cubejs-backend/jdbc-driver",
+            "@cubejs-backend/dremio-driver",
+            "@cubejs-backend/dremio-driver",
+            "@cubejs-backend/dremio-driver",
+            "@cubejs-backend/pinot-driver"
+          ]
+        },
+        "compromised_actions": [
+          "@cubejs-backend/shared",
+          "@cubejs-backend/shared",
+          "@cubejs-backend/shared",
+          "@cubejs-backend/jdbc-driver",
+          "@cubejs-backend/jdbc-driver",
+          "@cubejs-backend/jdbc-driver",
+          "@cubejs-backend/dremio-driver",
+          "@cubejs-backend/dremio-driver",
+          "@cubejs-backend/dremio-driver",
+          "@cubejs-backend/pinot-driver"
+        ]
+      },
+      "remediation": "Update affected packages per advisory guidance."
+    },
+    {
+      "id": "FEED-GHSA-m65f-q5gj-hg46",
+      "name": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext ",
+      "category": "ghsa_advisory",
+      "severity": "high",
+      "cve": "GHSA-m65f-q5gj-hg46",
+      "description": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+      "date": "2026-12-29",
+      "affected": [
+        "io.kestra:kestra",
+        "io.kestra:kestra",
+        "io.kestra:kestra"
+      ],
+      "references": [
+        "https://github.com/kestra-io/kestra/security/advisories/GHSA-m65f-q5gj-hg46",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-73246",
+        "https://github.com/advisories/GHSA-m65f-q5gj-hg46"
+      ],
+      "detection_signatures": {},
+      "remediation": "Update affected packages per advisory guidance."
+    },
     {
       "id": "FEED-GHSA-j9p8-jr9h-jf4f",
       "name": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
@@ -713,648 +1450,22 @@
         }
       },
       "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-72p2-79fg-pvph",
-      "name": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-72p2-79fg-pvph",
-      "description": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-      "date": "2026-12-22",
-      "affected": [
-        "openclaw"
-      ],
-      "references": [
-        "https://github.com/openclaw/openclaw/security/advisories/GHSA-72p2-79fg-pvph",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-100574",
-        "https://github.com/openclaw/openclaw/pull/103075",
-        "https://github.com/openclaw/openclaw/commit/c70f3d0dae52545e056eaa198bd4675b45f7f772",
-        "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
-        "https://www.vulncheck.com/advisories/openclaw-before-2026.8.1-ssrf-via-trusted-host-dns",
-        "https://github.com/advisories/GHSA-72p2-79fg-pvph"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "openclaw"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5mrc-77hj-xjxv",
-      "name": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-5mrc-77hj-xjxv",
-      "description": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-      "date": "2026-12-22",
-      "affected": [
-        "openclaw"
-      ],
-      "references": [
-        "https://github.com/openclaw/openclaw/security/advisories/GHSA-5mrc-77hj-xjxv",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-100570",
-        "https://github.com/openclaw/openclaw/pull/103918",
-        "https://github.com/openclaw/openclaw/commit/99ca3599d61d403bda604d6bd4b40b4777fda33c",
-        "https://github.com/openclaw/openclaw/releases/tag/v2026.8.1",
-        "https://www.vulncheck.com/advisories/openclaw-before-2026.8.1-remote-code-execution-via-cloudsdk-python-args",
-        "https://github.com/advisories/GHSA-5mrc-77hj-xjxv"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "openclaw"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-26xg-pprf-xrpv",
-      "name": "zeep: XML Signature Wrapping in WS-Security signature verification",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-26xg-pprf-xrpv",
-      "description": "zeep: XML Signature Wrapping in WS-Security signature verification",
-      "date": "2026-12-22",
-      "affected": [
-        "zeep"
-      ],
-      "references": [
-        "https://github.com/mvantellingen/python-zeep/security/advisories/GHSA-26xg-pprf-xrpv",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-150361",
-        "https://github.com/mvantellingen/python-zeep/commit/c0b66a4aea65f1dfe6c6bb223bcbda21a8380994",
-        "https://github.com/mvantellingen/python-zeep/blob/4.3.3/src/zeep/wsse/signature.py#L305-L335",
-        "https://github.com/mvantellingen/python-zeep/releases/tag/5.0.0",
-        "https://www.vulncheck.com/advisories/zeep-from-0.26.0-before-5.0.0-xml-signature-wrapping-via-ws-security-verification",
-        "https://github.com/advisories/GHSA-26xg-pprf-xrpv"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-67qx-9g9r-35qr",
-      "name": "domutils: Nested feed items multiply media objects in getFeed()",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-67qx-9g9r-35qr",
-      "description": "domutils: Nested feed items multiply media objects in getFeed()",
-      "date": "2026-12-22",
-      "affected": [
-        "domutils"
-      ],
-      "references": [
-        "https://github.com/fb55/domutils/security/advisories/GHSA-67qx-9g9r-35qr",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145164",
-        "https://github.com/fb55/domutils/pull/2409",
-        "https://github.com/fb55/domutils/commit/d57784b5a89b71b56abd63e6d8e625b6f6df185b",
-        "https://github.com/fb55/domutils/releases/tag/v4.1.0",
-        "https://www.vulncheck.com/advisories/domutils-2.8.0-before-4.1.0-memory-exhaustion-via-getfeed-nested-feed-items",
-        "https://github.com/advisories/GHSA-67qx-9g9r-35qr"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "domutils"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-5hp9-7522-fv96",
-      "name": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-5hp9-7522-fv96",
-      "description": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-      "date": "2026-12-22",
-      "affected": [
-        "@enclave-vm/core"
-      ],
-      "references": [
-        "https://github.com/agentfront/enclave/security/advisories/GHSA-5hp9-7522-fv96",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-129313",
-        "https://github.com/agentfront/enclave/pull/110",
-        "https://github.com/agentfront/enclave/commit/59aa24c56815466584ea8f84a122332201fb3067",
-        "https://github.com/agentfront/enclave/releases/tag/v2.19.0",
-        "https://github.com/advisories/GHSA-5hp9-7522-fv96"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "@enclave-vm/core"
-          ]
-        },
-        "compromised_actions": [
-          "@enclave-vm/core"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-8g6g-w2rq-xcmc",
-      "name": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI in",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-8g6g-w2rq-xcmc",
-      "description": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
-      "date": "2026-12-22",
-      "affected": [
-        "sanitize-html"
-      ],
-      "references": [
-        "https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-8g6g-w2rq-xcmc",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-145156",
-        "https://github.com/apostrophecms/apostrophe/pull/5733",
-        "https://github.com/apostrophecms/apostrophe/commit/4585d192ffc428cb8a855d3da71cd8ae34f89e85",
-        "https://github.com/apostrophecms/apostrophe/commit/bd727d101de798d574196173f3cbc4f9aaedb3f7",
-        "https://github.com/apostrophecms/apostrophe/blob/sanitize-html@2.18.2/packages/sanitize-html/CHANGELOG.md",
-        "https://github.com/apostrophecms/apostrophe/releases/tag/sanitize-html@2.18.2",
-        "https://www.vulncheck.com/advisories/sanitize-html-2.17.7-before-2.18.2-xss-via-smil-attributename-extra-colon-bypass",
-        "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "sanitize-html"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-97x5-8pm7-xfp7",
-      "name": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-97x5-8pm7-xfp7",
-      "description": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.opendj:opendj-dsml-servlet"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-97x5-8pm7-xfp7",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-102648",
-        "https://github.com/OpenIdentityPlatform/OpenDJ/commit/32e4315c8374cbff234168bbd7d4510f6052bc19",
-        "https://github.com/OpenIdentityPlatform/OpenDJ/releases/tag/5.2.0",
-        "https://github.com/advisories/GHSA-97x5-8pm7-xfp7"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-xq25-2x9w-94w9",
-      "name": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-xq25-2x9w-94w9",
-      "description": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-oauth2",
-        "org.openidentityplatform.openam:openam-shared"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-xq25-2x9w-94w9",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-102689",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/6a146a648e2185f4e8a4b8775a0e20951ef54ae8",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.3",
-        "https://github.com/advisories/GHSA-xq25-2x9w-94w9"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qcqm-7432-wg7r",
-      "name": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-qcqm-7432-wg7r",
-      "description": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-federation-library"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-qcqm-7432-wg7r",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-104878",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/9ef4b0b59bac2e8488cb4dbf678ead2f04675b55",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.3",
-        "https://github.com/advisories/GHSA-qcqm-7432-wg7r"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-6jpj-522x-53vv",
-      "name": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-6jpj-522x-53vv",
-      "description": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-entitlements"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-6jpj-522x-53vv",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-104197",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/240f8a178225a99f0715385dee715ff6c5ae8851",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.3",
-        "https://github.com/advisories/GHSA-6jpj-522x-53vv"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q57w-g8rw-8595",
-      "name": "Snowflake drivers: Workload identity attestation generated before login host validation",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-q57w-g8rw-8595",
-      "description": "Snowflake drivers: Workload identity attestation generated before login host validation",
-      "date": "2026-12-22",
-      "affected": [
-        "github.com/snowflakedb/gosnowflake/v2",
-        "Snowflake.Data",
-        "github.com/snowflakedb/gosnowflake",
-        "net.snowflake:snowflake-jdbc-fips",
-        "net.snowflake:snowflake-jdbc-thin",
-        "net.snowflake:snowflake-jdbc",
-        "snowflake-connector-python",
-        "snowflake-sdk"
-      ],
-      "references": [
-        "https://github.com/snowflakedb/snowflake-connector-nodejs/security/advisories/GHSA-q57w-g8rw-8595",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-86600",
-        "https://github.com/snowflakedb/snowflake-connector-nodejs/pull/1472",
-        "https://github.com/snowflakedb/snowflake-connector-nodejs/commit/070d9fec38a4b08ece05a9b247e411a0c601d2a6",
-        "https://docs.snowflake.com/en/release-notes/clients-drivers/dotnet-2026#version-610-september-3-2026",
-        "https://docs.snowflake.com/en/release-notes/clients-drivers/golang-2026#version-220-sep-03-2026",
-        "https://docs.snowflake.com/en/release-notes/clients-drivers/jdbc-2026#version-434-sep-03-2026",
-        "https://docs.snowflake.com/en/release-notes/clients-drivers/nodejs-2026#version-330-september-3-2026",
-        "https://github.com/snowflakedb/gosnowflake/releases/tag/v2.2.0",
-        "https://github.com/snowflakedb/pdo_snowflake/releases/tag/v4.2.0",
-        "https://github.com/snowflakedb/snowflake-connector-nodejs/releases/tag/v3.3.0",
-        "https://github.com/snowflakedb/snowflake-connector-python/releases/tag/v4.7.3",
-        "https://github.com/advisories/GHSA-q57w-g8rw-8595"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/snowflakedb/gosnowflake/v2",
-            "github.com/snowflakedb/gosnowflake"
-          ],
-          "npm": [
-            "snowflake-sdk"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/snowflakedb/gosnowflake/v2",
-          "github.com/snowflakedb/gosnowflake"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-28q5-j9qm-gx35",
-      "name": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-28q5-j9qm-gx35",
-      "description": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-      "date": "2026-12-22",
-      "affected": [
-        "github.com/netbirdio/netbird"
-      ],
-      "references": [
-        "https://github.com/netbirdio/netbird/security/advisories/GHSA-28q5-j9qm-gx35",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-149154",
-        "https://github.com/netbirdio/netbird/pull/6975",
-        "https://github.com/netbirdio/netbird/commit/feecb993f42163475b2673e974bb90713c2af195",
-        "https://github.com/netbirdio/netbird/releases/tag/v0.76.1",
-        "https://github.com/advisories/GHSA-28q5-j9qm-gx35"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/netbirdio/netbird"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/netbirdio/netbird"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-m62h-gqp7-9jrw",
-      "name": "DevGuard may allow adding arbitrary users to an organization without their consent",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-m62h-gqp7-9jrw",
-      "description": "DevGuard may allow adding arbitrary users to an organization without their consent",
-      "date": "2026-12-22",
-      "affected": [
-        "github.com/l3montree-dev/devguard"
-      ],
-      "references": [
-        "https://github.com/l3montree-dev/devguard/security/advisories/GHSA-m62h-gqp7-9jrw",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-77565",
-        "https://github.com/l3montree-dev/devguard/commit/9e515a361a1f225e637df029019dd0a9e7a175c2",
-        "https://github.com/l3montree-dev/devguard/releases/tag/v1.9.1",
-        "https://github.com/advisories/GHSA-m62h-gqp7-9jrw"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "go": [
-            "github.com/l3montree-dev/devguard"
-          ]
-        },
-        "compromised_actions": [
-          "github.com/l3montree-dev/devguard"
-        ]
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-x439-jhfh-v9x2",
-      "name": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of t",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-x439-jhfh-v9x2",
-      "description": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
-      "date": "2026-12-22",
-      "affected": [
-        "chrome-devtools-axi"
-      ],
-      "references": [
-        "https://github.com/kunchenguid/chrome-devtools-axi/security/advisories/GHSA-x439-jhfh-v9x2",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-102343",
-        "https://github.com/kunchenguid/chrome-devtools-axi/pull/87",
-        "https://github.com/kunchenguid/chrome-devtools-axi/commit/4ee5a49bbdec0c7c0b43aa6d9d6775798fa97534",
-        "https://github.com/kunchenguid/chrome-devtools-axi/releases/tag/chrome-devtools-axi-v0.1.27",
-        "https://github.com/advisories/GHSA-x439-jhfh-v9x2"
-      ],
-      "detection_signatures": {
-        "malicious_packages": {
-          "npm": [
-            "chrome-devtools-axi"
-          ]
-        }
-      },
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qq8c-fch4-cxq7",
-      "name": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to pe",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-qq8c-fch4-cxq7",
-      "description": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
-      "date": "2026-12-22",
-      "affected": [
-        "crw-server"
-      ],
-      "references": [
-        "https://github.com/fastcrw/crw/security/advisories/GHSA-qq8c-fch4-cxq7",
-        "https://github.com/us/crw/security/advisories/GHSA-qq8c-fch4-cxq7",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-102288",
-        "https://github.com/fastcrw/crw/commit/1a662473da9a98173c4f7e6d42280049799d3895",
-        "https://github.com/fastcrw/crw/releases/tag/v0.26.1",
-        "https://github.com/advisories/GHSA-qq8c-fch4-cxq7"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-cj6c-8r52-wgg4",
-      "name": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-cj6c-8r52-wgg4",
-      "description": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-      "date": "2026-12-22",
-      "affected": [
-        "AbstractIntegratedModule"
-      ],
-      "references": [
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/security/advisories/GHSA-cj6c-8r52-wgg4",
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Specialized-Non-LLM-AI-Agent-Framework/security/advisories/GHSA-cj6c-8r52-wgg4",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-97386",
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/commit/21501da815a782d18383b2746fffc1115a367e50",
-        "https://github.com/Micro-Novelty/abstract-modules/releases/tag/v0.8.2",
-        "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-38q3-4r84-crr8",
-      "name": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P La",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-38q3-4r84-crr8",
-      "description": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
-      "date": "2026-12-22",
-      "affected": [
-        "AbstractIntegratedModule"
-      ],
-      "references": [
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/security/advisories/GHSA-38q3-4r84-crr8",
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Specialized-Non-LLM-AI-Agent-Framework/security/advisories/GHSA-38q3-4r84-crr8",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-97385",
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/commit/21501da815a782d18383b2746fffc1115a367e50",
-        "https://github.com/Micro-Novelty/abstract-modules/releases/tag/v0.8.2",
-        "https://github.com/advisories/GHSA-38q3-4r84-crr8"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-qmjv-pqjf-57mh",
-      "name": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
-      "category": "ghsa_advisory",
-      "severity": "low",
-      "cve": "GHSA-qmjv-pqjf-57mh",
-      "description": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
-      "date": "2026-12-22",
-      "affected": [
-        "AbstractIntegratedModule"
-      ],
-      "references": [
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/security/advisories/GHSA-qmjv-pqjf-57mh",
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Specialized-Non-LLM-AI-Agent-Framework/security/advisories/GHSA-qmjv-pqjf-57mh",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-97384",
-        "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/commit/21501da815a782d18383b2746fffc1115a367e50",
-        "https://github.com/Micro-Novelty/abstract-modules/releases/tag/v0.8.2",
-        "https://github.com/advisories/GHSA-qmjv-pqjf-57mh"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-56qh-7rgp-wfgr",
-      "name": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` conf",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-56qh-7rgp-wfgr",
-      "description": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
-      "date": "2026-12-22",
-      "affected": [
-        "mcp-shell-server"
-      ],
-      "references": [
-        "https://github.com/tumf/mcp-shell-server/security/advisories/GHSA-56qh-7rgp-wfgr",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-85735",
-        "https://github.com/tumf/mcp-shell-server/commit/6ea2a686fb46700b2e8ecd0553f85bd69572a1e2",
-        "https://github.com/tumf/mcp-shell-server/releases/tag/v1.1.2",
-        "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-q49f-qmq2-hgc9",
-      "name": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-q49f-qmq2-hgc9",
-      "description": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-core"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-q49f-qmq2-hgc9",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63488",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/ecfbb6d1e8d9eb51703e2a992ed9dced4979e472",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
-        "https://github.com/advisories/GHSA-q49f-qmq2-hgc9"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-vm58-h4v3-qw6w",
-      "name": "OpenAM: LDAP injection in entitlement REST API",
-      "category": "ghsa_advisory",
-      "severity": "high",
-      "cve": "GHSA-vm58-h4v3-qw6w",
-      "description": "OpenAM: LDAP injection in entitlement REST API",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-entitlements"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-vm58-h4v3-qw6w",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63487",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/6a5bd8ae0346a6656ab644d31cc3ccf49b1aed64",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
-        "https://github.com/advisories/GHSA-vm58-h4v3-qw6w"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-4cw7-9wf6-5536",
-      "name": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-4cw7-9wf6-5536",
-      "description": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-certs"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-4cw7-9wf6-5536",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63485",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/296ff102f7fecc8ae270b3caf6ac62596ddf92a4",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
-        "https://github.com/advisories/GHSA-4cw7-9wf6-5536"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-g499-5qm8-4grm",
-      "name": "OpenAM has stored SSRF via entitlement listener registration",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-g499-5qm8-4grm",
-      "description": "OpenAM has stored SSRF via entitlement listener registration",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-rest"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-g499-5qm8-4grm",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63484",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/f5fc722ccf8bbe8a085a647ef20e03fe153d2501",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
-        "https://github.com/advisories/GHSA-g499-5qm8-4grm"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-f4gj-9m66-8rcx",
-      "name": "OpenAM has remote code execution via XACML policy import",
-      "category": "ghsa_advisory",
-      "severity": "critical",
-      "cve": "GHSA-f4gj-9m66-8rcx",
-      "description": "OpenAM has remote code execution via XACML policy import",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-entitlements"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-f4gj-9m66-8rcx",
-        "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
-    },
-    {
-      "id": "FEED-GHSA-7c7p-4mff-c9vg",
-      "name": "OpenAM has SSRF in OIDC dynamic client registration",
-      "category": "ghsa_advisory",
-      "severity": "medium",
-      "cve": "GHSA-7c7p-4mff-c9vg",
-      "description": "OpenAM has SSRF in OIDC dynamic client registration",
-      "date": "2026-12-22",
-      "affected": [
-        "org.openidentityplatform.openam:openam-oauth2"
-      ],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-7c7p-4mff-c9vg",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-63467",
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/29b493862393631dd2174cf69b9a24369b9de8e1",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
-        "https://github.com/advisories/GHSA-7c7p-4mff-c9vg"
-      ],
-      "detection_signatures": {},
-      "remediation": "Update affected packages per advisory guidance."
     }
   ],
   "compromised_shas": {},
   "compromised_actions": {
+    "woocommerce/woocommerce": "WooCommerce: Blind SQL Injection in Authenticated Webhook Search API",
+    "librenms/librenms": "LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+    "github.com/0xJacky/Nginx-UI": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal ",
+    "@cubejs-backend/shared": "Cube: SQL Injection in database drivers via a specially crafted request",
+    "@cubejs-backend/jdbc-driver": "Cube: SQL Injection in database drivers via a specially crafted request",
+    "@cubejs-backend/dremio-driver": "Cube: SQL Injection in database drivers via a specially crafted request",
+    "@cubejs-backend/pinot-driver": "Cube: SQL Injection in database drivers via a specially crafted request",
     "typo3/cms-form": "TYPO3 CMS: Information Disclosure in Form Framework",
     "@tapflowio/relay": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
     "mantisbt/mantisbt": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
     "@novu/application-generic": "Novu: Environment-scoped API keys can read sibling-environment workflows",
-    "@line/liff": "line/liff: DOM-based cross-site scripting",
-    "@enclave-vm/core": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-    "github.com/snowflakedb/gosnowflake/v2": "Snowflake drivers: Workload identity attestation generated before login host validation",
-    "github.com/snowflakedb/gosnowflake": "Snowflake drivers: Workload identity attestation generated before login host validation",
-    "github.com/netbirdio/netbird": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-    "github.com/l3montree-dev/devguard": "DevGuard may allow adding arbitrary users to an organization without their consent"
+    "@line/liff": "line/liff: DOM-based cross-site scripting"
   },
   "malicious_packages": {
     "npm": {},
